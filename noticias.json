@@ -1,17 +1,35 @@
 {
- "edicao": "2026-11-29",
- "atualizado_em": "2026-11-29T07:00:00-03:00",
- "aviso": "Domingo com poucas notícias que conseguimos conferir na fonte: 1 é nova (emissões do Brasil) e 8 são as melhores das edições anteriores, com a data original em cada card. Voltamos amanhã.",
+ "edicao": "2026-11-30",
+ "atualizado_em": "2026-11-30T07:00:00-03:00",
+ "aviso": "Segunda-feira com poucas notícias que conseguimos conferir na fonte: 3 são novas (saúde no Brasil) e 7 são as melhores das edições anteriores, com a data original em cada card. Voltamos amanhã.",
  "destaque": {
   "region": "br",
-  "cat": "ambiente",
-  "title": "Brasil reduz em 27% as emissões líquidas de gases de efeito estufa entre 2022 e 2024",
-  "dek": "O Inventário Nacional do MCTI mostra emissões líquidas caindo de 2,07 para 1,51 bilhão de toneladas de CO2 equivalente, 41,6% abaixo de 2005. A página atribui a queda sobretudo ao menor desmatamento. Ressalvas: emissões de agropecuária, energia e resíduos subiram no período, e o resultado ainda fica acima do limite de 1,32 bilhão fixado para 2025.",
-  "src": "Agência Gov (via Secom)",
-  "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-reduz-em-27-as-emissoes-de-gases-de-efeito-estufa-entre-2022-e-2024",
-  "date": "2026-11-11"
+  "cat": "saude",
+  "title": "Saúde destina R$ 200 milhões para maternidades de hospitais filantrópicos",
+  "dek": "Portaria de 19/11 libera R$ 200 milhões para maternidades de 893 estabelecimentos filantrópicos que atendem o SUS, com valores de R$ 100 mil a R$ 400 mil conforme o número de partos em 2025. Ressalvas: o repasse é em parcela única, 'ainda em 2026', sem lista das unidades; as comparações com a Tabela SUS são do próprio ministério.",
+  "src": "Agência Gov (via Ministério da Saúde)",
+  "url": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-destina-r-200-milhoes-para-maternidades-de-hospitais-filantropicos",
+  "date": "2026-11-24"
  },
  "noticias": [
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "Telerradiologia em hospitais universitários federais passa a marca de um milhão de exames",
+   "dek": "O módulo de telerradiologia da rede HU Brasil processou mais de 1 milhão de exames de imagem desde agosto de 2024; o sistema de telessaúde já funciona em 34 dos 47 hospitais da rede. Ressalvas: texto institucional, sem dados de tempo de laudo; a implantação nas 47 unidades é só expectativa para o 1º semestre de 2027.",
+   "src": "Agência Gov (via HU Brasil)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/sistema-de-telerradiologia-da-hu-brasil-ultrapassa-um-milhao-de-exames-e-facilita-acesso-da-populacao-aos-hospitais-universitarios",
+   "date": "2026-11-25"
+  },
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "Governo inicia distribuição de 5,5 mil kits para avaliar o desenvolvimento de crianças de 0 a 6 anos",
+   "dek": "Na primeira etapa, 5.590 kits vão para unidades básicas de saúde de 91 municípios, para acompanhar o desenvolvimento infantil. Ressalvas: a segunda etapa, para as demais cidades, não tem data; a página não traz custo nem evidência do efeito do kit na detecção de atrasos.",
+   "src": "Agência Gov (via Ministério da Saúde)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-federal-inicia-distribuicao-de-5-5-mil-kits-para-avaliacao-do-desenvolvimento-infantil",
+   "date": "2026-11-23"
+  },
   {
    "region": "br",
    "cat": "ciencia",
@@ -65,15 +83,6 @@
    "src": "Organização Mundial da Saúde (OMS) (via allAfrica)",
    "url": "https://allafrica.com/stories/202611160817.html",
    "date": "2026-11-16"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Mortes por tuberculose caem 35% desde 2015 e países aumentam o próprio investimento",
-   "dek": "O relatório global da OMS mostra que o mundo atingiu a primeira meta de redução de mortes da estratégia contra a tuberculose, cinco anos depois do planejado. O financiamento nacional subiu 14%, para US$ 5,6 bilhões. Ressalva: em 2025 ainda houve 10,6 milhões de casos e cerca de 1,1 milhão de mortes, e a queda de casos (14%) está longe da meta de 50%.",
-   "src": "Organização Mundial da Saúde (OMS)",
-   "url": "https://www.who.int/news/item/12-11-2026-amid-challenges-countries-increase-domestic-investment-to-protect-progress-against-tuberculosis",
-   "date": "2026-11-12"
   },
   {
    "region": "br",
