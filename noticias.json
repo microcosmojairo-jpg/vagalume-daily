@@ -1,17 +1,35 @@
 {
- "edicao": "2026-11-30",
- "atualizado_em": "2026-11-30T07:00:00-03:00",
- "aviso": "Segunda-feira com poucas notícias que conseguimos conferir na fonte: 3 são novas (saúde no Brasil) e 7 são as melhores das edições anteriores, com a data original em cada card. Voltamos amanhã.",
+ "edicao": "2026-12-01",
+ "atualizado_em": "2026-12-01T07:00:00-03:00",
+ "aviso": "Terça-feira com poucas notícias que conseguimos conferir na fonte: 1 é nova (lei de bem-estar animal no México) e 10 são as melhores das edições anteriores, com a data original em cada card. Voltamos amanhã.",
  "destaque": {
-  "region": "br",
+  "region": "mundo",
   "cat": "saude",
-  "title": "Saúde destina R$ 200 milhões para maternidades de hospitais filantrópicos",
-  "dek": "Portaria de 19/11 libera R$ 200 milhões para maternidades de 893 estabelecimentos filantrópicos que atendem o SUS, com valores de R$ 100 mil a R$ 400 mil conforme o número de partos em 2025. Ressalvas: o repasse é em parcela única, 'ainda em 2026', sem lista das unidades; as comparações com a Tabela SUS são do próprio ministério.",
-  "src": "Agência Gov (via Ministério da Saúde)",
-  "url": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-destina-r-200-milhoes-para-maternidades-de-hospitais-filantropicos",
-  "date": "2026-11-24"
+  "title": "Eritreia elimina o tracoma, principal causa infecciosa de cegueira no mundo",
+  "dek": "A OMS confirmou que a Eritreia eliminou o tracoma como problema de saúde pública: é o 11º país da África e o 34º do mundo a conseguir. O número de pessoas que precisavam de ações contra a doença caiu de cerca de 1,5 bilhão em 2002 para menos de 100 milhões em 2025. Ainda há cerca de 92 milhões de pessoas em áreas onde a doença persiste, em 29 países. Texto do comunicado da OMS lido na republicação do allAfrica.",
+  "src": "Organização Mundial da Saúde (OMS) (via allAfrica)",
+  "url": "https://allafrica.com/stories/202611160817.html",
+  "date": "2026-11-16"
  },
  "noticias": [
+  {
+   "region": "mundo",
+   "cat": "democracia",
+   "title": "México aprova lei nacional de bem-estar animal que reconhece animais como seres sencientes",
+   "dek": "O Congresso mexicano aprovou em 18/11 a primeira lei geral de bem-estar animal: reconhece animais como seres sencientes e prevê multas, detenção administrativa de até 36 horas e fechamento de estabelecimentos por maus-tratos. Ressalvas: falta a publicação no Diário Oficial (fontes divergem sobre a vigência); touradas e rinhas de galo ficam de fora.",
+   "src": "Mexico News Daily",
+   "url": "https://mexiconewsdaily.com/news/congress-approves-law-spelling-out-pet-owners-legal-responsibilities/",
+   "date": "2026-11-19"
+  },
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "Saúde destina R$ 200 milhões para maternidades de hospitais filantrópicos",
+   "dek": "Portaria de 19/11 libera R$ 200 milhões para maternidades de 893 estabelecimentos filantrópicos que atendem o SUS, com valores de R$ 100 mil a R$ 400 mil conforme o número de partos em 2025. Ressalvas: o repasse é em parcela única, 'ainda em 2026', sem lista das unidades; as comparações com a Tabela SUS são do próprio ministério.",
+   "src": "Agência Gov (via Ministério da Saúde)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-destina-r-200-milhoes-para-maternidades-de-hospitais-filantropicos",
+   "date": "2026-11-24"
+  },
   {
    "region": "br",
    "cat": "saude",
@@ -74,15 +92,6 @@
    "src": "ScienceDaily (via Northwestern University)",
    "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
    "date": "2026-11-25"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Eritreia elimina o tracoma, principal causa infecciosa de cegueira no mundo",
-   "dek": "A OMS confirmou que a Eritreia eliminou o tracoma como problema de saúde pública: é o 11º país da África e o 34º do mundo a conseguir. O número de pessoas que precisavam de ações contra a doença caiu de cerca de 1,5 bilhão em 2002 para menos de 100 milhões em 2025. Ainda há cerca de 92 milhões de pessoas em áreas onde a doença persiste, em 29 países. Texto do comunicado da OMS lido na republicação do allAfrica.",
-   "src": "Organização Mundial da Saúde (OMS) (via allAfrica)",
-   "url": "https://allafrica.com/stories/202611160817.html",
-   "date": "2026-11-16"
   },
   {
    "region": "br",
