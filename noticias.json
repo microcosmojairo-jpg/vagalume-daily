@@ -1,87 +1,78 @@
 {
- "edicao": "2026-12-04",
- "atualizado_em": "2026-12-04T06:40:35-03:00",
+ "edicao": "2026-12-05",
+ "atualizado_em": "2026-12-05T06:25:26-03:00",
  "destaque": {
-  "region": "mundo",
-  "cat": "saude",
-  "title": "Mortes por sarampo no mundo caem 91% desde 2000 e chegam ao menor nível da história",
-  "dek": "Segundo a OMS, foram cerca de 72 mil mortes em 2025, e a vacinação salvou mais de 60 milhões de vidas desde 2000. Ressalvas: o avanço é frágil e desigual. Mais de 29 milhões de crianças ficaram sem vacina ou com o esquema incompleto, 59 países tiveram grandes surtos e alguns perderam o status de eliminação.",
-  "src": "OMS (via OPAS)",
-  "url": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
-  "date": "2026-11-27"
+  "region": "br",
+  "cat": "pobreza",
+  "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
+  "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
+  "src": "Agência Gov (dados do IBGE)",
+  "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+  "date": "2026-12-04"
  },
  "noticias": [
   {
-   "region": "br",
-   "cat": "ciencia",
-   "title": "Soro brasileiro contra veneno de abelhas, o primeiro do mundo, avança para a fase final de testes",
-   "dek": "Desenvolvido pelo Cevap, da Unesp, o soro contra o veneno de abelhas africanizadas ganhou um contrato que viabiliza o início da fase 3 em pessoas. Em 2022 houve 24.209 acidentes e 87 mortes. Ressalvas: a fase 3 ainda não começou, e o registro na Anvisa e a oferta no SUS dependem dos resultados.",
-   "src": "Agência FAPESP",
-   "url": "https://agencia.fapesp.br/primeiro-soro-do-mundo-contra-veneno-de-abelhas-africanizadas-chega-a-fase-final-de-testes/59719",
-   "date": "2026-12-01"
+   "region": "mundo",
+   "cat": "biodiversidade",
+   "title": "Baleia-sei e órix-da-arábia melhoram de situação na Lista Vermelha de espécies ameaçadas",
+   "dek": "A baleia-sei passou de \"Em Perigo\" para \"Vulnerável\", e o órix-da-arábia, de \"Vulnerável\" para \"Quase Ameaçado\", com mais de 1.200 adultos na natureza, informou a UICN. Ressalvas: a baleia segue 50% a 70% abaixo do nível de 1956, parte dos números é projeção, e outras espécies pioraram na mesma atualização.",
+   "src": "UICN",
+   "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+   "date": "2026-12-03"
   },
   {
    "region": "mundo",
-   "cat": "biodiversidade",
-   "title": "Pássaro caçado aos milhares na Ásia deixa a categoria mais grave de risco de extinção",
-   "dek": "A escrevedeira-aureolada (yellow-breasted bunting) passou de \"Criticamente em Perigo\" para \"Em Perigo\" na Lista Vermelha, após proibição de captura e mais fiscalização, sobretudo na China. Ressalvas: a queda ficou mais lenta, mas não é recuperação completa; a espécie segue ameaçada.",
-   "src": "BirdLife International",
-   "url": "https://www.birdlife.org/news/2026/12/03/illegal-trade-of-birds-a-crucial-threat-to-species/",
-   "date": "2026-12-03"
+   "cat": "saude",
+   "title": "Guiana elimina a transmissão de HIV e sífilis de mãe para filho como problema de saúde pública",
+   "dek": "A OMS validou a conquista, obtida com testes no pré-natal, atendimento público gratuito, telemedicina e casas de espera para gestantes de áreas remotas. Outros 14 países e territórios das Américas já tinham essa validação. Ressalva: não significa zero casos, e é preciso manter a vigilância e o investimento.",
+   "src": "Organização Mundial da Saúde (OMS)",
+   "url": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+   "date": "2026-12-01"
+  },
+  {
+   "region": "br",
+   "cat": "pobreza",
+   "title": "Parcela de jovens que não estudam nem trabalham é a menor desde 2012",
+   "dek": "Em 2025, 19,2% das pessoas de 15 a 29 anos não estudavam nem trabalhavam (cerca de 8,9 milhões), segundo o IBGE. Ressalvas: a desigualdade é grande, com 47,5% entre os 10% mais pobres e 6,2% entre os 10% mais ricos; entre as mulheres jovens a taxa é de 25%, contra 13,5% entre os homens.",
+   "src": "Agência Gov (dados do IBGE)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012",
+   "date": "2026-12-04"
   },
   {
    "region": "br",
    "cat": "saude",
-   "title": "SUS amplia vacina contra HPV para pessoas com HIV e usuários de PrEP acima de 45 anos",
-   "dek": "Antes, esse público só podia se vacinar até os 45 anos. São três doses gratuitas, que protegem contra quatro tipos de HPV ligados a verrugas e a cânceres como o de colo do útero. A vacina é aplicada em postos de saúde e serviços especializados. Em caso de dúvida, procure uma unidade de saúde.",
-   "src": "Agência Brasil (via O Tempo)",
-   "url": "https://otempo.com.br/brasil/2026/12/2/vacina-contra-hpv-passa-a-ser-oferecida-a-pessoas-com-hiv-acima-de-45-ano",
-   "date": "2026-12-02"
+   "title": "Programa passa de 2 mil médicos especialistas no SUS, em 425 municípios",
+   "dek": "O Mais Médicos Especialistas chegou a 2.036 profissionais em atividade, acima da meta de 2 mil para 2026, nas 27 unidades da federação; 72% atuam fora das capitais. Ressalvas: são dados do próprio governo, sem avaliação independente, e a matéria não mede quanto as filas de espera diminuíram.",
+   "src": "Agência Gov (via Secom)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/mais-medicos-especialistas-ultrapassa-a-meta-de-2-mil-profissionais-em-2026-e-amplia-o-acesso-da-populacao-a-saude",
+   "date": "2026-12-03"
   },
   {
    "region": "mundo",
    "cat": "ambiente",
-   "title": "Carros 100% elétricos vendem mais que os a gasolina na União Europeia em 12 meses pela primeira vez",
-   "dek": "Segundo dados da Ember, nos 12 meses até outubro os elétricos a bateria tiveram 23% dos novos registros (2,6 milhões), contra 22% da gasolina (2,5 milhões). As vendas de elétricos cresceram 49%. Ressalvas: os híbridos seguem à frente, e países como Polônia e Itália ainda estão bem atrás.",
-   "src": "CleanTechnica (com dados da Ember)",
-   "url": "https://cleantechnica.com/2026/12/02/bev-sales-eu-beat-petrol-hybrids-us-lags/",
-   "date": "2026-12-02"
+   "title": "Floresta que se regenerou sozinha ajuda ave ameaçada da Nova Zelândia a criar mais filhotes",
+   "dek": "Numa ilha protegida onde voluntários plantaram cerca de 280 mil árvores, casais de hihi tiveram mais ovos eclodidos e mais filhotes nas áreas de copa alta e densa formada por regeneração natural. O plantio original teve pouco efeito na diversidade atual. Ressalva: o estudo analisou só uma ilha.",
+   "src": "Universidade de Sheffield (via EurekAlert!)",
+   "url": "https://www.eurekalert.org/news-releases/1154377",
+   "date": "2026-12-04"
   },
   {
    "region": "mundo",
-   "cat": "saude",
-   "title": "Inglaterra aprova no sistema público ferramenta de IA que prevê risco de infarto com anos de antecedência",
-   "dek": "O CaRi-Heart analisa tomografias do coração para achar inflamação nas artérias. Pela estimativa de Oxford, pode evitar milhares de mortes por ano. Ressalvas: os números são projeções, não resultados observados; vale para pacientes com dor no peito; e a empresa criadora é ligada à própria universidade.",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-01/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance",
-   "date": "2026-12-02"
+   "cat": "biodiversidade",
+   "title": "Kiwis voltam a viver soltos nos morros de Wellington depois de mais de 150 anos",
+   "dek": "Um projeto liderado por maoris e pela comunidade já levou mais de 250 kiwis para a região desde 2022 e usa mais de 5.300 armadilhas contra predadores. Ressalvas: a população de mais de 300 aves e a sobrevivência de 90% dos filhotes são estimativas dos líderes do projeto, sem verificação independente.",
+   "src": "Mongabay (via National Indigenous Times)",
+   "url": "https://nit.com.au/25-11-2026/27703/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone",
+   "date": "2026-11-25"
   },
   {
    "region": "br",
-   "cat": "democracia",
-   "title": "Mulheres vítimas de violência já fizeram 5 mil pedidos de afastamento remunerado do trabalho",
-   "dek": "O Benefício de Afastamento Protetivo paga até 6 meses a mulheres que precisam se afastar por causa da violência, informou o ministro da Previdência. É preciso apresentar a decisão judicial; não há perícia. Ressalva: os 5 mil são pedidos, e o governo não informou quantos já foram aprovados ou pagos.",
-   "src": "Agência Gov (via MPS)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/segundo-wolney-queiroz-beneficio-de-afastamento-protetivo-contribui-para-enfrentar-a-violencia-contra-a-mulher",
-   "date": "2026-12-02"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Namíbia elimina o tracoma, doença infecciosa que pode causar cegueira",
-   "dek": "A OMS confirmou que a Namíbia eliminou o tracoma como problema de saúde pública: é o 12º país da região africana e o 35º do mundo. As pessoas em risco de cegueira pela doença caíram de 1,5 bilhão em 2002 para 92 milhões em março de 2026. Ressalva: não é erradicação total, e a vigilância continua, sobretudo nas fronteiras.",
-   "src": "Organização Mundial da Saúde (OMS)",
-   "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
-   "date": "2026-12-02"
-  },
-  {
-   "region": "br",
-   "cat": "cultura",
-   "title": "Maracatu Nação, de Pernambuco, é reconhecido como Patrimônio Cultural Imaterial da Humanidade",
-   "dek": "A Unesco incluiu o Maracatu Nação na Lista Representativa do patrimônio da humanidade em 2/12, na reunião do comitê em Xiamen, na China. A manifestação já era patrimônio nacional, registrado pelo Iphan, desde 2014. A candidatura foi feita por MinC e Iphan com o governo de Pernambuco e grupos de maracatu.",
-   "src": "Agência Gov (via MinC)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/maracatu-nacao-e-reconhecido-como-patrimonio-cultural-imaterial-da-humanidade",
-   "date": "2026-12-02"
+   "cat": "ciencia",
+   "title": "Brasileiro da USP ajuda a identificar nova espécie de dinossauro em fóssil guardado por 25 anos",
+   "dek": "O Paludohadros proudlovii viveu há cerca de 125 milhões de anos, media até 5 metros e pesava cerca de 1,5 tonelada. O esqueleto, achado na Inglaterra em 2001, estava no Museu de História Natural de Londres; o estudo, liderado por Ricardo Sacamoto (USP), saiu em outubro no Journal of Systematic Palaeontology.",
+   "src": "Diario de Pernambuco",
+   "url": "https://www.diariodepernambuco.com.br/mix/2026/12/11730372-pesquisadores-brasileiros-identificam-nova-especie-de-dinossauro-que-estava-esquecido.html",
+   "date": "2026-12-01"
   }
  ]
 }
