@@ -1,16 +1,61 @@
 {
- "edicao": "2026-12-05",
- "atualizado_em": "2026-12-05T06:25:26-03:00",
+ "edicao": "2026-12-06",
+ "atualizado_em": "2026-12-06T07:00:00-03:00",
  "destaque": {
-  "region": "br",
-  "cat": "pobreza",
-  "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
-  "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
-  "src": "Agência Gov (dados do IBGE)",
-  "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-  "date": "2026-12-04"
+  "region": "mundo",
+  "cat": "biodiversidade",
+  "title": "Maior passagem de animais silvestres do mundo abre sobre rodovia de 10 faixas perto de Los Angeles",
+  "dek": "A ponte de cerca de 380 metros sobre a US-101 (300 mil carros por dia) custou US$ 114 milhões, com doações de 6 mil pessoas, e deve dar passagem segura a pumas e outros animais; estima-se que 780 pumas morram atropelados por ano na Califórnia. Ressalvas: o título de \"maior do mundo\" é de divulgação, o custo subiu de US$ 92 milhões e os pumas ainda não a usaram (só um coiote foi visto).",
+  "src": "Associated Press (via Fox Carolina)",
+  "url": "https://www.foxcarolina.com/2026/12/03/worlds-largest-wildlife-crossing-opens-over-busy-freeway-near-los-angeles/?outputType=amp",
+  "date": "2026-12-03"
  },
  "noticias": [
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
+   "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil entre 2015 e 2025 (−35,1%). Ressalvas: as quedas anuais são pequenas (0,4% e 0,7%), o ineditismo não é demonstrado no texto e os dados são do próprio governo.",
+   "src": "Agência Gov (via Ministério da Saúde)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
+   "date": "2026-12-01"
+  },
+  {
+   "region": "mundo",
+   "cat": "saude",
+   "title": "Remessas do genérico de injeção preventiva contra o HIV chegam à Zâmbia; Uganda é o próximo",
+   "dek": "O genérico do lenacapavir, aplicado duas vezes ao ano e descrito como quase 100% eficaz, tem preço previsto de US$ 40 por pessoa por ano e deve chegar a 120 países. Ressalvas: o preço é estimativa, as licenças cobrem países específicos e a demanda supera bastante a oferta, segundo a Unitaid.",
+   "src": "Euronews (texto da AP)",
+   "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
+   "date": "2026-11-26"
+  },
+  {
+   "region": "mundo",
+   "cat": "saude",
+   "title": "Uganda inicia o primeiro teste na África de vacina de mRNA contra o ebola Bundibugyo",
+   "dek": "O estudo, feito com a Moderna, quer recrutar 224 voluntários, inclusive crianças a partir de 1 ano. Ressalvas: é um teste inicial de segurança e resposta imune, sem resultados de eficácia; o uso amplo depende de aprovações; os dados do surto no Congo (mais de 12 mil casos confirmados) são do governo congolês.",
+   "src": "Al Jazeera (com AFP)",
+   "url": "https://aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+   "date": "2026-11-28"
+  },
+  {
+   "region": "mundo",
+   "cat": "ambiente",
+   "title": "Na União Europeia, carros elétricos superam os a gasolina em 12 meses pela primeira vez",
+   "dek": "De novembro de 2025 a outubro de 2026, 2,6 milhões de carros 100% elétricos foram registrados, contra 2,5 milhões a gasolina (23% e 22% dos novos registros), segundo dados da Ember. Ressalvas: híbridos ficam de fora da comparação, o elétrico lidera em só 12 dos 27 países, e Itália, Espanha e Polônia ainda favorecem a gasolina.",
+   "src": "Electrek (dados da Ember)",
+   "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+   "date": "2026-12-01"
+  },
+  {
+   "region": "br",
+   "cat": "pobreza",
+   "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
+   "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
+   "src": "Agência Gov (dados do IBGE)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+   "date": "2026-12-04"
+  },
   {
    "region": "mundo",
    "cat": "biodiversidade",
@@ -21,15 +66,6 @@
    "date": "2026-12-03"
   },
   {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Guiana elimina a transmissão de HIV e sífilis de mãe para filho como problema de saúde pública",
-   "dek": "A OMS validou a conquista, obtida com testes no pré-natal, atendimento público gratuito, telemedicina e casas de espera para gestantes de áreas remotas. Outros 14 países e territórios das Américas já tinham essa validação. Ressalva: não significa zero casos, e é preciso manter a vigilância e o investimento.",
-   "src": "Organização Mundial da Saúde (OMS)",
-   "url": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
-   "date": "2026-12-01"
-  },
-  {
    "region": "br",
    "cat": "pobreza",
    "title": "Parcela de jovens que não estudam nem trabalham é a menor desde 2012",
@@ -37,42 +73,7 @@
    "src": "Agência Gov (dados do IBGE)",
    "url": "https://agenciagov.ebc.com.br/noticias/202612/taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012",
    "date": "2026-12-04"
-  },
-  {
-   "region": "br",
-   "cat": "saude",
-   "title": "Programa passa de 2 mil médicos especialistas no SUS, em 425 municípios",
-   "dek": "O Mais Médicos Especialistas chegou a 2.036 profissionais em atividade, acima da meta de 2 mil para 2026, nas 27 unidades da federação; 72% atuam fora das capitais. Ressalvas: são dados do próprio governo, sem avaliação independente, e a matéria não mede quanto as filas de espera diminuíram.",
-   "src": "Agência Gov (via Secom)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/mais-medicos-especialistas-ultrapassa-a-meta-de-2-mil-profissionais-em-2026-e-amplia-o-acesso-da-populacao-a-saude",
-   "date": "2026-12-03"
-  },
-  {
-   "region": "mundo",
-   "cat": "ambiente",
-   "title": "Floresta que se regenerou sozinha ajuda ave ameaçada da Nova Zelândia a criar mais filhotes",
-   "dek": "Numa ilha protegida onde voluntários plantaram cerca de 280 mil árvores, casais de hihi tiveram mais ovos eclodidos e mais filhotes nas áreas de copa alta e densa formada por regeneração natural. O plantio original teve pouco efeito na diversidade atual. Ressalva: o estudo analisou só uma ilha.",
-   "src": "Universidade de Sheffield (via EurekAlert!)",
-   "url": "https://www.eurekalert.org/news-releases/1154377",
-   "date": "2026-12-04"
-  },
-  {
-   "region": "mundo",
-   "cat": "biodiversidade",
-   "title": "Kiwis voltam a viver soltos nos morros de Wellington depois de mais de 150 anos",
-   "dek": "Um projeto liderado por maoris e pela comunidade já levou mais de 250 kiwis para a região desde 2022 e usa mais de 5.300 armadilhas contra predadores. Ressalvas: a população de mais de 300 aves e a sobrevivência de 90% dos filhotes são estimativas dos líderes do projeto, sem verificação independente.",
-   "src": "Mongabay (via National Indigenous Times)",
-   "url": "https://nit.com.au/25-11-2026/27703/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone",
-   "date": "2026-11-25"
-  },
-  {
-   "region": "br",
-   "cat": "ciencia",
-   "title": "Brasileiro da USP ajuda a identificar nova espécie de dinossauro em fóssil guardado por 25 anos",
-   "dek": "O Paludohadros proudlovii viveu há cerca de 125 milhões de anos, media até 5 metros e pesava cerca de 1,5 tonelada. O esqueleto, achado na Inglaterra em 2001, estava no Museu de História Natural de Londres; o estudo, liderado por Ricardo Sacamoto (USP), saiu em outubro no Journal of Systematic Palaeontology.",
-   "src": "Diario de Pernambuco",
-   "url": "https://www.diariodepernambuco.com.br/mix/2026/12/11730372-pesquisadores-brasileiros-identificam-nova-especie-de-dinossauro-que-estava-esquecido.html",
-   "date": "2026-12-01"
   }
- ]
+ ],
+ "aviso": "Hoje, domingo, houve poucas fontes oficiais novas que conseguimos conferir. Cinco notícias são novas e três vêm da edição anterior, com a data original mantida."
 }
