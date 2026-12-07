@@ -1,79 +1,97 @@
 {
- "edicao": "2026-12-06",
- "atualizado_em": "2026-12-06T07:00:00-03:00",
- "destaque": {
-  "region": "mundo",
-  "cat": "biodiversidade",
-  "title": "Maior passagem de animais silvestres do mundo abre sobre rodovia de 10 faixas perto de Los Angeles",
-  "dek": "A ponte de cerca de 380 metros sobre a US-101 (300 mil carros por dia) custou US$ 114 milhões, com doações de 6 mil pessoas, e deve dar passagem segura a pumas e outros animais; estima-se que 780 pumas morram atropelados por ano na Califórnia. Ressalvas: o título de \"maior do mundo\" é de divulgação, o custo subiu de US$ 92 milhões e os pumas ainda não a usaram (só um coiote foi visto).",
-  "src": "Associated Press (via Fox Carolina)",
-  "url": "https://www.foxcarolina.com/2026/12/03/worlds-largest-wildlife-crossing-opens-over-busy-freeway-near-los-angeles/?outputType=amp",
-  "date": "2026-12-03"
- },
- "noticias": [
-  {
-   "region": "br",
-   "cat": "saude",
-   "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
-   "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil entre 2015 e 2025 (−35,1%). Ressalvas: as quedas anuais são pequenas (0,4% e 0,7%), o ineditismo não é demonstrado no texto e os dados são do próprio governo.",
-   "src": "Agência Gov (via Ministério da Saúde)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-   "date": "2026-12-01"
+  "edicao": "2026-12-07",
+  "atualizado_em": "2026-12-07T06:40:00-03:00",
+  "aviso": "Hoje, segunda-feira, só duas notícias novas passaram pela nossa conferência na fonte. As outras oito vêm da edição anterior, com a data original mantida. Voltamos amanhã com mais.",
+  "destaque": {
+    "region": "br",
+    "cat": "pobreza",
+    "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
+    "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
+    "src": "Agência Gov (dados do IBGE)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+    "date": "2026-12-04"
   },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Remessas do genérico de injeção preventiva contra o HIV chegam à Zâmbia; Uganda é o próximo",
-   "dek": "O genérico do lenacapavir, aplicado duas vezes ao ano e descrito como quase 100% eficaz, tem preço previsto de US$ 40 por pessoa por ano e deve chegar a 120 países. Ressalvas: o preço é estimativa, as licenças cobrem países específicos e a demanda supera bastante a oferta, segundo a Unitaid.",
-   "src": "Euronews (texto da AP)",
-   "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
-   "date": "2026-11-26"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Uganda inicia o primeiro teste na África de vacina de mRNA contra o ebola Bundibugyo",
-   "dek": "O estudo, feito com a Moderna, quer recrutar 224 voluntários, inclusive crianças a partir de 1 ano. Ressalvas: é um teste inicial de segurança e resposta imune, sem resultados de eficácia; o uso amplo depende de aprovações; os dados do surto no Congo (mais de 12 mil casos confirmados) são do governo congolês.",
-   "src": "Al Jazeera (com AFP)",
-   "url": "https://aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
-   "date": "2026-11-28"
-  },
-  {
-   "region": "mundo",
-   "cat": "ambiente",
-   "title": "Na União Europeia, carros elétricos superam os a gasolina em 12 meses pela primeira vez",
-   "dek": "De novembro de 2025 a outubro de 2026, 2,6 milhões de carros 100% elétricos foram registrados, contra 2,5 milhões a gasolina (23% e 22% dos novos registros), segundo dados da Ember. Ressalvas: híbridos ficam de fora da comparação, o elétrico lidera em só 12 dos 27 países, e Itália, Espanha e Polônia ainda favorecem a gasolina.",
-   "src": "Electrek (dados da Ember)",
-   "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-   "date": "2026-12-01"
-  },
-  {
-   "region": "br",
-   "cat": "pobreza",
-   "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
-   "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
-   "src": "Agência Gov (dados do IBGE)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-   "date": "2026-12-04"
-  },
-  {
-   "region": "mundo",
-   "cat": "biodiversidade",
-   "title": "Baleia-sei e órix-da-arábia melhoram de situação na Lista Vermelha de espécies ameaçadas",
-   "dek": "A baleia-sei passou de \"Em Perigo\" para \"Vulnerável\", e o órix-da-arábia, de \"Vulnerável\" para \"Quase Ameaçado\", com mais de 1.200 adultos na natureza, informou a UICN. Ressalvas: a baleia segue 50% a 70% abaixo do nível de 1956, parte dos números é projeção, e outras espécies pioraram na mesma atualização.",
-   "src": "UICN",
-   "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
-   "date": "2026-12-03"
-  },
-  {
-   "region": "br",
-   "cat": "pobreza",
-   "title": "Parcela de jovens que não estudam nem trabalham é a menor desde 2012",
-   "dek": "Em 2025, 19,2% das pessoas de 15 a 29 anos não estudavam nem trabalhavam (cerca de 8,9 milhões), segundo o IBGE. Ressalvas: a desigualdade é grande, com 47,5% entre os 10% mais pobres e 6,2% entre os 10% mais ricos; entre as mulheres jovens a taxa é de 25%, contra 13,5% entre os homens.",
-   "src": "Agência Gov (dados do IBGE)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012",
-   "date": "2026-12-04"
-  }
- ],
- "aviso": "Hoje, domingo, houve poucas fontes oficiais novas que conseguimos conferir. Cinco notícias são novas e três vêm da edição anterior, com a data original mantida."
+  "noticias": [
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Terra Indígena Yanomami ganha nova unidade de saúde em Barcelos (AM)",
+      "dek": "A UBSI Ajuricaba, inaugurada em 2 de dezembro, tem 15 ambientes, energia solar, caixa-d'água elevada e equipe multiprofissional de saúde indígena, e deve atender cerca de 112 indígenas. Ressalvas: a matéria é do Ministério da Saúde e trata equipe, medicamentos e abastecimento como previstos; não traz custo nem dados de atendimento.",
+      "src": "Agência Gov (via Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am",
+      "date": "2026-12-05"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Governo inaugura UBS em Santarém (PA) para atender atingidos por queimadas e fumaça",
+      "dek": "A UBS Ipanema/Cambuquira, inaugurada em 3 de dezembro com R$ 1,9 milhão de investimento federal, tem consultórios médico, de enfermagem e odontológico, sala de vacinação e farmácia básica. Ressalvas: a matéria é do Ministério da Saúde, não informa quantas pessoas a unidade atenderá e não traz resultados medidos.",
+      "src": "Agência Gov (via Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-inaugura-nova-unidade-basica-de-saude-para-fortalecer-assistencia-diante-das-queimadas-em-santarem-pa",
+      "date": "2026-12-04"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Maior passagem de animais silvestres do mundo abre sobre rodovia de 10 faixas perto de Los Angeles",
+      "dek": "A ponte de cerca de 380 metros sobre a US-101 (300 mil carros por dia) custou US$ 114 milhões, com doações de 6 mil pessoas, e deve dar passagem segura a pumas e outros animais; estima-se que 780 pumas morram atropelados por ano na Califórnia. Ressalvas: o título de \"maior do mundo\" é de divulgação, o custo subiu de US$ 92 milhões e os pumas ainda não a usaram (só um coiote foi visto).",
+      "src": "Associated Press (via Fox Carolina)",
+      "url": "https://www.foxcarolina.com/2026/12/03/worlds-largest-wildlife-crossing-opens-over-busy-freeway-near-los-angeles/?outputType=amp",
+      "date": "2026-12-03"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
+      "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil entre 2015 e 2025 (−35,1%). Ressalvas: as quedas anuais são pequenas (0,4% e 0,7%), o ineditismo não é demonstrado no texto e os dados são do próprio governo.",
+      "src": "Agência Gov (via Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "Remessas do genérico de injeção preventiva contra o HIV chegam à Zâmbia; Uganda é o próximo",
+      "dek": "O genérico do lenacapavir, aplicado duas vezes ao ano e descrito como quase 100% eficaz, tem preço previsto de US$ 40 por pessoa por ano e deve chegar a 120 países. Ressalvas: o preço é estimativa, as licenças cobrem países específicos e a demanda supera bastante a oferta, segundo a Unitaid.",
+      "src": "Euronews (texto da AP)",
+      "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
+      "date": "2026-11-26"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "Uganda inicia o primeiro teste na África de vacina de mRNA contra o ebola Bundibugyo",
+      "dek": "O estudo, feito com a Moderna, quer recrutar 224 voluntários, inclusive crianças a partir de 1 ano. Ressalvas: é um teste inicial de segurança e resposta imune, sem resultados de eficácia; o uso amplo depende de aprovações; os dados do surto no Congo (mais de 12 mil casos confirmados) são do governo congolês.",
+      "src": "Al Jazeera (com AFP)",
+      "url": "https://aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+      "date": "2026-11-28"
+    },
+    {
+      "region": "mundo",
+      "cat": "ambiente",
+      "title": "Na União Europeia, carros elétricos superam os a gasolina em 12 meses pela primeira vez",
+      "dek": "De novembro de 2025 a outubro de 2026, 2,6 milhões de carros 100% elétricos foram registrados, contra 2,5 milhões a gasolina (23% e 22% dos novos registros), segundo dados da Ember. Ressalvas: híbridos ficam de fora da comparação, o elétrico lidera em só 12 dos 27 países, e Itália, Espanha e Polônia ainda favorecem a gasolina.",
+      "src": "Electrek (dados da Ember)",
+      "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Baleia-sei e órix-da-arábia melhoram de situação na Lista Vermelha de espécies ameaçadas",
+      "dek": "A baleia-sei passou de \"Em Perigo\" para \"Vulnerável\", e o órix-da-arábia, de \"Vulnerável\" para \"Quase Ameaçado\", com mais de 1.200 adultos na natureza, informou a UICN. Ressalvas: a baleia segue 50% a 70% abaixo do nível de 1956, parte dos números é projeção, e outras espécies pioraram na mesma atualização.",
+      "src": "UICN",
+      "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+      "date": "2026-12-03"
+    },
+    {
+      "region": "br",
+      "cat": "pobreza",
+      "title": "Parcela de jovens que não estudam nem trabalham é a menor desde 2012",
+      "dek": "Em 2025, 19,2% das pessoas de 15 a 29 anos não estudavam nem trabalhavam (cerca de 8,9 milhões), segundo o IBGE. Ressalvas: a desigualdade é grande, com 47,5% entre os 10% mais pobres e 6,2% entre os 10% mais ricos; entre as mulheres jovens a taxa é de 25%, contra 13,5% entre os homens.",
+      "src": "Agência Gov (dados do IBGE)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012",
+      "date": "2026-12-04"
+    }
+  ]
 }
