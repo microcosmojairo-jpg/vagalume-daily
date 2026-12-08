@@ -1,43 +1,79 @@
 {
-  "edicao": "2026-12-07",
-  "atualizado_em": "2026-12-07T06:40:00-03:00",
-  "aviso": "Hoje, segunda-feira, só duas notícias novas passaram pela nossa conferência na fonte. As outras oito vêm da edição anterior, com a data original mantida. Voltamos amanhã com mais.",
+  "edicao": "2026-12-08",
+  "atualizado_em": "2026-12-08T06:36:14-03:00",
+  "aviso": "As notícias sobre pobreza e HIV no Brasil vêm da edição anterior, com a data original de publicação mantida.",
   "destaque": {
-    "region": "br",
-    "cat": "pobreza",
-    "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
-    "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
-    "src": "Agência Gov (dados do IBGE)",
-    "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-    "date": "2026-12-04"
+    "region": "mundo",
+    "cat": "ambiente",
+    "title": "Canadá e povo Cree criam área protegida de cerca de 26 mil km² no mar da baía James",
+    "dek": "Um acordo assinado cria a área protegida indígena Wiinipaakw e, sobre o mesmo território, uma área nacional de conservação marinha, no leste da baía James. O tamanho é de cerca de metade da província da Nova Escócia. Ressalvas: o comunicado oficial ainda chama os limites de \"propostos\" em um trecho, não detalha as regras de proteção nem informa o valor investido.",
+    "src": "Parks Canada (governo do Canadá)",
+    "url": "https://www.canada.ca/en/parks-canada/news/2026/12/protecting-nature-in-canada-canada-and-the-cree-nation-government-announce-the-establishment-of-wiinipaakw-indigenous-protected-area-and-the-creati.html",
+    "date": "2026-12-02"
   },
   "noticias": [
     {
-      "region": "br",
-      "cat": "saude",
-      "title": "Terra Indígena Yanomami ganha nova unidade de saúde em Barcelos (AM)",
-      "dek": "A UBSI Ajuricaba, inaugurada em 2 de dezembro, tem 15 ambientes, energia solar, caixa-d'água elevada e equipe multiprofissional de saúde indígena, e deve atender cerca de 112 indígenas. Ressalvas: a matéria é do Ministério da Saúde e trata equipe, medicamentos e abastecimento como previstos; não traz custo nem dados de atendimento.",
-      "src": "Agência Gov (via Ministério da Saúde)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am",
-      "date": "2026-12-05"
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Lontras voltam a Seul: dadas como sumidas nos anos 1980, já são 27 na capital sul-coreana",
+      "dek": "A contagem oficial de 2026 achou 27 lontras, 80% a mais que há quatro anos, em uma cidade de cerca de 9 milhões de habitantes. A prefeitura já retirou mais de 90% das margens de concreto que podiam ser substituídas. Ressalvas: a contagem, feita por amostras de fezes, é considerada conservadora e limitada, e muitos animais parecem ser parentes, o que preocupa os pesquisadores.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "date": "2026-12-08"
     },
     {
       "region": "br",
-      "cat": "saude",
-      "title": "Governo inaugura UBS em Santarém (PA) para atender atingidos por queimadas e fumaça",
-      "dek": "A UBS Ipanema/Cambuquira, inaugurada em 3 de dezembro com R$ 1,9 milhão de investimento federal, tem consultórios médico, de enfermagem e odontológico, sala de vacinação e farmácia básica. Ressalvas: a matéria é do Ministério da Saúde, não informa quantas pessoas a unidade atenderá e não traz resultados medidos.",
-      "src": "Agência Gov (via Ministério da Saúde)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-inaugura-nova-unidade-basica-de-saude-para-fortalecer-assistencia-diante-das-queimadas-em-santarem-pa",
+      "cat": "democracia",
+      "title": "Famílias de 16 mortos e desaparecidos na ditadura recebem certidões de óbito corrigidas",
+      "dek": "A entrega foi em Brasília, em 4 de dezembro. Desde o ano passado, quando começaram as emissões, 237 certidões retificadas já foram entregues: 213 em cerimônias presenciais e 24 pelos Correios. Ressalva: a reportagem não detalha os casos desta entrega nem os critérios usados na retificação.",
+      "src": "Agência Brasil (Radioagência Nacional)",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/direitos-humanos/audio/2026-12/familias-recebem-certidoes-retificadas-de-vitimas-da-ditadura",
+      "date": "2026-12-05"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Jamaica passa de mil iguanas nativas devolvidas à natureza",
+      "dek": "A iguana-das-rochas da Jamaica teve uma pequena população sobrevivente redescoberta em 1990. Com a soltura de 33 animais em 14 de novembro nas colinas de Hellshire, o programa passou de mil iguanas reintroduzidas. Ressalva: o número soma todas as solturas e não indica quantas vivem hoje na natureza.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+      "date": "2026-12-02"
+    },
+    {
+      "region": "br",
+      "cat": "pobreza",
+      "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
+      "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
+      "src": "Agência Gov (dados do IBGE)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
       "date": "2026-12-04"
     },
     {
       "region": "mundo",
       "cat": "biodiversidade",
-      "title": "Maior passagem de animais silvestres do mundo abre sobre rodovia de 10 faixas perto de Los Angeles",
-      "dek": "A ponte de cerca de 380 metros sobre a US-101 (300 mil carros por dia) custou US$ 114 milhões, com doações de 6 mil pessoas, e deve dar passagem segura a pumas e outros animais; estima-se que 780 pumas morram atropelados por ano na Califórnia. Ressalvas: o título de \"maior do mundo\" é de divulgação, o custo subiu de US$ 92 milhões e os pumas ainda não a usaram (só um coiote foi visto).",
-      "src": "Associated Press (via Fox Carolina)",
-      "url": "https://www.foxcarolina.com/2026/12/03/worlds-largest-wildlife-crossing-opens-over-busy-freeway-near-los-angeles/?outputType=amp",
-      "date": "2026-12-03"
+      "title": "Ema-de-darwin reage na Patagônia chilena com programa liderado por guardas-parques mulheres",
+      "dek": "No vale Chacabuco, a população estimada em apenas 11 a 15 aves chegou a cerca de 66, com solturas anuais e reprodução na natureza. Neste ano, mais de uma dúzia foi solta no Parque Nacional Patagônia. Ressalvas: o número inicial é estimativa, a sobrevivência das recém-soltas ainda não está garantida e há riscos como cercas, cães soltos e gado ilegal.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "br",
+      "cat": "ciencia",
+      "title": "Brasil bate recorde de estudantes na graduação: 10,6 milhões de matrículas",
+      "dek": "Segundo o Censo da Educação Superior 2025 (Inep/MEC), é o maior número da série histórica, e 29% dos jovens de 18 a 24 anos frequentam ou já concluíram a graduação. Ressalvas: a desistência acumulada é alta (60% nos cursos presenciais e 69% no ensino a distância), e a matéria é de divulgação do próprio governo.",
+      "src": "Agência Gov (dados do Inep/MEC)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-tem-recorde-de-estudantes-na-graduacao",
+      "date": "2026-11-26"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "Congresso argentino proíbe propaganda de bets e veta apostas online para menores",
+      "dek": "Aprovado por unanimidade no Senado (a Câmara já havia votado em 2024), o texto barra anúncios de apostas online, inclusive por atletas e influenciadores, e exige identificação biométrica para checar a idade. Ressalvas: na data da matéria faltava a assinatura do presidente (sem ela, passa a valer após 10 dias úteis), e especialistas estimam que até 80% do mercado seja irregular.",
+      "src": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay",
+      "date": "2026-11-30"
     },
     {
       "region": "br",
@@ -50,48 +86,12 @@
     },
     {
       "region": "mundo",
-      "cat": "saude",
-      "title": "Remessas do genérico de injeção preventiva contra o HIV chegam à Zâmbia; Uganda é o próximo",
-      "dek": "O genérico do lenacapavir, aplicado duas vezes ao ano e descrito como quase 100% eficaz, tem preço previsto de US$ 40 por pessoa por ano e deve chegar a 120 países. Ressalvas: o preço é estimativa, as licenças cobrem países específicos e a demanda supera bastante a oferta, segundo a Unitaid.",
-      "src": "Euronews (texto da AP)",
-      "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
-      "date": "2026-11-26"
-    },
-    {
-      "region": "mundo",
-      "cat": "saude",
-      "title": "Uganda inicia o primeiro teste na África de vacina de mRNA contra o ebola Bundibugyo",
-      "dek": "O estudo, feito com a Moderna, quer recrutar 224 voluntários, inclusive crianças a partir de 1 ano. Ressalvas: é um teste inicial de segurança e resposta imune, sem resultados de eficácia; o uso amplo depende de aprovações; os dados do surto no Congo (mais de 12 mil casos confirmados) são do governo congolês.",
-      "src": "Al Jazeera (com AFP)",
-      "url": "https://aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
-      "date": "2026-11-28"
-    },
-    {
-      "region": "mundo",
-      "cat": "ambiente",
-      "title": "Na União Europeia, carros elétricos superam os a gasolina em 12 meses pela primeira vez",
-      "dek": "De novembro de 2025 a outubro de 2026, 2,6 milhões de carros 100% elétricos foram registrados, contra 2,5 milhões a gasolina (23% e 22% dos novos registros), segundo dados da Ember. Ressalvas: híbridos ficam de fora da comparação, o elétrico lidera em só 12 dos 27 países, e Itália, Espanha e Polônia ainda favorecem a gasolina.",
-      "src": "Electrek (dados da Ember)",
-      "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-      "date": "2026-12-01"
-    },
-    {
-      "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Baleia-sei e órix-da-arábia melhoram de situação na Lista Vermelha de espécies ameaçadas",
-      "dek": "A baleia-sei passou de \"Em Perigo\" para \"Vulnerável\", e o órix-da-arábia, de \"Vulnerável\" para \"Quase Ameaçado\", com mais de 1.200 adultos na natureza, informou a UICN. Ressalvas: a baleia segue 50% a 70% abaixo do nível de 1956, parte dos números é projeção, e outras espécies pioraram na mesma atualização.",
-      "src": "UICN",
-      "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
-      "date": "2026-12-03"
-    },
-    {
-      "region": "br",
-      "cat": "pobreza",
-      "title": "Parcela de jovens que não estudam nem trabalham é a menor desde 2012",
-      "dek": "Em 2025, 19,2% das pessoas de 15 a 29 anos não estudavam nem trabalhavam (cerca de 8,9 milhões), segundo o IBGE. Ressalvas: a desigualdade é grande, com 47,5% entre os 10% mais pobres e 6,2% entre os 10% mais ricos; entre as mulheres jovens a taxa é de 25%, contra 13,5% entre os homens.",
-      "src": "Agência Gov (dados do IBGE)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012",
-      "date": "2026-12-04"
+      "cat": "ciencia",
+      "title": "Sonda europeia faz as primeiras imagens de perto da cratera aberta de propósito em um asteroide",
+      "dek": "A sonda Hera, da agência espacial europeia, observou a cratera do tamanho de um estádio deixada em 2022 pela missão DART, da Nasa, um teste de defesa do planeta contra asteroides. Também viu centenas de pedras de alguns metros em órbita. Ressalvas: a origem das pedras no impacto ainda é provável, não confirmada, e a massa do corpo atingido segue em estudo.",
+      "src": "Space.com",
+      "url": "https://space.com/astronomy/asteroids/hera-spacecraft-gets-1st-up-close-look-at-stadium-sized-hole-punched-in-asteroid-by-nasa-dart-mission",
+      "date": "2026-11-25"
     }
   ]
 }
