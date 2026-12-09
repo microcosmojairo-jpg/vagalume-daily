@@ -1,25 +1,70 @@
 {
-  "edicao": "2026-12-08",
-  "atualizado_em": "2026-12-08T06:36:14-03:00",
-  "aviso": "As notícias sobre pobreza e HIV no Brasil vêm da edição anterior, com a data original de publicação mantida.",
+  "edicao": "2026-12-09",
+  "atualizado_em": "2026-12-09T07:00:00-03:00",
+  "aviso": "Hoje conseguimos conferir na fonte só 4 notícias novas. As demais vêm da edição anterior, com a data original de publicação mantida.",
   "destaque": {
     "region": "mundo",
-    "cat": "ambiente",
-    "title": "Canadá e povo Cree criam área protegida de cerca de 26 mil km² no mar da baía James",
-    "dek": "Um acordo assinado cria a área protegida indígena Wiinipaakw e, sobre o mesmo território, uma área nacional de conservação marinha, no leste da baía James. O tamanho é de cerca de metade da província da Nova Escócia. Ressalvas: o comunicado oficial ainda chama os limites de \"propostos\" em um trecho, não detalha as regras de proteção nem informa o valor investido.",
-    "src": "Parks Canada (governo do Canadá)",
-    "url": "https://www.canada.ca/en/parks-canada/news/2026/12/protecting-nature-in-canada-canada-and-the-cree-nation-government-announce-the-establishment-of-wiinipaakw-indigenous-protected-area-and-the-creati.html",
-    "date": "2026-12-02"
+    "cat": "saude",
+    "title": "Primeiras remessas do genérico do lenacapavir, injeção que previne o HIV, chegam à Zâmbia e a Uganda",
+    "dek": "A primeira remessa do genérico, feito pela Dr. Reddy's, chegou à Zâmbia, e Uganda deve receber a sua nos próximos dias. A injeção é aplicada duas vezes por ano e custa cerca de US$ 40 por pessoa por ano; a previsão é chegar a 120 países. Ressalvas: a procura é maior que a oferta, segundo a Unitaid, e o genérico não pode ser vendido nos EUA por causa de uma patente da Gilead.",
+    "src": "Euronews (via AP)",
+    "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
+    "date": "2026-11-26"
   },
   "noticias": [
     {
+      "region": "br",
+      "cat": "biodiversidade",
+      "title": "Fotografia digital e inteligência artificial ajudam a mapear a volta das baleias-jubarte no Rio",
+      "dek": "Segundo o Instituto Baleia Jubarte, a população na costa brasileira passou de cerca de 3.400 (2002) para cerca de 30 mil. O catálogo já tem 9.922 baleias identificadas, e 75 foram vistas nas ilhas do Rio em 2026. Ressalvas: os números são do instituto, não de estudo revisado por pares, e a ligação da chegada mais cedo com o clima é só uma hipótese.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
+      "date": "2026-12-03"
+    },
+    {
       "region": "mundo",
       "cat": "biodiversidade",
-      "title": "Lontras voltam a Seul: dadas como sumidas nos anos 1980, já são 27 na capital sul-coreana",
-      "dek": "A contagem oficial de 2026 achou 27 lontras, 80% a mais que há quatro anos, em uma cidade de cerca de 9 milhões de habitantes. A prefeitura já retirou mais de 90% das margens de concreto que podiam ser substituídas. Ressalvas: a contagem, feita por amostras de fezes, é considerada conservadora e limitada, e muitos animais parecem ser parentes, o que preocupa os pesquisadores.",
+      "title": "Pequena ave marinha do Chile se multiplica por 300 em quase meio século na ilha Choros",
+      "dek": "O petrel-mergulhador-peruano passou de cerca de 300 casais em 1980 para cerca de 90 mil hoje, depois da retirada de coelhos da ilha em 2013. Ressalvas: o número é estimado pelas tocas, não contado ave a ave; no Chile a espécie ainda é considerada em perigo e há ameaças como poluição luminosa e um projeto de mineração e porto.",
       "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
+      "date": "2026-12-03"
+    },
+    {
+      "region": "mundo",
+      "cat": "ambiente",
+      "title": "Lontras voltam ao rio Klang, em Kuala Lumpur, sinal de limpeza urbana",
+      "dek": "O rio, que já foi classificado na pior categoria de poluição da Malásia (Classe 5), hoje está na Classe 3, e cerca de 25 lontras foram vistas na região. Ressalvas: o número é uma estimativa e a reportagem não traz medições da água, só declarações de especialistas e autoridades.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress",
       "date": "2026-12-08"
+    },
+    {
+      "region": "mundo",
+      "cat": "ambiente",
+      "title": "Canadá e povo Cree criam área protegida de cerca de 26 mil km² no mar da baía James",
+      "dek": "Um acordo assinado cria a área protegida indígena Wiinipaakw e, sobre o mesmo território, uma área nacional de conservação marinha, no leste da baía James. O tamanho é de cerca de metade da província da Nova Escócia. Ressalvas: o comunicado oficial ainda chama os limites de \"propostos\" em um trecho, não detalha as regras de proteção nem informa o valor investido.",
+      "src": "Parks Canada (governo do Canadá)",
+      "url": "https://www.canada.ca/en/parks-canada/news/2026/12/protecting-nature-in-canada-canada-and-the-cree-nation-government-announce-the-establishment-of-wiinipaakw-indigenous-protected-area-and-the-creati.html",
+      "date": "2026-12-02"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
+      "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil entre 2015 e 2025 (−35,1%). Ressalvas: as quedas anuais são pequenas (0,4% e 0,7%), o ineditismo não é demonstrado no texto e os dados são do próprio governo.",
+      "src": "Agência Gov (via Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "br",
+      "cat": "pobreza",
+      "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
+      "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
+      "src": "Agência Gov (dados do IBGE)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+      "date": "2026-12-04"
     },
     {
       "region": "br",
@@ -33,29 +78,20 @@
     {
       "region": "mundo",
       "cat": "biodiversidade",
+      "title": "Lontras voltam a Seul: dadas como sumidas nos anos 1980, já são 27 na capital sul-coreana",
+      "dek": "A contagem oficial de 2026 achou 27 lontras, 80% a mais que há quatro anos, em uma cidade de cerca de 9 milhões de habitantes. A prefeitura já retirou mais de 90% das margens de concreto que podiam ser substituídas. Ressalvas: a contagem, feita por amostras de fezes, é considerada conservadora e limitada, e muitos animais parecem ser parentes, o que preocupa os pesquisadores.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "date": "2026-12-08"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
       "title": "Jamaica passa de mil iguanas nativas devolvidas à natureza",
       "dek": "A iguana-das-rochas da Jamaica teve uma pequena população sobrevivente redescoberta em 1990. Com a soltura de 33 animais em 14 de novembro nas colinas de Hellshire, o programa passou de mil iguanas reintroduzidas. Ressalva: o número soma todas as solturas e não indica quantas vivem hoje na natureza.",
       "src": "Mongabay",
       "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
       "date": "2026-12-02"
-    },
-    {
-      "region": "br",
-      "cat": "pobreza",
-      "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
-      "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
-      "src": "Agência Gov (dados do IBGE)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-      "date": "2026-12-04"
-    },
-    {
-      "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Ema-de-darwin reage na Patagônia chilena com programa liderado por guardas-parques mulheres",
-      "dek": "No vale Chacabuco, a população estimada em apenas 11 a 15 aves chegou a cerca de 66, com solturas anuais e reprodução na natureza. Neste ano, mais de uma dúzia foi solta no Parque Nacional Patagônia. Ressalvas: o número inicial é estimativa, a sobrevivência das recém-soltas ainda não está garantida e há riscos como cercas, cães soltos e gado ilegal.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
-      "date": "2026-12-01"
     },
     {
       "region": "br",
@@ -65,33 +101,6 @@
       "src": "Agência Gov (dados do Inep/MEC)",
       "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-tem-recorde-de-estudantes-na-graduacao",
       "date": "2026-11-26"
-    },
-    {
-      "region": "mundo",
-      "cat": "saude",
-      "title": "Congresso argentino proíbe propaganda de bets e veta apostas online para menores",
-      "dek": "Aprovado por unanimidade no Senado (a Câmara já havia votado em 2024), o texto barra anúncios de apostas online, inclusive por atletas e influenciadores, e exige identificação biométrica para checar a idade. Ressalvas: na data da matéria faltava a assinatura do presidente (sem ela, passa a valer após 10 dias úteis), e especialistas estimam que até 80% do mercado seja irregular.",
-      "src": "Al Jazeera",
-      "url": "https://aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay",
-      "date": "2026-11-30"
-    },
-    {
-      "region": "br",
-      "cat": "saude",
-      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
-      "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil entre 2015 e 2025 (−35,1%). Ressalvas: as quedas anuais são pequenas (0,4% e 0,7%), o ineditismo não é demonstrado no texto e os dados são do próprio governo.",
-      "src": "Agência Gov (via Ministério da Saúde)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-      "date": "2026-12-01"
-    },
-    {
-      "region": "mundo",
-      "cat": "ciencia",
-      "title": "Sonda europeia faz as primeiras imagens de perto da cratera aberta de propósito em um asteroide",
-      "dek": "A sonda Hera, da agência espacial europeia, observou a cratera do tamanho de um estádio deixada em 2022 pela missão DART, da Nasa, um teste de defesa do planeta contra asteroides. Também viu centenas de pedras de alguns metros em órbita. Ressalvas: a origem das pedras no impacto ainda é provável, não confirmada, e a massa do corpo atingido segue em estudo.",
-      "src": "Space.com",
-      "url": "https://space.com/astronomy/asteroids/hera-spacecraft-gets-1st-up-close-look-at-stadium-sized-hole-punched-in-asteroid-by-nasa-dart-mission",
-      "date": "2026-11-25"
     }
   ]
 }
