@@ -1,17 +1,53 @@
 {
-  "edicao": "2026-12-09",
-  "atualizado_em": "2026-12-09T07:00:00-03:00",
-  "aviso": "Hoje conseguimos conferir na fonte só 4 notícias novas. As demais vêm da edição anterior, com a data original de publicação mantida.",
+  "edicao": "2026-12-10",
+  "atualizado_em": "2026-12-10T07:00:00-03:00",
+  "aviso": "Hoje conseguimos conferir na fonte só 3 notícias novas. As demais vêm das edições anteriores, com a data original de publicação mantida.",
   "destaque": {
-    "region": "mundo",
-    "cat": "saude",
-    "title": "Primeiras remessas do genérico do lenacapavir, injeção que previne o HIV, chegam à Zâmbia e a Uganda",
-    "dek": "A primeira remessa do genérico, feito pela Dr. Reddy's, chegou à Zâmbia, e Uganda deve receber a sua nos próximos dias. A injeção é aplicada duas vezes por ano e custa cerca de US$ 40 por pessoa por ano; a previsão é chegar a 120 países. Ressalvas: a procura é maior que a oferta, segundo a Unitaid, e o genérico não pode ser vendido nos EUA por causa de uma patente da Gilead.",
-    "src": "Euronews (via AP)",
-    "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
-    "date": "2026-11-26"
+    "region": "br",
+    "cat": "pobreza",
+    "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
+    "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
+    "src": "Agência Gov (dados do IBGE)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+    "date": "2026-12-04"
   },
   "noticias": [
+    {
+      "region": "mundo",
+      "cat": "ambiente",
+      "title": "Pequenos projetos comunitários ajudam a trazer de volta os recifes de ostras perdidos pelo mundo",
+      "dek": "Cerca de 85% dos recifes de ostras do mundo foram perdidos. Na Louisiana, um programa com mais de 6 mil voluntários já ajudou a construir mais de 3 km de recifes; no Texas, conchas recicladas criaram mais de 18 hectares; na Austrália, 64 hectares foram restaurados. Ressalvas: boa parte dos números vem das próprias organizações e os resultados variam de local para local; tempestades podem destruir recifes jovens.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Guardas indígenas protegem lagarto raro do deserto australiano e acham nova população",
+      "dek": "Quase todos os cerca de 20 locais conhecidos do lagarto-do-deserto (Liopholis kintorei), vulnerável à extinção, estão em terras cuidadas por guardas indígenas. Em 2026 acharam uma nova população a mais de 200 km da mais próxima conhecida. Ressalvas: a contagem de tocas ativas caiu em 2026, mas chuva e queimadas podem explicar; os dados vêm de relatório da Indigenous Desert Alliance, não de estudo revisado por pares.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+      "date": "2026-12-04"
+    },
+    {
+      "region": "br",
+      "cat": "democracia",
+      "title": "Pacto contra o Feminicídio apresenta balanço de 300 dias, com queda preliminar de 19,5% nos feminicídios em locais da operação",
+      "dek": "Segundo o governo, as medidas protetivas passaram a ser analisadas no mesmo dia ou no dia seguinte (eram 16 dias em média em 2020), com mais de 588 mil concedidas de janeiro a novembro de 2026. Ressalvas: dados do próprio governo, sem metodologia na página; a queda de 19,5% é preliminar, vale só para os municípios da Operação Mulher Segura e não prova que o Pacto foi a causa.",
+      "src": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pacto-brasil-de-enfrentamento-ao-feminicidio-apresenta-balanco-de-300-dias-com-avancos-expressivos-de-protecao-as-mulheres",
+      "date": "2026-12-09"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "Primeiras remessas do genérico do lenacapavir, injeção que previne o HIV, chegam à Zâmbia e a Uganda",
+      "dek": "A primeira remessa do genérico, feito pela Dr. Reddy's, chegou à Zâmbia, e Uganda deve receber a sua nos próximos dias. A injeção é aplicada duas vezes por ano e custa cerca de US$ 40 por pessoa por ano; a previsão é chegar a 120 países. Ressalvas: a procura é maior que a oferta, segundo a Unitaid, e o genérico não pode ser vendido nos EUA por causa de uma patente da Gilead.",
+      "src": "Euronews (via AP)",
+      "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
+      "date": "2026-11-26"
+    },
     {
       "region": "br",
       "cat": "biodiversidade",
@@ -33,15 +69,6 @@
     {
       "region": "mundo",
       "cat": "ambiente",
-      "title": "Lontras voltam ao rio Klang, em Kuala Lumpur, sinal de limpeza urbana",
-      "dek": "O rio, que já foi classificado na pior categoria de poluição da Malásia (Classe 5), hoje está na Classe 3, e cerca de 25 lontras foram vistas na região. Ressalvas: o número é uma estimativa e a reportagem não traz medições da água, só declarações de especialistas e autoridades.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress",
-      "date": "2026-12-08"
-    },
-    {
-      "region": "mundo",
-      "cat": "ambiente",
       "title": "Canadá e povo Cree criam área protegida de cerca de 26 mil km² no mar da baía James",
       "dek": "Um acordo assinado cria a área protegida indígena Wiinipaakw e, sobre o mesmo território, uma área nacional de conservação marinha, no leste da baía James. O tamanho é de cerca de metade da província da Nova Escócia. Ressalvas: o comunicado oficial ainda chama os limites de \"propostos\" em um trecho, não detalha as regras de proteção nem informa o valor investido.",
       "src": "Parks Canada (governo do Canadá)",
@@ -56,15 +83,6 @@
       "src": "Agência Gov (via Ministério da Saúde)",
       "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
       "date": "2026-12-01"
-    },
-    {
-      "region": "br",
-      "cat": "pobreza",
-      "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
-      "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
-      "src": "Agência Gov (dados do IBGE)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-      "date": "2026-12-04"
     },
     {
       "region": "br",
@@ -92,15 +110,6 @@
       "src": "Mongabay",
       "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
       "date": "2026-12-02"
-    },
-    {
-      "region": "br",
-      "cat": "ciencia",
-      "title": "Brasil bate recorde de estudantes na graduação: 10,6 milhões de matrículas",
-      "dek": "Segundo o Censo da Educação Superior 2025 (Inep/MEC), é o maior número da série histórica, e 29% dos jovens de 18 a 24 anos frequentam ou já concluíram a graduação. Ressalvas: a desistência acumulada é alta (60% nos cursos presenciais e 69% no ensino a distância), e a matéria é de divulgação do próprio governo.",
-      "src": "Agência Gov (dados do Inep/MEC)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-tem-recorde-de-estudantes-na-graduacao",
-      "date": "2026-11-26"
     }
   ]
 }
