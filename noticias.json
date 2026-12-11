@@ -1,34 +1,70 @@
 {
-  "edicao": "2026-12-10",
-  "atualizado_em": "2026-12-10T07:00:00-03:00",
-  "aviso": "Hoje conseguimos conferir na fonte só 3 notícias novas. As demais vêm das edições anteriores, com a data original de publicação mantida.",
+  "edicao": "2026-12-11",
+  "atualizado_em": "2026-12-11T07:00:00-03:00",
+  "aviso": "Hoje conferimos na fonte 7 notícias novas. As demais vêm de edições anteriores, com a data original de publicação mantida.",
   "destaque": {
-    "region": "br",
-    "cat": "pobreza",
-    "title": "Pobreza no Brasil cai ao menor nível da série histórica: 3,4 milhões saíram dessa condição",
-    "dek": "Segundo o IBGE, a taxa de pobreza caiu de 26,5% em 2024 para 24,8% em 2025, a menor desde 2012; são 52,8 milhões de pessoas. Sem os programas sociais, seria de 30,1%. Ressalvas: a extrema pobreza ficou estável em 4,6%, e a desigualdade (índice de Gini) subiu um pouco, de 0,504 para 0,511.",
-    "src": "Agência Gov (dados do IBGE)",
-    "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-    "date": "2026-12-04"
+    "region": "mundo",
+    "cat": "saude",
+    "title": "Namíbia elimina o tracoma como problema de saúde pública, diz a OMS",
+    "dek": "A Namíbia é o 35º país do mundo e o 12º da África a eliminar o tracoma, doença que pode causar cegueira. No mundo, as pessoas em risco caíram de 1,5 bilhão em 2002 para 92 milhões em março de 2026. Ressalvas: é preciso manter a vigilância, sobretudo nas fronteiras, e casos avançados (triquíase) ainda seguem em tratamento; por décadas faltaram dados sobre populações remotas.",
+    "src": "OMS",
+    "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+    "date": "2026-12-02"
   },
   "noticias": [
     {
       "region": "mundo",
-      "cat": "ambiente",
-      "title": "Pequenos projetos comunitários ajudam a trazer de volta os recifes de ostras perdidos pelo mundo",
-      "dek": "Cerca de 85% dos recifes de ostras do mundo foram perdidos. Na Louisiana, um programa com mais de 6 mil voluntários já ajudou a construir mais de 3 km de recifes; no Texas, conchas recicladas criaram mais de 18 hectares; na Austrália, 64 hectares foram restaurados. Ressalvas: boa parte dos números vem das próprias organizações e os resultados variam de local para local; tempestades podem destruir recifes jovens.",
+      "cat": "biodiversidade",
+      "title": "Macacos-patas, temidos como quase extintos, são vistos de novo no oeste do Serengeti",
+      "dek": "Sem registros por quase dois anos, a espécie foi avistada 19 vezes entre maio de 2025 e novembro de 2026, em grupos de até 40, com seis fêmeas com filhotes. Ressalvas: ainda não se sabe quantos são; a estimativa da IUCN (cerca de 100 adultos) é uma projeção, e fogo e perda de árvores seguem como ameaça.",
       "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
-      "date": "2026-12-01"
+      "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+      "date": "2026-12-11"
     },
     {
       "region": "mundo",
       "cat": "biodiversidade",
-      "title": "Guardas indígenas protegem lagarto raro do deserto australiano e acham nova população",
-      "dek": "Quase todos os cerca de 20 locais conhecidos do lagarto-do-deserto (Liopholis kintorei), vulnerável à extinção, estão em terras cuidadas por guardas indígenas. Em 2026 acharam uma nova população a mais de 200 km da mais próxima conhecida. Ressalvas: a contagem de tocas ativas caiu em 2026, mas chuva e queimadas podem explicar; os dados vêm de relatório da Indigenous Desert Alliance, não de estudo revisado por pares.",
+      "title": "DNA do solo e dos rios mostra como a vida volta em uma floresta tropical restaurada na Colômbia",
+      "dek": "Estudo na revista Ecosphere comparou seis locais colombianos em três fases: pasto, floresta em regeneração (20 a 40 anos) e floresta antiga. Os organismos do solo se recuperam rápido. Ressalvas: os mamíferos voltam em número de espécies, mas com menos papéis ecológicos; só restaurar o habitat pode não bastar.",
       "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
-      "date": "2026-12-04"
+      "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
+      "date": "2026-12-10"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Corredor na Costa Rica dá passagem segura às antas, e moradores aprovam",
+      "dek": "Antas-de-Baird, dadas como extintas na região do corredor Tenorio–Miravalles em 1999, voltaram a circular; 28 de 31 moradores entrevistados reagiram bem à presença delas. Ressalvas: amostra pequena e numa só região; há caça ocasional no sul do corredor e casos de infecção por bicho-do-berne em antas do país.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
+      "date": "2026-12-10"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "Guiana é validada pela OMS por eliminar a transmissão de HIV e sífilis de mãe para filho",
+      "dek": "A Guiana se junta a outros 14 países e territórios das Américas com a validação. Desde 2010, as novas infecções por HIV no mundo caíram 42%. Ressalvas: a eliminação é como problema de saúde pública, não zero casos; manter o resultado exige investimento contínuo. Na América Latina, as novas infecções subiram 25%.",
+      "src": "OMS",
+      "url": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Vacina contra HPV é ampliada no SUS para maiores de 45 anos que vivem com HIV ou usam PrEP",
+      "dek": "O Ministério da Saúde passou a oferecer, de graça, a vacina quadrivalente (tipos 6, 11, 16 e 18) em três doses nas UBSs e serviços de HIV e PrEP. Antes, o limite era 45 anos. Ressalvas: a reportagem não informa a data de início nem dados de cobertura.",
+      "src": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv",
+      "date": "2026-12-02"
+    },
+    {
+      "region": "br",
+      "cat": "pobreza",
+      "title": "Minha Casa, Minha Vida Rural prevê mais 2.080 moradias em oito estados",
+      "dek": "Maranhão tem 1.270 unidades, Ceará 300, Mato Grosso do Sul 148, Pará e Paraná 100 cada, Acre 70, Bahia 50 e DF 42. O programa se aproxima de 2,9 milhões de moradias contratadas, com meta de 3 milhões até o fim de 2026. Ressalvas: as unidades estão aptas para contratação, ainda não contratadas.",
+      "src": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/minha-casa-minha-vida-rural-preve-mais-2-080-moradias-em-oito-estados",
+      "date": "2026-12-07"
     },
     {
       "region": "br",
@@ -40,30 +76,12 @@
       "date": "2026-12-09"
     },
     {
-      "region": "mundo",
-      "cat": "saude",
-      "title": "Primeiras remessas do genérico do lenacapavir, injeção que previne o HIV, chegam à Zâmbia e a Uganda",
-      "dek": "A primeira remessa do genérico, feito pela Dr. Reddy's, chegou à Zâmbia, e Uganda deve receber a sua nos próximos dias. A injeção é aplicada duas vezes por ano e custa cerca de US$ 40 por pessoa por ano; a previsão é chegar a 120 países. Ressalvas: a procura é maior que a oferta, segundo a Unitaid, e o genérico não pode ser vendido nos EUA por causa de uma patente da Gilead.",
-      "src": "Euronews (via AP)",
-      "url": "https://www.euronews.com/2026/11/26/cheaper-generic-hiv-prevention-drug-arrives-in-zambia",
-      "date": "2026-11-26"
-    },
-    {
       "region": "br",
       "cat": "biodiversidade",
       "title": "Fotografia digital e inteligência artificial ajudam a mapear a volta das baleias-jubarte no Rio",
       "dek": "Segundo o Instituto Baleia Jubarte, a população na costa brasileira passou de cerca de 3.400 (2002) para cerca de 30 mil. O catálogo já tem 9.922 baleias identificadas, e 75 foram vistas nas ilhas do Rio em 2026. Ressalvas: os números são do instituto, não de estudo revisado por pares, e a ligação da chegada mais cedo com o clima é só uma hipótese.",
       "src": "Mongabay",
       "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
-      "date": "2026-12-03"
-    },
-    {
-      "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Pequena ave marinha do Chile se multiplica por 300 em quase meio século na ilha Choros",
-      "dek": "O petrel-mergulhador-peruano passou de cerca de 300 casais em 1980 para cerca de 90 mil hoje, depois da retirada de coelhos da ilha em 2013. Ressalvas: o número é estimado pelas tocas, não contado ave a ave; no Chile a espécie ainda é considerada em perigo e há ameaças como poluição luminosa e um projeto de mineração e porto.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
       "date": "2026-12-03"
     },
     {
@@ -85,15 +103,6 @@
       "date": "2026-12-01"
     },
     {
-      "region": "br",
-      "cat": "democracia",
-      "title": "Famílias de 16 mortos e desaparecidos na ditadura recebem certidões de óbito corrigidas",
-      "dek": "A entrega foi em Brasília, em 4 de dezembro. Desde o ano passado, quando começaram as emissões, 237 certidões retificadas já foram entregues: 213 em cerimônias presenciais e 24 pelos Correios. Ressalva: a reportagem não detalha os casos desta entrega nem os critérios usados na retificação.",
-      "src": "Agência Brasil (Radioagência Nacional)",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/direitos-humanos/audio/2026-12/familias-recebem-certidoes-retificadas-de-vitimas-da-ditadura",
-      "date": "2026-12-05"
-    },
-    {
       "region": "mundo",
       "cat": "biodiversidade",
       "title": "Lontras voltam a Seul: dadas como sumidas nos anos 1980, já são 27 na capital sul-coreana",
@@ -101,15 +110,6 @@
       "src": "Mongabay",
       "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
       "date": "2026-12-08"
-    },
-    {
-      "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Jamaica passa de mil iguanas nativas devolvidas à natureza",
-      "dek": "A iguana-das-rochas da Jamaica teve uma pequena população sobrevivente redescoberta em 1990. Com a soltura de 33 animais em 14 de novembro nas colinas de Hellshire, o programa passou de mil iguanas reintroduzidas. Ressalva: o número soma todas as solturas e não indica quantas vivem hoje na natureza.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
-      "date": "2026-12-02"
     }
   ]
 }
