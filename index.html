@@ -363,7 +363,7 @@
         <div class="ib-left">
           <div class="ib-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
           <div>
-            <h4>Bônus: guia interativo de Ikigai, inspirado em Ken Mogi</h4>
+            <h4>Bônus: guia interativo de Ikigai</h4>
             <p>Pequenos rituais para começar o dia com propósito — o complemento perfeito pra ler antes das notícias.</p>
           </div>
         </div>
@@ -468,26 +468,6 @@
     </div>
   </section>
 
-  <!-- NEWSLETTER -->
-  <section class="block" style="padding-top:10px;">
-    <div class="wrap">
-      <div class="newsletter">
-        <div>
-          <h3>Receba as boas notícias antes de todas as outras</h3>
-          <p>Um resumo por dia, logo cedo, sem spam e sem notícia ruim. Cancele quando quiser.</p>
-        </div>
-        <div class="nl-wrap">
-          <form class="nl-form" id="nlForm">
-            <input type="email" required placeholder="seu-email@exemplo.com" aria-label="Seu e-mail">
-            <button type="submit" class="btn btn-primary">Quero receber</button>
-          </form>
-          <div class="nl-success" id="nlSuccess"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Prontinho — você está na lista.</div>
-          <p class="nl-note">Protótipo de interface: nesta demonstração o envio não é processado. Na versão em produção isso conecta a um serviço de e-mail real.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer>
@@ -495,17 +475,11 @@
     <div class="foot-grid">
       <img src="media/logo-footer.png" alt="Vagalume Daily — iluminando as boas notícias do mundo">
       <div class="foot-links">
-        <a href="#hoje">Hoje</a><a href="#frentes">Frentes</a><a href="#noticias">Notícias</a><a href="#termometro">Termômetro</a>
-      </div>
-      <div class="foot-social">
-        <a href="#" aria-label="Instagram (em breve)" title="Instagram — em breve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
-        <a href="#" aria-label="YouTube (em breve)" title="YouTube — em breve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.5v5l4.3-2.5-4.3-2.5Z" fill="currentColor" stroke="none"/></svg></a>
-        <a href="#" aria-label="WhatsApp (em breve)" title="Canal do WhatsApp — em breve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-3.6-6.7"/><path d="M20 12 21 4l-6 2.2"/></svg></a>
-      </div>
-    </div>
+        <a href="#hoje">Hoje</a><a href="#frentes">Frentes</a><a href="#noticias">Notícias</a><a href="#termometro">Termômetro</a><a href="/sobre.html">Sobre</a><a href="/privacidade.html">Privacidade</a><a href="/termos.html">Termos</a><a href="/contato.html">Contato</a>
+      </div></div>
     <div class="foot-bottom">
       Vagalume Daily · iluminando as boas notícias do mundo.<br>
-      Notícias reais, com fonte e data de publicação em cada uma.</div>
+      Notícias conferidas nas fontes, com link e data de publicação em cada uma. Resumos próprios; o conteúdo completo está na fonte original.<br>Logotipo, ilustrações e vídeos criados com apoio de IA. Contato: <a href="mailto:microcosmo.jairo@gmail.com">microcosmo.jairo@gmail.com</a></div>
   </div>
 </footer>
 
@@ -626,7 +600,7 @@
   ];
   var catById = {}; CATS.forEach(function(c){ catById[c.id] = c; });
 
-  var NEWS = [];
+  var NEWS = []; var EDITION = null;
   function escH(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
   function safeUrl(u){ return /^https?:\/\//i.test(u) ? escH(u) : '#'; }
   function fmtDate(iso){
@@ -767,13 +741,6 @@
     });
   }
   loadEdition();
-
-  /* ---------- newsletter (demo) ---------- */
-  document.getElementById('nlForm').addEventListener('submit', function(e){
-    e.preventDefault();
-    this.hidden = true;
-    document.getElementById('nlSuccess').style.display = 'flex';
-  });
 })();
 </script>
 </body>
