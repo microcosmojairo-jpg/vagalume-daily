@@ -1,115 +1,78 @@
 {
-  "edicao": "2026-12-11",
-  "atualizado_em": "2026-12-11T07:00:00-03:00",
-  "aviso": "Hoje conferimos na fonte 7 notícias novas. As demais vêm de edições anteriores, com a data original de publicação mantida.",
+  "edicao": "2026-12-12",
+  "atualizado_em": "2026-12-12T06:30:53-03:00",
   "destaque": {
-    "region": "mundo",
-    "cat": "saude",
-    "title": "Namíbia elimina o tracoma como problema de saúde pública, diz a OMS",
-    "dek": "A Namíbia é o 35º país do mundo e o 12º da África a eliminar o tracoma, doença que pode causar cegueira. No mundo, as pessoas em risco caíram de 1,5 bilhão em 2002 para 92 milhões em março de 2026. Ressalvas: é preciso manter a vigilância, sobretudo nas fronteiras, e casos avançados (triquíase) ainda seguem em tratamento; por décadas faltaram dados sobre populações remotas.",
-    "src": "OMS",
-    "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
-    "date": "2026-12-02"
+    "region": "br",
+    "cat": "biodiversidade",
+    "title": "Cientistas brasileiros mapeiam em Abrolhos a maior floresta marinha tropical do mundo",
+    "dek": "Algas de até 1 metro cobrem cerca de 14.500 km² no Banco dos Abrolhos, segundo estudo na revista Current Biology. A floresta pode levar cerca de 50 mil toneladas de carbono por ano ao mar profundo. Ressalvas: o carbono é estimativa; o limite norte não foi todo mapeado; aquecimento do mar e mineração de calcário são ameaças.",
+    "src": "INPO",
+    "url": "https://inpo.org.br/cientistas-brasileiros-identificam-a-maior-floresta-marinha-tropical-do-mundo-no-banco-dos-abrolhos/",
+    "date": "2026-12-07"
   },
   "noticias": [
     {
       "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Macacos-patas, temidos como quase extintos, são vistos de novo no oeste do Serengeti",
-      "dek": "Sem registros por quase dois anos, a espécie foi avistada 19 vezes entre maio de 2025 e novembro de 2026, em grupos de até 40, com seis fêmeas com filhotes. Ressalvas: ainda não se sabe quantos são; a estimativa da IUCN (cerca de 100 adultos) é uma projeção, e fogo e perda de árvores seguem como ameaça.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+      "cat": "saude",
+      "title": "Água limpa, esgoto e higiene salvaram 3,8 milhões de vidas desde 2000, diz a OMS",
+      "dek": "As mortes ligadas a água, saneamento e higiene inseguros caíram quase pela metade entre 2000 e 2023; só em 2023, 285 mil vidas foram salvas. O relatório usa dados de 183 países. Ressalvas: são estimativas de modelo; ainda houve 1,2 milhão de mortes em 2023; o avanço está perdendo ritmo e é insuficiente para as metas.",
+      "src": "OMS",
+      "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+      "date": "2026-12-08"
+    },
+    {
+      "region": "br",
+      "cat": "cultura",
+      "title": "Indígenas da Amazônia faziam pães e os guardavam enterrados, mostra estudo na Science",
+      "dek": "A análise de 44 amostras achou batata-mairá, mandioca, milho e pimenta, além de um indício de fermentação com saliva. O pão mais antigo datado é de 1215 a 1435; outros vão do século 17 ao 20. Ressalvas: só seis foram datados, e ainda não se sabe por que se conservaram tão bem no solo tropical.",
+      "src": "Agência Fapesp",
+      "url": "https://agencia.fapesp.br/na-amazonia-pre-colonial-indigenas-preparavam-paes-e-usavam-padaria-subterranea-para-estoca-los/59803",
       "date": "2026-12-11"
     },
     {
       "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "DNA do solo e dos rios mostra como a vida volta em uma floresta tropical restaurada na Colômbia",
-      "dek": "Estudo na revista Ecosphere comparou seis locais colombianos em três fases: pasto, floresta em regeneração (20 a 40 anos) e floresta antiga. Os organismos do solo se recuperam rápido. Ressalvas: os mamíferos voltam em número de espécies, mas com menos papéis ecológicos; só restaurar o habitat pode não bastar.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
-      "date": "2026-12-10"
-    },
-    {
-      "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Corredor na Costa Rica dá passagem segura às antas, e moradores aprovam",
-      "dek": "Antas-de-Baird, dadas como extintas na região do corredor Tenorio–Miravalles em 1999, voltaram a circular; 28 de 31 moradores entrevistados reagiram bem à presença delas. Ressalvas: amostra pequena e numa só região; há caça ocasional no sul do corredor e casos de infecção por bicho-do-berne em antas do país.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
-      "date": "2026-12-10"
-    },
-    {
-      "region": "mundo",
       "cat": "saude",
-      "title": "Guiana é validada pela OMS por eliminar a transmissão de HIV e sífilis de mãe para filho",
-      "dek": "A Guiana se junta a outros 14 países e territórios das Américas com a validação. Desde 2010, as novas infecções por HIV no mundo caíram 42%. Ressalvas: a eliminação é como problema de saúde pública, não zero casos; manter o resultado exige investimento contínuo. Na América Latina, as novas infecções subiram 25%.",
+      "title": "Combate à malária evitou 15 milhões de mortes desde 2000, mas o avanço perdeu força",
+      "dek": "A OMS estima ainda 2,5 bilhões de casos evitados. Os países com transmissão caíram de 108 para 80, e a vacina já chega a 25 países. Ressalvas importantes: em 2025 houve 287 milhões de casos e 634 mil mortes, as metas não foram cumpridas, há resistência a remédios e inseticidas e só 38% do dinheiro necessário foi obtido.",
       "src": "OMS",
-      "url": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
-      "date": "2026-12-01"
-    },
-    {
-      "region": "br",
-      "cat": "saude",
-      "title": "Vacina contra HPV é ampliada no SUS para maiores de 45 anos que vivem com HIV ou usam PrEP",
-      "dek": "O Ministério da Saúde passou a oferecer, de graça, a vacina quadrivalente (tipos 6, 11, 16 e 18) em três doses nas UBSs e serviços de HIV e PrEP. Antes, o limite era 45 anos. Ressalvas: a reportagem não informa a data de início nem dados de cobertura.",
-      "src": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv",
-      "date": "2026-12-02"
-    },
-    {
-      "region": "br",
-      "cat": "pobreza",
-      "title": "Minha Casa, Minha Vida Rural prevê mais 2.080 moradias em oito estados",
-      "dek": "Maranhão tem 1.270 unidades, Ceará 300, Mato Grosso do Sul 148, Pará e Paraná 100 cada, Acre 70, Bahia 50 e DF 42. O programa se aproxima de 2,9 milhões de moradias contratadas, com meta de 3 milhões até o fim de 2026. Ressalvas: as unidades estão aptas para contratação, ainda não contratadas.",
-      "src": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/minha-casa-minha-vida-rural-preve-mais-2-080-moradias-em-oito-estados",
-      "date": "2026-12-07"
-    },
-    {
-      "region": "br",
-      "cat": "democracia",
-      "title": "Pacto contra o Feminicídio apresenta balanço de 300 dias, com queda preliminar de 19,5% nos feminicídios em locais da operação",
-      "dek": "Segundo o governo, as medidas protetivas passaram a ser analisadas no mesmo dia ou no dia seguinte (eram 16 dias em média em 2020), com mais de 588 mil concedidas de janeiro a novembro de 2026. Ressalvas: dados do próprio governo, sem metodologia na página; a queda de 19,5% é preliminar, vale só para os municípios da Operação Mulher Segura e não prova que o Pacto foi a causa.",
-      "src": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pacto-brasil-de-enfrentamento-ao-feminicidio-apresenta-balanco-de-300-dias-com-avancos-expressivos-de-protecao-as-mulheres",
+      "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
       "date": "2026-12-09"
     },
     {
       "region": "br",
+      "cat": "pobreza",
+      "title": "BPC faz 30 anos, e tempo médio de decisão cai de 104 para 37 dias",
+      "dek": "De janeiro a novembro de 2026 foram 689 mil concessões do benefício a pessoas com deficiência, recorde da série iniciada em 2003; a fila desse grupo caiu de 791 mil para 273 mil. Ressalvas: dados do governo; os 37 dias valem para o grupo de benefícios assistenciais e não contam o tempo de espera por documentos do cidadão.",
+      "src": "Agência Gov (via INSS)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/bpc-completa-30-anos-e-tempo-medio-de-decisao-cai-para-37-dias",
+      "date": "2026-12-08"
+    },
+    {
+      "region": "br",
       "cat": "biodiversidade",
-      "title": "Fotografia digital e inteligência artificial ajudam a mapear a volta das baleias-jubarte no Rio",
-      "dek": "Segundo o Instituto Baleia Jubarte, a população na costa brasileira passou de cerca de 3.400 (2002) para cerca de 30 mil. O catálogo já tem 9.922 baleias identificadas, e 75 foram vistas nas ilhas do Rio em 2026. Ressalvas: os números são do instituto, não de estudo revisado por pares, e a ligação da chegada mais cedo com o clima é só uma hipótese.",
+      "title": "Nova espécie de cobra-cega do Rio homenageia mulher escravizada que ajudou a replantar a Floresta da Tijuca",
+      "dek": "Apesar do nome popular, a Siphonops maria é um anfíbio sem patas. Maria foi uma das 11 pessoas escravizadas que plantaram mais de 100 mil árvores entre 1861 e 1874. Ressalvas: a espécie parece existir só no estado do Rio; pouco se sabe sobre Maria; outras duas possíveis espécies ainda precisam de confirmação.",
       "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
-      "date": "2026-12-03"
+      "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+      "date": "2026-12-08"
     },
     {
       "region": "mundo",
       "cat": "ambiente",
-      "title": "Canadá e povo Cree criam área protegida de cerca de 26 mil km² no mar da baía James",
-      "dek": "Um acordo assinado cria a área protegida indígena Wiinipaakw e, sobre o mesmo território, uma área nacional de conservação marinha, no leste da baía James. O tamanho é de cerca de metade da província da Nova Escócia. Ressalvas: o comunicado oficial ainda chama os limites de \"propostos\" em um trecho, não detalha as regras de proteção nem informa o valor investido.",
-      "src": "Parks Canada (governo do Canadá)",
-      "url": "https://www.canada.ca/en/parks-canada/news/2026/12/protecting-nature-in-canada-canada-and-the-cree-nation-government-announce-the-establishment-of-wiinipaakw-indigenous-protected-area-and-the-creati.html",
-      "date": "2026-12-02"
-    },
-    {
-      "region": "br",
-      "cat": "saude",
-      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
-      "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil entre 2015 e 2025 (−35,1%). Ressalvas: as quedas anuais são pequenas (0,4% e 0,7%), o ineditismo não é demonstrado no texto e os dados são do próprio governo.",
-      "src": "Agência Gov (via Ministério da Saúde)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-      "date": "2026-12-01"
+      "title": "ONU lança mapa gratuito para acompanhar as áreas úmidas do planeta",
+      "dek": "O portal Global Wetland Watch mostra, em detalhe de 10 metros, 21 tipos de ambientes como rios, lagos, turfeiras e marismas, em cerca de 13 milhões de km². Segundo a ONU, mais da metade das áreas úmidas se perdeu desde 1900. Ressalvas: o mapa não protege por si só, e o comunicado não informa margem de erro.",
+      "src": "ONU Meio Ambiente (PNUMA)",
+      "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+      "date": "2026-12-04"
     },
     {
       "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Lontras voltam a Seul: dadas como sumidas nos anos 1980, já são 27 na capital sul-coreana",
-      "dek": "A contagem oficial de 2026 achou 27 lontras, 80% a mais que há quatro anos, em uma cidade de cerca de 9 milhões de habitantes. A prefeitura já retirou mais de 90% das margens de concreto que podiam ser substituídas. Ressalvas: a contagem, feita por amostras de fezes, é considerada conservadora e limitada, e muitos animais parecem ser parentes, o que preocupa os pesquisadores.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
-      "date": "2026-12-08"
+      "cat": "ambiente",
+      "title": "Parlamento da Tailândia aprova lei que garante o direito ao ar limpo e cobra de quem polui",
+      "dek": "O texto cria regras para governos locais fiscalizarem a poluição e responsabiliza poluidores da indústria, da agricultura e do transporte com taxas e multas. A proposta popular reuniu mais de 20 mil assinaturas. Ressalvas: a lei ainda depende da aprovação do rei, e os efeitos sobre o ar só virão com a aplicação.",
+      "src": "AFP (via VnExpress)",
+      "url": "https://e.vnexpress.net/news/news/environment/thailand-passes-clean-air-bill-to-tackle-pollution-5150573.html",
+      "date": "2026-11-30"
     }
   ]
 }
