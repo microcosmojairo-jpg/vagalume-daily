@@ -1,78 +1,78 @@
 {
-  "edicao": "2026-12-12",
-  "atualizado_em": "2026-12-12T06:30:53-03:00",
+  "edicao": "2026-12-13",
+  "atualizado_em": "2026-12-13T06:46:37-03:00",
   "destaque": {
-    "region": "br",
-    "cat": "biodiversidade",
-    "title": "Cientistas brasileiros mapeiam em Abrolhos a maior floresta marinha tropical do mundo",
-    "dek": "Algas de até 1 metro cobrem cerca de 14.500 km² no Banco dos Abrolhos, segundo estudo na revista Current Biology. A floresta pode levar cerca de 50 mil toneladas de carbono por ano ao mar profundo. Ressalvas: o carbono é estimativa; o limite norte não foi todo mapeado; aquecimento do mar e mineração de calcário são ameaças.",
-    "src": "INPO",
-    "url": "https://inpo.org.br/cientistas-brasileiros-identificam-a-maior-floresta-marinha-tropical-do-mundo-no-banco-dos-abrolhos/",
-    "date": "2026-12-07"
+    "region": "mundo",
+    "cat": "saude",
+    "title": "Mapa inédito da pele abre pistas para entender por que eczema e psoríase voltam",
+    "dek": "Cientistas do Instituto Sanger e de Cambridge analisaram 3,7 milhões de células, em mais de 100 amostras, e acharam 26 “bairros” na pele, dois deles invisíveis ao microscópio comum. O atlas é aberto e saiu na Nature Medicine. Ressalvas: a ligação com o retorno das crises ainda é hipótese, e nenhum tratamento novo foi testado.",
+    "src": "Instituto Wellcome Sanger (via EurekAlert)",
+    "url": "https://www.eurekalert.org/news-releases/1155010",
+    "date": "2026-12-10"
   },
   "noticias": [
     {
-      "region": "mundo",
-      "cat": "saude",
-      "title": "Água limpa, esgoto e higiene salvaram 3,8 milhões de vidas desde 2000, diz a OMS",
-      "dek": "As mortes ligadas a água, saneamento e higiene inseguros caíram quase pela metade entre 2000 e 2023; só em 2023, 285 mil vidas foram salvas. O relatório usa dados de 183 países. Ressalvas: são estimativas de modelo; ainda houve 1,2 milhão de mortes em 2023; o avanço está perdendo ritmo e é insuficiente para as metas.",
-      "src": "OMS",
-      "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
-      "date": "2026-12-08"
+      "region": "br",
+      "cat": "ambiente",
+      "title": "Brasil ganha proteção em mais 5,3 mil hectares de reservas particulares",
+      "dek": "O ICMBio certificou 12 reservas particulares (RPPNs), com imóveis em GO, MG, MT, SC e SP. Outras 830 reservas federais desse tipo já protegem 546 mil hectares. Ressalva: parte das 12 é ampliação de áreas que já existiam, e não reserva criada do zero.",
+      "src": "Agência Brasil (via Acessa.com)",
+      "url": "https://www.acessa.com/noticias/2026/12/345861-novas-reservas-particulares-naturais-protegem-53-mil-hectares.html",
+      "date": "2026-12-10"
     },
     {
       "region": "br",
-      "cat": "cultura",
-      "title": "Indígenas da Amazônia faziam pães e os guardavam enterrados, mostra estudo na Science",
-      "dek": "A análise de 44 amostras achou batata-mairá, mandioca, milho e pimenta, além de um indício de fermentação com saliva. O pão mais antigo datado é de 1215 a 1435; outros vão do século 17 ao 20. Ressalvas: só seis foram datados, e ainda não se sabe por que se conservaram tão bem no solo tropical.",
-      "src": "Agência Fapesp",
-      "url": "https://agencia.fapesp.br/na-amazonia-pre-colonial-indigenas-preparavam-paes-e-usavam-padaria-subterranea-para-estoca-los/59803",
-      "date": "2026-12-11"
-    },
-    {
-      "region": "mundo",
-      "cat": "saude",
-      "title": "Combate à malária evitou 15 milhões de mortes desde 2000, mas o avanço perdeu força",
-      "dek": "A OMS estima ainda 2,5 bilhões de casos evitados. Os países com transmissão caíram de 108 para 80, e a vacina já chega a 25 países. Ressalvas importantes: em 2025 houve 287 milhões de casos e 634 mil mortes, as metas não foram cumpridas, há resistência a remédios e inseticidas e só 38% do dinheiro necessário foi obtido.",
-      "src": "OMS",
-      "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+      "cat": "ambiente",
+      "title": "No Maranhão, comunidades lideram a restauração de florestas e manguezais",
+      "dek": "A ONG SamaÚma informa ter apoiado o plantio de mais de 23 milhões de sementes e mudas em mais de mil hectares desde 2021; em Tutóia, passou de 1 milhão de mudas de mangue. Ressalvas: os números são da própria ONG, sem checagem independente, e o estado liderou a taxa de desmatamento no país em 2025.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
       "date": "2026-12-09"
     },
     {
       "region": "br",
-      "cat": "pobreza",
-      "title": "BPC faz 30 anos, e tempo médio de decisão cai de 104 para 37 dias",
-      "dek": "De janeiro a novembro de 2026 foram 689 mil concessões do benefício a pessoas com deficiência, recorde da série iniciada em 2003; a fila desse grupo caiu de 791 mil para 273 mil. Ressalvas: dados do governo; os 37 dias valem para o grupo de benefícios assistenciais e não contam o tempo de espera por documentos do cidadão.",
-      "src": "Agência Gov (via INSS)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/bpc-completa-30-anos-e-tempo-medio-de-decisao-cai-para-37-dias",
-      "date": "2026-12-08"
+      "cat": "alimentar",
+      "title": "Na Amazônia, cultivo orgânico em meio à floresta favorece o solo, indicam estudos",
+      "dek": "Pesquisas apoiadas pela Fapesp em Tomé-Açu (PA) compararam agrofloresta orgânica e plantio convencional. No sistema orgânico, o açaí teve 35% mais fósforo e 38% mais cobre; o cacau convencional levou vantagem em outros minerais. Ressalvas: foram só duas fazendas, e isso não prova que um fruto é mais nutritivo que o outro.",
+      "src": "Agência Fapesp",
+      "url": "https://agencia.fapesp.br/na-amazonia-cultivo-organico-em-meio-a-floresta-favorece-o-solo-e-muda-perfil-nutricional-de-frutas/59796",
+      "date": "2026-12-10"
     },
     {
       "region": "br",
       "cat": "biodiversidade",
-      "title": "Nova espécie de cobra-cega do Rio homenageia mulher escravizada que ajudou a replantar a Floresta da Tijuca",
-      "dek": "Apesar do nome popular, a Siphonops maria é um anfíbio sem patas. Maria foi uma das 11 pessoas escravizadas que plantaram mais de 100 mil árvores entre 1861 e 1874. Ressalvas: a espécie parece existir só no estado do Rio; pouco se sabe sobre Maria; outras duas possíveis espécies ainda precisam de confirmação.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
-      "date": "2026-12-08"
+      "title": "Ararinha-azul, extinta na natureza, nasce pela primeira vez no Zoo de São Paulo",
+      "dek": "A filhote Hope nasceu no fim de outubro, com 12,4 gramas, e o zoológico passa a cuidar de 28 ararinhas. A espécie sumiu da natureza por volta do ano 2000, e estima-se que existam 330 aves vivas. Ressalvas: ela precisou de ajuda para sair do ovo e segue com alimentação assistida e monitoramento.",
+      "src": "Agência Brasil (via Acessa.com)",
+      "url": "https://www.acessa.com/noticias/2026/11/344826-extinta-na-natureza-ararinha-azul-nasce-no-zoologico-de-sao-paulo.html",
+      "date": "2026-11-24"
     },
     {
       "region": "mundo",
       "cat": "ambiente",
-      "title": "ONU lança mapa gratuito para acompanhar as áreas úmidas do planeta",
-      "dek": "O portal Global Wetland Watch mostra, em detalhe de 10 metros, 21 tipos de ambientes como rios, lagos, turfeiras e marismas, em cerca de 13 milhões de km². Segundo a ONU, mais da metade das áreas úmidas se perdeu desde 1900. Ressalvas: o mapa não protege por si só, e o comunicado não informa margem de erro.",
-      "src": "ONU Meio Ambiente (PNUMA)",
-      "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
-      "date": "2026-12-04"
+      "title": "Justiça da Nova Zelândia manda governo refazer plano de corte de emissões",
+      "dek": "A Alta Corte considerou ilegal o plano climático para 2026-2030, por haver risco real de estourar o limite de 305 milhões de toneladas de CO2 equivalente. “Promessas vagas” não bastam, escreveu o juiz. A ação é de duas entidades ambientais. Ressalvas: o plano não foi anulado, e a matéria não informa se o governo vai recorrer.",
+      "src": "Reuters (via TimesLIVE)",
+      "url": "https://www.timeslive.co.za/news/world/2026-12-09-new-zealand-court-rules-government-carbon-target-plan-unlawful/",
+      "date": "2026-12-09"
     },
     {
       "region": "mundo",
-      "cat": "ambiente",
-      "title": "Parlamento da Tailândia aprova lei que garante o direito ao ar limpo e cobra de quem polui",
-      "dek": "O texto cria regras para governos locais fiscalizarem a poluição e responsabiliza poluidores da indústria, da agricultura e do transporte com taxas e multas. A proposta popular reuniu mais de 20 mil assinaturas. Ressalvas: a lei ainda depende da aprovação do rei, e os efeitos sobre o ar só virão com a aplicação.",
-      "src": "AFP (via VnExpress)",
-      "url": "https://e.vnexpress.net/news/news/environment/thailand-passes-clean-air-bill-to-tackle-pollution-5150573.html",
-      "date": "2026-11-30"
+      "cat": "biodiversidade",
+      "title": "Maldivas confirmam o primeiro berçário de raias-manta do país",
+      "dek": "Em uma lagoa rasa, pesquisadores identificaram 354 raias de 2019 a 2022, entre elas 42 no primeiro ano de vida. É o sexto berçário reconhecido no mundo. Ressalvas: as medidas de proteção ainda são só propostas, há registro de filhotes feridos por barcos e não se sabe para onde eles vão depois.",
+      "src": "Universidade de Exeter (via Karmactive)",
+      "url": "https://www.karmactive.com/maldives-manta-ray-nursery-maamunagau-lagoon-confirmed/",
+      "date": "2026-12-07"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Lontras se espalham de novo pelo País de Gales",
+      "dek": "Sinais do animal apareceram em 93% dos locais vistoriados entre 2024 e 2026, contra cerca de 1 em cada 5 no primeiro levantamento, de 1977-78. Ressalvas: o número considera vistoriadores com habilidade comprovada; a pesquisa mostra onde há lontras, não quantas são; e duas bacias não seguiram a tendência.",
+      "src": "Nation.Cymru",
+      "url": "https://nation.cymru/news/otters-make-a-comeback-across-wales/",
+      "date": "2026-12-07"
     }
   ]
 }
