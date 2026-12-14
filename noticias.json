@@ -1,78 +1,96 @@
 {
-  "edicao": "2026-12-13",
-  "atualizado_em": "2026-12-13T06:46:37-03:00",
+  "edicao": "2026-12-14",
+  "atualizado_em": "2026-12-14T06:33:57-03:00",
   "destaque": {
     "region": "mundo",
     "cat": "saude",
-    "title": "Mapa inédito da pele abre pistas para entender por que eczema e psoríase voltam",
-    "dek": "Cientistas do Instituto Sanger e de Cambridge analisaram 3,7 milhões de células, em mais de 100 amostras, e acharam 26 “bairros” na pele, dois deles invisíveis ao microscópio comum. O atlas é aberto e saiu na Nature Medicine. Ressalvas: a ligação com o retorno das crises ainda é hipótese, e nenhum tratamento novo foi testado.",
-    "src": "Instituto Wellcome Sanger (via EurekAlert)",
-    "url": "https://www.eurekalert.org/news-releases/1155010",
-    "date": "2026-12-10"
+    "title": "Aliança das vacinas devolve apoio contra a malária e reforça o combate ao ebola",
+    "dek": "O conselho da Gavi aprovou mais US$ 350 milhões para vacinas garantidas aos países e US$ 100 milhões contra o ebola na RD Congo. Uma doação de até US$ 214 milhões recompõe o apoio à vacina da malária. Ressalvas: parte dos valores é um teto, e metade da verba do ebola só irá para vacinas se for preciso.",
+    "src": "Gavi",
+    "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
+    "date": "2026-12-11"
   },
   "noticias": [
     {
       "region": "br",
       "cat": "ambiente",
-      "title": "Brasil ganha proteção em mais 5,3 mil hectares de reservas particulares",
-      "dek": "O ICMBio certificou 12 reservas particulares (RPPNs), com imóveis em GO, MG, MT, SC e SP. Outras 830 reservas federais desse tipo já protegem 546 mil hectares. Ressalva: parte das 12 é ampliação de áreas que já existiam, e não reserva criada do zero.",
+      "title": "Brasil já tem 8,3 milhões de hectares de vegetação nativa em recuperação",
+      "dek": "Foram 3,4 milhões de hectares a mais em 12 meses, o que leva o país a 69% da meta de 12 milhões até 2030. Ressalvas: nem todo o aumento é restauração nova, porque entram vegetação que rebrotou, áreas já protegidas por lei e uma contagem mais precisa. Manter essas áreas ainda é um desafio.",
       "src": "Agência Brasil (via Acessa.com)",
-      "url": "https://www.acessa.com/noticias/2026/12/345861-novas-reservas-particulares-naturais-protegem-53-mil-hectares.html",
+      "url": "https://www.acessa.com/noticias/2026/12/345983-brasil-tem-83-milhoes-de-hectares-de-vegetacao-em-recuperacao.html",
+      "date": "2026-12-11"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "SUS prevê ampliar em dezembro a oferta de cinco remédios contra o câncer",
+      "dek": "A ampliação deve alcançar todas as unidades habilitadas em oncologia. Entre os remédios estão abemaciclibe, lanreotida e pazopanibe, além de novos usos de rituximabe e trastuzumabe. Ressalvas: é uma previsão baseada em nota técnica do Ministério da Saúde, e a matéria não traz o documento original.",
+      "src": "Futuro da Saúde",
+      "url": "https://futurodasaude.com.br/sus-deve-ampliar-oferta-de-cinco-medicamentos-oncologicos-em-dezembro/",
       "date": "2026-12-10"
     },
     {
       "region": "br",
+      "cat": "infra",
+      "title": "Luz para Todos fecha contratos e aditivos para cerca de 80 mil famílias em 15 estados",
+      "dek": "Sete novos contratos preveem ligar 8,6 mil famílias em seis estados; o restante vem de termos e aditivos para concluir obras em outros nove. O anúncio cita investimento de R$ 315,8 milhões. Ressalvas: são ligações previstas, ainda não feitas, e não há prazo informado.",
+      "src": "Agência Gov (Ministério de Minas e Energia)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/mme-firma-sete-novos-contratos-e-formaliza-aditivos-no-luz-para-todos-para-atender-cerca-de-80-mil-familias-em-15-estados",
+      "date": "2026-12-11"
+    },
+    {
+      "region": "br",
       "cat": "ambiente",
-      "title": "No Maranhão, comunidades lideram a restauração de florestas e manguezais",
-      "dek": "A ONG SamaÚma informa ter apoiado o plantio de mais de 23 milhões de sementes e mudas em mais de mil hectares desde 2021; em Tutóia, passou de 1 milhão de mudas de mangue. Ressalvas: os números são da própria ONG, sem checagem independente, e o estado liderou a taxa de desmatamento no país em 2025.",
+      "title": "Quatro projetos vão restaurar mais de 500 hectares em terras indígenas no Cerrado",
+      "dek": "Com R$ 10,4 milhões não reembolsáveis, de edital do BNDES na iniciativa Floresta Viva, o trabalho será feito em Tocantins e Mato Grosso ao longo de quatro anos. Ressalva: a restauração ainda será executada, então não há resultados para medir.",
+      "src": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projetos-vao-restaurar-500-hectares-em-terras-indigenas-no-cerrado",
+      "date": "2026-12-08"
+    },
+    {
+      "region": "br",
+      "cat": "ciencia",
+      "title": "Mulheres são 54% dos estudantes e pós-doutorandos da pós-graduação no país",
+      "dek": "O censo da Capes reúne 431 mil pessoas em 4.892 programas. Entre elas, 55% são as primeiras da família a concluir o ensino superior, e 61,5% têm ou já tiveram bolsa. Ressalva: na docência a situação se inverte, e as mulheres são 44%.",
+      "src": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres",
+      "date": "2026-12-11"
+    },
+    {
+      "region": "mundo",
+      "cat": "biodiversidade",
+      "title": "Caranguejo sem registro confirmado desde 1880 reaparece na África do Sul",
+      "dek": "Um tipo de chama-maré (Cranuca inversa) foi filmado em janeiro de 2026 em uma reserva de manguezal de cerca de 20 hectares, no porto de Durban. O achado mostra como câmeras ajudam a avaliar a restauração de mangues. Ressalva: boa parte das informações vem de entrevistas com pesquisadores e guias.",
       "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-      "date": "2026-12-09"
+      "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+      "date": "2026-12-14"
     },
     {
-      "region": "br",
-      "cat": "alimentar",
-      "title": "Na Amazônia, cultivo orgânico em meio à floresta favorece o solo, indicam estudos",
-      "dek": "Pesquisas apoiadas pela Fapesp em Tomé-Açu (PA) compararam agrofloresta orgânica e plantio convencional. No sistema orgânico, o açaí teve 35% mais fósforo e 38% mais cobre; o cacau convencional levou vantagem em outros minerais. Ressalvas: foram só duas fazendas, e isso não prova que um fruto é mais nutritivo que o outro.",
-      "src": "Agência Fapesp",
-      "url": "https://agencia.fapesp.br/na-amazonia-cultivo-organico-em-meio-a-floresta-favorece-o-solo-e-muda-perfil-nutricional-de-frutas/59796",
-      "date": "2026-12-10"
-    },
-    {
-      "region": "br",
+      "region": "mundo",
       "cat": "biodiversidade",
-      "title": "Ararinha-azul, extinta na natureza, nasce pela primeira vez no Zoo de São Paulo",
-      "dek": "A filhote Hope nasceu no fim de outubro, com 12,4 gramas, e o zoológico passa a cuidar de 28 ararinhas. A espécie sumiu da natureza por volta do ano 2000, e estima-se que existam 330 aves vivas. Ressalvas: ela precisou de ajuda para sair do ovo e segue com alimentação assistida e monitoramento.",
-      "src": "Agência Brasil (via Acessa.com)",
-      "url": "https://www.acessa.com/noticias/2026/11/344826-extinta-na-natureza-ararinha-azul-nasce-no-zoologico-de-sao-paulo.html",
-      "date": "2026-11-24"
+      "title": "Fazenda no interior da Austrália vira santuário de vida selvagem",
+      "dek": "A Australian Wildlife Conservancy comprou a estação Wooleen, com quase 129 mil hectares, onde vivem cerca de 228 espécies, cinco delas ameaçadas, e que há quase duas décadas retirou o gado. Ressalvas: os números são da própria entidade, e a reabertura a visitantes está prevista só para 2028.",
+      "src": "Australian Wildlife Conservancy (via Karmactive)",
+      "url": "https://www.karmactive.com/awc-wooleen-station-128967-hectare-western-australia-sanctuary/",
+      "date": "2026-12-07"
     },
     {
       "region": "mundo",
       "cat": "ambiente",
-      "title": "Justiça da Nova Zelândia manda governo refazer plano de corte de emissões",
-      "dek": "A Alta Corte considerou ilegal o plano climático para 2026-2030, por haver risco real de estourar o limite de 305 milhões de toneladas de CO2 equivalente. “Promessas vagas” não bastam, escreveu o juiz. A ação é de duas entidades ambientais. Ressalvas: o plano não foi anulado, e a matéria não informa se o governo vai recorrer.",
-      "src": "Reuters (via TimesLIVE)",
-      "url": "https://www.timeslive.co.za/news/world/2026-12-09-new-zealand-court-rules-government-carbon-target-plan-unlawful/",
-      "date": "2026-12-09"
+      "title": "Desmatamento na Amazônia da Colômbia cai no terceiro trimestre",
+      "dek": "Foram 5.409 hectares de julho a setembro, 2.621 a menos que no mesmo período de 2025, segundo o instituto de monitoramento Ideam. Ressalvas: a perda subiu em Vaupés, onde ventanias derrubaram árvores, e há risco de cortes no orçamento do monitoramento.",
+      "src": "La Silla Vacía (dados do Ideam)",
+      "url": "https://www.lasillavacia.com/en-vivo/deforestacion-en-la-amazonia-disminuye-32-en-tercer-trimestre-de-2026/",
+      "date": "2026-11-25"
     },
     {
       "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Maldivas confirmam o primeiro berçário de raias-manta do país",
-      "dek": "Em uma lagoa rasa, pesquisadores identificaram 354 raias de 2019 a 2022, entre elas 42 no primeiro ano de vida. É o sexto berçário reconhecido no mundo. Ressalvas: as medidas de proteção ainda são só propostas, há registro de filhotes feridos por barcos e não se sabe para onde eles vão depois.",
-      "src": "Universidade de Exeter (via Karmactive)",
-      "url": "https://www.karmactive.com/maldives-manta-ray-nursery-maamunagau-lagoon-confirmed/",
-      "date": "2026-12-07"
-    },
-    {
-      "region": "mundo",
-      "cat": "biodiversidade",
-      "title": "Lontras se espalham de novo pelo País de Gales",
-      "dek": "Sinais do animal apareceram em 93% dos locais vistoriados entre 2024 e 2026, contra cerca de 1 em cada 5 no primeiro levantamento, de 1977-78. Ressalvas: o número considera vistoriadores com habilidade comprovada; a pesquisa mostra onde há lontras, não quantas são; e duas bacias não seguiram a tendência.",
-      "src": "Nation.Cymru",
-      "url": "https://nation.cymru/news/otters-make-a-comeback-across-wales/",
-      "date": "2026-12-07"
+      "cat": "pobreza",
+      "title": "Congresso do Chile aprova creche universal ligada ao trabalho",
+      "dek": "O direito deixa de valer só em empresas com 20 ou mais trabalhadoras e passa a incluir, aos poucos, autônomas e pais, com um fundo mantido por contribuição de 0,30%. Ressalvas: na data da notícia ainda faltavam a sanção e a publicação; a implantação leva até quatro anos.",
+      "src": "T13",
+      "url": "https://www.t13.cl/noticia/nacional/fin-al-limite-20-trabajadoras-acceso-para-padres-cambia-ley-sala-cuna-universal-25-11-2026",
+      "date": "2026-11-25"
     }
   ]
 }
