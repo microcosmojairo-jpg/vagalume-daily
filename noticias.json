@@ -1,42 +1,70 @@
 {
- "edicao": "2026-12-15",
- "atualizado_em": "2026-12-15T06:40:00-03:00",
+ "edicao": "2026-12-16",
+ "atualizado_em": "2026-12-16T06:42:00-03:00",
+ "aviso": "Sete notícias desta edição são novas. Mantivemos duas dos últimos dias (vegetação em recuperação e vacinas), com a data original.",
  "destaque": {
   "region": "mundo",
-  "cat": "biodiversidade",
-  "title": "Baleia-sei, antes em perigo, passa a \"vulnerável\" depois de décadas de proteção",
-  "dek": "A população adulta de baleias-sei chegou a cerca de 45 mil, contra cerca de 15 mil em meados dos anos 1970, e a IUCN rebaixou o risco da espécie de \"em perigo\" para \"vulnerável\". Ressalvas: os números são aproximados e a espécie continua ameaçada, só em categoria mais branda.",
-  "src": "Reuters (via Internazionale)",
-  "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/sei-whale-population-triples-after-protections-scientists-say",
-  "date": "2026-12-03"
+  "cat": "ambiente",
+  "title": "Canadá fecha acordo preliminar para proteger quase 50 mil km² na bacia do rio Seal",
+  "dek": "O acordo entre os governos federal e de Manitoba prevê área protegida indígena, parques e veto à indústria de grande porte. O Canadá investiria 74,7 milhões de dólares canadenses em 11 anos. Ressalvas: é um acordo em princípio, que ainda depende da ratificação por quatro Primeiras Nações e de consultas indígenas.",
+  "src": "Parks Canada",
+  "url": "https://www.canada.ca/en/parks-canada/news/2026/12/seal-river-watershed-an-indigenous-protected-and-conserved-area-a-national-park-reserve-and-a-provincial-park.html",
+  "date": "2026-12-15"
  },
  "noticias": [
   {
+   "region": "mundo",
+   "cat": "saude",
+   "title": "EUA aprovam remédio inédito para a forma grave da doença de Sjögren",
+   "dek": "A FDA aprovou o ianalumabe (Khondaya), injeção a cada 4 semanas para adultos com essa doença autoimune, que afeta de 1 a 4 milhões de americanos, na maioria mulheres. Ressalvas: vale para os EUA; o comunicado não traz números de eficácia; há risco maior de infecção e de queda dos glóbulos brancos.",
+   "src": "FDA",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+   "date": "2026-12-15"
+  },
+  {
+   "region": "br",
+   "cat": "biodiversidade",
+   "title": "Pescadores e biólogo revelam um recife pouco conhecido a 4 km de Ipanema",
+   "dek": "Perto das Ilhas Cagarras, no Rio, há dois bancos de rodolitos (algas calcárias que abrigam peixes e crustáceos), já conhecidos dos pescadores e confirmados por um especialista da UFRJ. Ressalvas: tamanho e estado de conservação ainda não foram medidos, e o mapeamento não começou.",
+   "src": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
+   "date": "2026-12-14"
+  },
+  {
    "region": "br",
    "cat": "saude",
-   "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
-   "dek": "Os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025), e os de aids de 37.343 para 37.082. A taxa de mortes por aids caiu de 5,3 para 3,4 por 100 mil habitantes entre 2015 e 2025 (-35,1%). Ressalvas: as quedas anuais são pequenas (0,4% e 0,7%) e os dados vêm do próprio Ministério da Saúde.",
-   "src": "Agência Gov (Ministério da Saúde)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-   "date": "2026-12-01"
+   "title": "Vacina brasileira contra a esquistossomose se prepara para a fase 3",
+   "dek": "Criada na Fiocruz, a SchistoVac, à base da proteína Sm14, já foi testada em adultos no Rio e em crianças e homens adultos no Senegal. O próximo passo é um estudo de fase 3 em áreas do Senegal onde a doença é comum. Ressalvas: esse estudo ainda está previsto, e a eficácia não foi comprovada.",
+   "src": "Fiocruz (via CREMERJ)",
+   "url": "https://news.cremerj.org.br/2026/12/14/vacina-contra-esquistossomose-avanca-para-nova-etapa-de-testes-clinicos/",
+   "date": "2026-12-14"
+  },
+  {
+   "region": "br",
+   "cat": "ciencia",
+   "title": "Fiocruz cria teste que detecta resposta à leishmaniose mesmo sem sintomas",
+   "dek": "O antígeno foi avaliado em campo em Presidente Tancredo Neves (BA) e identifica a resposta de defesa do corpo ao parasita. Ressalvas: a reportagem não informa números de precisão nem o tamanho do estudo, e o resultado pode indicar contato antigo, e não infecção ativa.",
+   "src": "Correio Braziliense",
+   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7555003-fiocruz-cria-teste-para-detectar-leishmaniose-sem-sintomas.html",
+   "date": "2026-12-15"
   },
   {
    "region": "mundo",
-   "cat": "biodiversidade",
-   "title": "Estudo confirma o primeiro berçário de raias-manta das Maldivas",
-   "dek": "Quatro anos de filmagens (2019-2022) na Lagoa Maamunagau identificaram 354 raias, 42 delas filhotes com menos de 1 ano. É o primeiro berçário das Maldivas e o sexto conhecido no mundo (Journal of Fish Biology). Ressalvas: as medidas de proteção ainda são só propostas, e não se sabe quanto tempo os filhotes ficam no local.",
-   "src": "Karmactive (estudo da Manta Trust e Univ. de Exeter)",
-   "url": "https://www.karmactive.com/maldives-manta-ray-nursery-maamunagau-lagoon-confirmed/",
-   "date": "2026-12-07"
+   "cat": "saude",
+   "title": "OMS atesta a qualidade de semaglutida injetável para diabetes tipo 2",
+   "dek": "A pré-qualificação da OMS avalia segurança, eficácia e qualidade e pode facilitar compras internacionais e o acesso em países de baixa e média renda. A Novo Nordisk é a primeira a receber o selo para a semaglutida. Ressalva: o selo, por si só, não garante preço menor nem oferta imediata.",
+   "src": "Reuters (via KFGO)",
+   "url": "https://kfgo.com/2026/12/14/who-prequalifies-novo-nordisks-injectable-semaglutide-for-type-2-diabetes/",
+   "date": "2026-12-14"
   },
   {
-   "region": "mundo",
-   "cat": "pobreza",
-   "title": "Aos 80 anos, Unicef mostra que a mortalidade infantil caiu de 1 em 11 para 1 em 27",
-   "dek": "Em 1990, uma em cada 11 crianças morria antes dos 5 anos; em 2024, uma em 27. A vacinação contra difteria, tétano e coqueluche subiu de 20% (1980) para 85% (2024), e 77% das meninas cursam o ensino secundário. Ressalva: a ONU alerta que esses ganhos estão ameaçados por conflitos (45 milhões de crianças deslocadas) e pobreza extrema.",
-   "src": "ONU News",
-   "url": "https://news.un.org/en/story/2026/12/1168992",
-   "date": "2026-12-11"
+   "region": "br",
+   "cat": "paz",
+   "title": "Mortes violentas caem 12,2% no Brasil de janeiro a outubro",
+   "dek": "Foram 24.218 vítimas, com queda em 23 das 27 unidades da Federação. Os latrocínios caíram 26,7% e os homicídios dolosos, 11,7%. Ressalvas: o Centro-Oeste teve alta de 2,2%, e os dados são do Ministério da Justiça, divulgados por veículo do próprio governo.",
+   "src": "Rádio Gov (Ministério da Justiça)",
+   "url": "https://radiogov.ebc.com.br/programas/e-noticia/mortes-violentas-caem-12-2-no-brasil-entre-janeiro-e-outubro",
+   "date": "2026-11-23"
   },
   {
    "region": "mundo",
@@ -55,43 +83,6 @@
    "src": "Agência Brasil (via Acessa.com)",
    "url": "https://www.acessa.com/noticias/2026/12/345983-brasil-tem-83-milhoes-de-hectares-de-vegetacao-em-recuperacao.html",
    "date": "2026-12-11"
-  },
-  {
-   "region": "br",
-   "cat": "infra",
-   "title": "Luz para Todos fecha contratos e aditivos para cerca de 80 mil famílias em 15 estados",
-   "dek": "Sete novos contratos preveem ligar 8,6 mil famílias em seis estados; o restante vem de termos e aditivos para concluir obras em outros nove. O anúncio cita investimento de R$ 315,8 milhões. Ressalvas: são ligações previstas, ainda não feitas, e não há prazo informado.",
-   "src": "Agência Gov (Ministério de Minas e Energia)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/mme-firma-sete-novos-contratos-e-formaliza-aditivos-no-luz-para-todos-para-atender-cerca-de-80-mil-familias-em-15-estados",
-   "date": "2026-12-11"
-  },
-  {
-   "region": "br",
-   "cat": "ambiente",
-   "title": "Quatro projetos vão restaurar mais de 500 hectares em terras indígenas no Cerrado",
-   "dek": "Com R$ 10,4 milhões não reembolsáveis, de edital do BNDES na iniciativa Floresta Viva, o trabalho será feito em Tocantins e Mato Grosso ao longo de quatro anos. Ressalva: a restauração ainda será executada, então não há resultados para medir.",
-   "src": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projetos-vao-restaurar-500-hectares-em-terras-indigenas-no-cerrado",
-   "date": "2026-12-08"
-  },
-  {
-   "region": "br",
-   "cat": "saude",
-   "title": "SUS prevê ampliar em dezembro a oferta de cinco remédios contra o câncer",
-   "dek": "A ampliação deve alcançar todas as unidades habilitadas em oncologia. Entre os remédios estão abemaciclibe, lanreotida e pazopanibe, além de novos usos de rituximabe e trastuzumabe. Ressalvas: é uma previsão baseada em nota técnica do Ministério da Saúde, e a matéria não traz o documento original.",
-   "src": "Futuro da Saúde",
-   "url": "https://futurodasaude.com.br/sus-deve-ampliar-oferta-de-cinco-medicamentos-oncologicos-em-dezembro/",
-   "date": "2026-12-10"
-  },
-  {
-   "region": "br",
-   "cat": "ciencia",
-   "title": "Mulheres são 54% dos estudantes e pós-doutorandos da pós-graduação no país",
-   "dek": "O censo da Capes reúne 431 mil pessoas em 4.892 programas. Entre elas, 55% são as primeiras da família a concluir o ensino superior, e 61,5% têm ou já tiveram bolsa. Ressalva: na docência a situação se inverte, e as mulheres são 44%.",
-   "src": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres",
-   "date": "2026-12-11"
   }
- ],
- "aviso": "Hoje conseguimos conferir na fonte 4 notícias novas. Para completar, mantivemos 6 boas notícias dos últimos dias, com a data original de cada uma."
+ ]
 }
