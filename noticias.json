@@ -1,88 +1,87 @@
 {
- "edicao": "2026-12-16",
- "atualizado_em": "2026-12-16T06:42:00-03:00",
- "aviso": "Sete notícias desta edição são novas. Mantivemos duas dos últimos dias (vegetação em recuperação e vacinas), com a data original.",
+ "edicao": "2026-12-17",
+ "atualizado_em": "2026-12-17T06:37:52-03:00",
  "destaque": {
   "region": "mundo",
-  "cat": "ambiente",
-  "title": "Canadá fecha acordo preliminar para proteger quase 50 mil km² na bacia do rio Seal",
-  "dek": "O acordo entre os governos federal e de Manitoba prevê área protegida indígena, parques e veto à indústria de grande porte. O Canadá investiria 74,7 milhões de dólares canadenses em 11 anos. Ressalvas: é um acordo em princípio, que ainda depende da ratificação por quatro Primeiras Nações e de consultas indígenas.",
-  "src": "Parks Canada",
-  "url": "https://www.canada.ca/en/parks-canada/news/2026/12/seal-river-watershed-an-indigenous-protected-and-conserved-area-a-national-park-reserve-and-a-provincial-park.html",
-  "date": "2026-12-15"
+  "cat": "saude",
+  "title": "Butão é certificado pela OMS como país livre de malária",
+  "dek": "O país chegou a ter cerca de 40 mil casos em 1994 e não registra transmissão local desde novembro de 2021. Com ele, são 48 países e um território certificados. Ressalva: casos vindos de fora ainda são um risco, então a vigilância precisa continuar.",
+  "src": "OMS",
+  "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+  "date": "2026-12-16"
  },
  "noticias": [
   {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "EUA aprovam remédio inédito para a forma grave da doença de Sjögren",
-   "dek": "A FDA aprovou o ianalumabe (Khondaya), injeção a cada 4 semanas para adultos com essa doença autoimune, que afeta de 1 a 4 milhões de americanos, na maioria mulheres. Ressalvas: vale para os EUA; o comunicado não traz números de eficácia; há risco maior de infecção e de queda dos glóbulos brancos.",
-   "src": "FDA",
-   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-   "date": "2026-12-15"
-  },
-  {
    "region": "br",
    "cat": "biodiversidade",
-   "title": "Pescadores e biólogo revelam um recife pouco conhecido a 4 km de Ipanema",
-   "dek": "Perto das Ilhas Cagarras, no Rio, há dois bancos de rodolitos (algas calcárias que abrigam peixes e crustáceos), já conhecidos dos pescadores e confirmados por um especialista da UFRJ. Ressalvas: tamanho e estado de conservação ainda não foram medidos, e o mapeamento não começou.",
+   "title": "Pantanal ganha dois refúgios de onça-pintada com 44 mil hectares",
+   "dek": "As novas áreas em Mato Grosso, decretadas em 10/12, fecham uma lacuna de um corredor de 3,5 milhões de hectares que chega à Bolívia. Doadores levantaram US$ 15 milhões. Ressalvas: o plano de manejo pode levar até 5 anos, e moradores temem ataques ao gado e a pessoas.",
    "src": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
-   "date": "2026-12-14"
-  },
-  {
-   "region": "br",
-   "cat": "saude",
-   "title": "Vacina brasileira contra a esquistossomose se prepara para a fase 3",
-   "dek": "Criada na Fiocruz, a SchistoVac, à base da proteína Sm14, já foi testada em adultos no Rio e em crianças e homens adultos no Senegal. O próximo passo é um estudo de fase 3 em áreas do Senegal onde a doença é comum. Ressalvas: esse estudo ainda está previsto, e a eficácia não foi comprovada.",
-   "src": "Fiocruz (via CREMERJ)",
-   "url": "https://news.cremerj.org.br/2026/12/14/vacina-contra-esquistossomose-avanca-para-nova-etapa-de-testes-clinicos/",
-   "date": "2026-12-14"
-  },
-  {
-   "region": "br",
-   "cat": "ciencia",
-   "title": "Fiocruz cria teste que detecta resposta à leishmaniose mesmo sem sintomas",
-   "dek": "O antígeno foi avaliado em campo em Presidente Tancredo Neves (BA) e identifica a resposta de defesa do corpo ao parasita. Ressalvas: a reportagem não informa números de precisão nem o tamanho do estudo, e o resultado pode indicar contato antigo, e não infecção ativa.",
-   "src": "Correio Braziliense",
-   "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7555003-fiocruz-cria-teste-para-detectar-leishmaniose-sem-sintomas.html",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor",
    "date": "2026-12-15"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "OMS atesta a qualidade de semaglutida injetável para diabetes tipo 2",
-   "dek": "A pré-qualificação da OMS avalia segurança, eficácia e qualidade e pode facilitar compras internacionais e o acesso em países de baixa e média renda. A Novo Nordisk é a primeira a receber o selo para a semaglutida. Ressalva: o selo, por si só, não garante preço menor nem oferta imediata.",
-   "src": "Reuters (via KFGO)",
-   "url": "https://kfgo.com/2026/12/14/who-prequalifies-novo-nordisks-injectable-semaglutide-for-type-2-diabetes/",
-   "date": "2026-12-14"
-  },
-  {
-   "region": "br",
-   "cat": "paz",
-   "title": "Mortes violentas caem 12,2% no Brasil de janeiro a outubro",
-   "dek": "Foram 24.218 vítimas, com queda em 23 das 27 unidades da Federação. Os latrocínios caíram 26,7% e os homicídios dolosos, 11,7%. Ressalvas: o Centro-Oeste teve alta de 2,2%, e os dados são do Ministério da Justiça, divulgados por veículo do próprio governo.",
-   "src": "Rádio Gov (Ministério da Justiça)",
-   "url": "https://radiogov.ebc.com.br/programas/e-noticia/mortes-violentas-caem-12-2-no-brasil-entre-janeiro-e-outubro",
-   "date": "2026-11-23"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Aliança das vacinas devolve apoio contra a malária e reforça o combate ao ebola",
-   "dek": "O conselho da Gavi aprovou mais US$ 350 milhões para vacinas garantidas aos países e US$ 100 milhões contra o ebola na RD Congo. Uma doação de até US$ 214 milhões recompõe o apoio à vacina da malária. Ressalvas: parte dos valores é um teto, e metade da verba do ebola só irá para vacinas se for preciso.",
-   "src": "Gavi",
-   "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
-   "date": "2026-12-11"
   },
   {
    "region": "br",
    "cat": "ambiente",
-   "title": "Brasil já tem 8,3 milhões de hectares de vegetação nativa em recuperação",
-   "dek": "Foram 3,4 milhões de hectares a mais em 12 meses, o que leva o país a 69% da meta de 12 milhões até 2030. Ressalvas: nem todo o aumento é restauração nova, porque entram vegetação que rebrotou, áreas já protegidas por lei e uma contagem mais precisa. Manter essas áreas ainda é um desafio.",
+   "title": "Fundo Amazônia destina R$ 96,6 milhões a 40 projetos de comunidades",
+   "dek": "Os projetos, nos nove estados da Amazônia Legal, devem beneficiar mais de 4 mil pessoas, cerca de 3,4 mil delas mulheres. São 11 em terras indígenas, 11 em assentamentos e 18 de redes de organizações. Ressalva: os projetos foram selecionados agora, e os resultados ainda virão.",
    "src": "Agência Brasil (via Acessa.com)",
-   "url": "https://www.acessa.com/noticias/2026/12/345983-brasil-tem-83-milhoes-de-hectares-de-vegetacao-em-recuperacao.html",
-   "date": "2026-12-11"
+   "url": "https://www.acessa.com/economia/2026/12/346258-fundo-amazonia-destina-rs-96-milhoes-para-projetos-sustentaveis.html",
+   "date": "2026-12-15"
+  },
+  {
+   "region": "br",
+   "cat": "ambiente",
+   "title": "Senado aprova política nacional de economia circular",
+   "dek": "O projeto incentiva conserto, reúso e reciclagem, com apoio à pesquisa, incentivos fiscais e preferência em licitações para produtos reaproveitados. Ressalvas: ainda depende de sanção presidencial, e parte das regras será definida depois, em regulamento.",
+   "src": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
+   "date": "2026-12-16"
+  },
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "SUS terá receitas com desenhos para quem tem dificuldade de leitura",
+   "dek": "Símbolos vão ajudar o paciente a entender quando e como tomar os remédios. O recurso, criado por um médico de Petrolina (PE), entra no prontuário usado por mais de 80% das equipes de Saúde da Família. Ressalvas: previsto para janeiro de 2027 e depende do treinamento em cada unidade.",
+   "src": "Agência Brasil (via TV Sim Brasil)",
+   "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/16/medicos-sus-receitas-com-desenhos",
+   "date": "2026-12-16"
+  },
+  {
+   "region": "mundo",
+   "cat": "biodiversidade",
+   "title": "Órix-da-arábia, que já sumiu da natureza, melhora de novo na Lista Vermelha",
+   "dek": "Extinto na natureza nos anos 1970, o antílope passou de “vulnerável” para “quase ameaçado”. Hoje há mais de 1.200 adultos livres na Arábia Saudita, Omã, Emirados e Israel. Ressalvas: secas, obras e excesso de pasto ainda ameaçam a espécie.",
+   "src": "IUCN",
+   "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+   "date": "2026-12-03"
+  },
+  {
+   "region": "mundo",
+   "cat": "infra",
+   "title": "Energia solar instalada nos EUA passa de 300 gigawatts",
+   "dek": "O país somou 10,4 GW no 3º trimestre e chegou a 310 GW, segundo a consultoria Wood Mackenzie e a associação do setor solar. Ressalvas: o ritmo caiu 13% em relação ao mesmo período de 2025, e a instalação em residências foi a menor desde 2020.",
+   "src": "PV Tech",
+   "url": "https://www.pv-tech.org/us-solar-installations-reach-300gw-q3-2026/",
+   "date": "2026-12-08"
+  },
+  {
+   "region": "br",
+   "cat": "ciencia",
+   "title": "Nova plataforma acelera a consulta aos dados do SUS",
+   "dek": "O TabNetBD vai reunir, aos poucos, 196 conjuntos de dados usados por gestores, pesquisadores e cidadãos. Em teste, uma tabela com cerca de 1,8 bilhão de registros saiu em cerca de um segundo. Ressalvas: a mudança é gradual, e o teste foi feito pelo próprio ministério.",
+   "src": "Ministério da Saúde (via AtualMT)",
+   "url": "https://atualmt.com.br/2026/12/16/ministerio-da-saude-lanca-plataforma-que-agiliza-o-acesso-e-a-analise-de-dados-do-sus",
+   "date": "2026-12-16"
+  },
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "Recursos aplicados no SUS crescem pelo segundo ano seguido",
+   "dek": "Foram R$ 514,5 bilhões em 2024, alta de 10,35% acima da inflação, depois de 6,4% em 2023. Ressalvas: os dados são de relatório divulgado pelo próprio ministério, e as famílias ainda pagam do bolso 27% das despesas de saúde do país, sobretudo com remédios.",
+   "src": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-aumenta-financiamento-do-sus-pelo-segundo-ano-consecutivo",
+   "date": "2026-12-10"
   }
  ]
 }
