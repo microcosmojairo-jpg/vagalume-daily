@@ -1,16 +1,53 @@
 {
- "edicao": "2026-12-17",
- "atualizado_em": "2026-12-17T06:37:52-03:00",
+ "edicao": "2026-12-18",
+ "atualizado_em": "2026-12-18T06:40:00-03:00",
+ "aviso": "Hoje conferimos na fonte 4 notícias novas. Para completar a edição, reaproveitamos 6 notícias recentes da edição anterior, com as datas originais. Voltamos amanhã com mais novidades.",
  "destaque": {
-  "region": "mundo",
-  "cat": "saude",
-  "title": "Butão é certificado pela OMS como país livre de malária",
-  "dek": "O país chegou a ter cerca de 40 mil casos em 1994 e não registra transmissão local desde novembro de 2021. Com ele, são 48 países e um território certificados. Ressalva: casos vindos de fora ainda são um risco, então a vigilância precisa continuar.",
-  "src": "OMS",
-  "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
-  "date": "2026-12-16"
+  "region": "br",
+  "cat": "ambiente",
+  "title": "Mais 225 cidades passam a ter o monitoramento de riscos climáticos do Cemaden",
+  "dek": "O Cemaden passou de 1.133 para 1.358 municípios monitorados em 2026 (162 incluídos em março e 63 em novembro), alta de cerca de 20%. Cobre inundações, enxurradas e deslizamentos e alcança cerca de 65% dos 2.095 municípios prioritários. A ampliação depende de recursos do Novo PAC; a meta é cobrir todos os prioritários, sem prazo informado.",
+  "src": "Agência Gov",
+  "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
+  "date": "2026-12-17"
  },
  "noticias": [
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "SUS ganha nova versão de prontuário digital que conecta UBS a outros serviços",
+   "dek": "A versão 6.0 do Prontuário Eletrônico e-SUS APS, lançada em 16/12, passa a encaminhar pedidos de consultas e exames das UBS direto ao atendimento especializado. Já é usada em 4.208 municípios (75,53% do país). Informações do Ministério da Saúde, sem avaliação independente; gestores precisam baixar a nova versão.",
+   "src": "Agência Gov (via Ministério da Saúde)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/prontuario-eletronico-das-ubs-passa-a-encaminhar-pedidos-de-consultas-e-exames-diretamente-ao-atendimento-especializado-no-sus",
+   "date": "2026-12-17"
+  },
+  {
+   "region": "br",
+   "cat": "infra",
+   "title": "Wi-Fi Brasil chega a 2.845 cidades e conecta comunidades remotas",
+   "dek": "O programa federal de internet gratuita por satélite instalou 23,8 mil pontos de conexão em 2.845 municípios, nos 26 estados e no DF, em quatro anos. Os números são do governo e a matéria não traz dados de uso nem de qualidade da conexão.",
+   "src": "Agência Gov (via Ministério das Comunicações)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/wi-fi-brasil-programa-do-governo-federal-chega-a-2-845-municipios-e-transforma-atendimento-em-comunidades-remotas",
+   "date": "2026-12-17"
+  },
+  {
+   "region": "mundo",
+   "cat": "ciencia",
+   "title": "Vacina de mRNA reduz tumores de neuroblastoma em cerca de 70% em testes pré-clínicos",
+   "dek": "Pesquisadores do RCSI e da Queen's University Belfast testaram uma vacina de mRNA contra a proteína GPC2: tumores ficaram ~70% menores e demoraram 10 a 11 dias a mais para crescer. Atenção: estudo piloto em camundongos, sem dados em humanos ainda.",
+   "src": "ScienceDaily (RCSI, Molecular Therapy Oncology)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+   "date": "2026-12-07"
+  },
+  {
+   "region": "mundo",
+   "cat": "saude",
+   "title": "Butão é certificado pela OMS como país livre de malária",
+   "dek": "O país chegou a ter cerca de 40 mil casos em 1994 e não registra transmissão local desde novembro de 2021. Com ele, são 48 países e um território certificados. Ressalva: casos vindos de fora ainda são um risco, então a vigilância precisa continuar.",
+   "src": "OMS",
+   "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+   "date": "2026-12-16"
+  },
   {
    "region": "br",
    "cat": "biodiversidade",
@@ -39,15 +76,6 @@
    "date": "2026-12-16"
   },
   {
-   "region": "br",
-   "cat": "saude",
-   "title": "SUS terá receitas com desenhos para quem tem dificuldade de leitura",
-   "dek": "Símbolos vão ajudar o paciente a entender quando e como tomar os remédios. O recurso, criado por um médico de Petrolina (PE), entra no prontuário usado por mais de 80% das equipes de Saúde da Família. Ressalvas: previsto para janeiro de 2027 e depende do treinamento em cada unidade.",
-   "src": "Agência Brasil (via TV Sim Brasil)",
-   "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/16/medicos-sus-receitas-com-desenhos",
-   "date": "2026-12-16"
-  },
-  {
    "region": "mundo",
    "cat": "biodiversidade",
    "title": "Órix-da-arábia, que já sumiu da natureza, melhora de novo na Lista Vermelha",
@@ -64,24 +92,6 @@
    "src": "PV Tech",
    "url": "https://www.pv-tech.org/us-solar-installations-reach-300gw-q3-2026/",
    "date": "2026-12-08"
-  },
-  {
-   "region": "br",
-   "cat": "ciencia",
-   "title": "Nova plataforma acelera a consulta aos dados do SUS",
-   "dek": "O TabNetBD vai reunir, aos poucos, 196 conjuntos de dados usados por gestores, pesquisadores e cidadãos. Em teste, uma tabela com cerca de 1,8 bilhão de registros saiu em cerca de um segundo. Ressalvas: a mudança é gradual, e o teste foi feito pelo próprio ministério.",
-   "src": "Ministério da Saúde (via AtualMT)",
-   "url": "https://atualmt.com.br/2026/12/16/ministerio-da-saude-lanca-plataforma-que-agiliza-o-acesso-e-a-analise-de-dados-do-sus",
-   "date": "2026-12-16"
-  },
-  {
-   "region": "br",
-   "cat": "saude",
-   "title": "Recursos aplicados no SUS crescem pelo segundo ano seguido",
-   "dek": "Foram R$ 514,5 bilhões em 2024, alta de 10,35% acima da inflação, depois de 6,4% em 2023. Ressalvas: os dados são de relatório divulgado pelo próprio ministério, e as famílias ainda pagam do bolso 27% das despesas de saúde do país, sobretudo com remédios.",
-   "src": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-aumenta-financiamento-do-sus-pelo-segundo-ano-consecutivo",
-   "date": "2026-12-10"
   }
  ]
 }
