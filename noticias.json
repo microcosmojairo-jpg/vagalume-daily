@@ -1,43 +1,70 @@
 {
- "edicao": "2026-12-18",
- "atualizado_em": "2026-12-18T06:40:00-03:00",
- "aviso": "Hoje conferimos na fonte 4 notícias novas. Para completar a edição, reaproveitamos 6 notícias recentes da edição anterior, com as datas originais. Voltamos amanhã com mais novidades.",
+ "edicao": "2026-12-19",
+ "atualizado_em": "2026-12-19T06:40:00-03:00",
+ "aviso": "Hoje conferimos na fonte 6 notícias novas. Para completar a edição, reaproveitamos 4 notícias recentes da edição anterior, com as datas originais. Voltamos amanhã com mais novidades.",
  "destaque": {
   "region": "br",
-  "cat": "ambiente",
-  "title": "Mais 225 cidades passam a ter o monitoramento de riscos climáticos do Cemaden",
-  "dek": "O Cemaden passou de 1.133 para 1.358 municípios monitorados em 2026 (162 incluídos em março e 63 em novembro), alta de cerca de 20%. Cobre inundações, enxurradas e deslizamentos e alcança cerca de 65% dos 2.095 municípios prioritários. A ampliação depende de recursos do Novo PAC; a meta é cobrir todos os prioritários, sem prazo informado.",
-  "src": "Agência Gov",
-  "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
-  "date": "2026-12-17"
+  "cat": "saude",
+  "title": "Mortes de bebês por vírus sincicial caem 38,6% no Brasil em 2026, após vacina para gestantes",
+  "dek": "Até a semana epidemiológica 47, o Ministério da Saúde registra 113 mortes de bebês com menos de 6 meses por VSR, contra 184 no mesmo período de 2025. Casos graves caíram 44,2% (de 21.068 para 11.766). Mais de 2,1 milhões de gestantes foram vacinadas desde dezembro de 2025. Ressalva: dados parciais do ministério; a queda é atribuída à vacina, sem análise independente.",
+  "src": "Agora com Você (via Agência Brasil)",
+  "url": "https://agoracomvoce.com.br/noticia/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+  "date": "2026-12-18"
  },
  "noticias": [
   {
    "region": "br",
+   "cat": "pobreza",
+   "title": "8,8 milhões de estudantes da rede pública já estudam em tempo integral",
+   "dek": "Segundo o MEC, com base no Censo Escolar 2025, são 8,8 milhões de matrículas em tempo integral na rede pública (10,1 milhões com a privada); a meta de 25% do Plano Nacional de Educação foi superada pela primeira vez. Ressalva: balanço do próprio governo, com dados declarados pelas redes; o crescimento é de 'quase 40%' no percentual de estudantes, não nas matrículas.",
+   "src": "Agência Gov (via MEC)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40",
+   "date": "2026-12-18"
+  },
+  {
+   "region": "br",
    "cat": "saude",
-   "title": "SUS ganha nova versão de prontuário digital que conecta UBS a outros serviços",
-   "dek": "A versão 6.0 do Prontuário Eletrônico e-SUS APS, lançada em 16/12, passa a encaminhar pedidos de consultas e exames das UBS direto ao atendimento especializado. Já é usada em 4.208 municípios (75,53% do país). Informações do Ministério da Saúde, sem avaliação independente; gestores precisam baixar a nova versão.",
-   "src": "Agência Gov (via Ministério da Saúde)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/prontuario-eletronico-das-ubs-passa-a-encaminhar-pedidos-de-consultas-e-exames-diretamente-ao-atendimento-especializado-no-sus",
+   "title": "Força Nacional do SUS completa 15 anos e ganha regras permanentes em lei",
+   "dek": "O governo federal celebrou os 15 anos da Força Nacional do SUS, que age em emergências, desastres e surtos. O projeto de lei 351/2019 transforma o programa, hoje regido por decreto, em lei, com regras sobre gestão, atuação e articulação com estados e municípios. Ressalva: a matéria oficial não traz números nem deixa claro se a sanção já foi concluída.",
+   "src": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/lula-entrega-medalhas-oswaldo-cruz-e-torna-perene-a-forca-nacional-do-sus",
    "date": "2026-12-17"
   },
   {
    "region": "br",
-   "cat": "infra",
-   "title": "Wi-Fi Brasil chega a 2.845 cidades e conecta comunidades remotas",
-   "dek": "O programa federal de internet gratuita por satélite instalou 23,8 mil pontos de conexão em 2.845 municípios, nos 26 estados e no DF, em quatro anos. Os números são do governo e a matéria não traz dados de uso nem de qualidade da conexão.",
-   "src": "Agência Gov (via Ministério das Comunicações)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/wi-fi-brasil-programa-do-governo-federal-chega-a-2-845-municipios-e-transforma-atendimento-em-comunidades-remotas",
+   "cat": "pobreza",
+   "title": "Cotistas e bolsistas do ProUni têm bom desempenho no exame Enamed de medicina",
+   "dek": "Do Enamed, com 125.966 estudantes avaliados, 89% dos alunos do ProUni e 84% dos cotistas atingiram proficiência; a média geral subiu de 66,9% (2025) para 73% (2026). Ressalva: dados divulgados pelo governo, sem controle de renda ou escolaridade prévia e sem o tamanho de cada grupo.",
+   "src": "Agência Gov (via MEC e Ministério da Saúde)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
    "date": "2026-12-17"
   },
   {
    "region": "mundo",
-   "cat": "ciencia",
-   "title": "Vacina de mRNA reduz tumores de neuroblastoma em cerca de 70% em testes pré-clínicos",
-   "dek": "Pesquisadores do RCSI e da Queen's University Belfast testaram uma vacina de mRNA contra a proteína GPC2: tumores ficaram ~70% menores e demoraram 10 a 11 dias a mais para crescer. Atenção: estudo piloto em camundongos, sem dados em humanos ainda.",
-   "src": "ScienceDaily (RCSI, Molecular Therapy Oncology)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-   "date": "2026-12-07"
+   "cat": "saude",
+   "title": "Namíbia elimina o tracoma como problema de saúde pública, diz a OMS",
+   "dek": "A OMS reconheceu a eliminação do tracoma, principal causa infecciosa de cegueira, na Namíbia. Globalmente, as pessoas em risco caíram de 1,5 bilhão (2002) para 92 milhões (março de 2026). Ressalva: a vigilância continua, sobretudo nas fronteiras, e quem já tem a forma avançada segue precisando de cirurgia.",
+   "src": "OMS",
+   "url": "https://www.who.int/philippines/news/detail-global/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+   "date": "2026-12-02"
+  },
+  {
+   "region": "mundo",
+   "cat": "saude",
+   "title": "Guiana é certificada pela OMS por eliminar a transmissão de HIV e sífilis de mãe para filho",
+   "dek": "De 2022 a 2025, 679 gestantes com HIV receberam tratamento (100%) e houve 13 infecções perinatais por HIV e 9 casos de sífilis congênita entre 54.474 nascimentos; a cobertura de pré-natal e testagem foi de 97%. Ressalva: eliminação não é erradicação; o governo reconhece que novas infecções ainda ocorrem. Relato do jornal guianense sobre a cerimônia.",
+   "src": "Kaieteur News (OMS)",
+   "url": "https://kaieteurnewsonline.com/2026/12/02/who-certifies-guyanas-elimination-of-mother-to-child-hiv-syphilis-transmission/",
+   "date": "2026-12-02"
+  },
+  {
+   "region": "br",
+   "cat": "ambiente",
+   "title": "Mais 225 cidades passam a ter o monitoramento de riscos climáticos do Cemaden",
+   "dek": "O Cemaden passou de 1.133 para 1.358 municípios monitorados em 2026 (162 incluídos em março e 63 em novembro), alta de cerca de 20%. Cobre inundações, enxurradas e deslizamentos e alcança cerca de 65% dos 2.095 municípios prioritários. A ampliação depende de recursos do Novo PAC; a meta é cobrir todos os prioritários, sem prazo informado.",
+   "src": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
+   "date": "2026-12-17"
   },
   {
    "region": "mundo",
@@ -58,24 +85,6 @@
    "date": "2026-12-15"
   },
   {
-   "region": "br",
-   "cat": "ambiente",
-   "title": "Fundo Amazônia destina R$ 96,6 milhões a 40 projetos de comunidades",
-   "dek": "Os projetos, nos nove estados da Amazônia Legal, devem beneficiar mais de 4 mil pessoas, cerca de 3,4 mil delas mulheres. São 11 em terras indígenas, 11 em assentamentos e 18 de redes de organizações. Ressalva: os projetos foram selecionados agora, e os resultados ainda virão.",
-   "src": "Agência Brasil (via Acessa.com)",
-   "url": "https://www.acessa.com/economia/2026/12/346258-fundo-amazonia-destina-rs-96-milhoes-para-projetos-sustentaveis.html",
-   "date": "2026-12-15"
-  },
-  {
-   "region": "br",
-   "cat": "ambiente",
-   "title": "Senado aprova política nacional de economia circular",
-   "dek": "O projeto incentiva conserto, reúso e reciclagem, com apoio à pesquisa, incentivos fiscais e preferência em licitações para produtos reaproveitados. Ressalvas: ainda depende de sanção presidencial, e parte das regras será definida depois, em regulamento.",
-   "src": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
-   "date": "2026-12-16"
-  },
-  {
    "region": "mundo",
    "cat": "biodiversidade",
    "title": "Órix-da-arábia, que já sumiu da natureza, melhora de novo na Lista Vermelha",
@@ -83,15 +92,6 @@
    "src": "IUCN",
    "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
    "date": "2026-12-03"
-  },
-  {
-   "region": "mundo",
-   "cat": "infra",
-   "title": "Energia solar instalada nos EUA passa de 300 gigawatts",
-   "dek": "O país somou 10,4 GW no 3º trimestre e chegou a 310 GW, segundo a consultoria Wood Mackenzie e a associação do setor solar. Ressalvas: o ritmo caiu 13% em relação ao mesmo período de 2025, e a instalação em residências foi a menor desde 2020.",
-   "src": "PV Tech",
-   "url": "https://www.pv-tech.org/us-solar-installations-reach-300gw-q3-2026/",
-   "date": "2026-12-08"
   }
  ]
 }
