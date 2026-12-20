@@ -1,17 +1,35 @@
 {
- "edicao": "2026-12-19",
- "atualizado_em": "2026-12-19T06:40:00-03:00",
- "aviso": "Hoje conferimos na fonte 6 notícias novas. Para completar a edição, reaproveitamos 4 notícias recentes da edição anterior, com as datas originais. Voltamos amanhã com mais novidades.",
+ "edicao": "2026-12-20",
+ "atualizado_em": "2026-12-20T07:00:00-03:00",
+ "aviso": "Domingo com poucas notícias que conseguimos conferir na fonte: hoje temos 1 nova (iguanas da Jamaica) e reaproveitamos 9 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
  "destaque": {
-  "region": "br",
+  "region": "mundo",
   "cat": "saude",
-  "title": "Mortes de bebês por vírus sincicial caem 38,6% no Brasil em 2026, após vacina para gestantes",
-  "dek": "Até a semana epidemiológica 47, o Ministério da Saúde registra 113 mortes de bebês com menos de 6 meses por VSR, contra 184 no mesmo período de 2025. Casos graves caíram 44,2% (de 21.068 para 11.766). Mais de 2,1 milhões de gestantes foram vacinadas desde dezembro de 2025. Ressalva: dados parciais do ministério; a queda é atribuída à vacina, sem análise independente.",
-  "src": "Agora com Você (via Agência Brasil)",
-  "url": "https://agoracomvoce.com.br/noticia/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-  "date": "2026-12-18"
+  "title": "Butão é certificado pela OMS como país livre de malária",
+  "dek": "O país chegou a ter cerca de 40 mil casos em 1994 e não registra transmissão local desde novembro de 2021. Com ele, são 48 países e um território certificados. Ressalva: casos vindos de fora ainda são um risco, então a vigilância precisa continuar.",
+  "src": "OMS",
+  "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+  "date": "2026-12-16"
  },
  "noticias": [
+  {
+   "region": "mundo",
+   "cat": "biodiversidade",
+   "title": "Mais de 1.000 iguanas-de-rocha jamaicanas já foram devolvidas à natureza",
+   "dek": "A Jamaica comemora a marca de mais de 1.000 iguanas Cyclura collei reintroduzidas, a primeira acima desse número; em 14/11 foram soltas 33 em Hellshire Hills, a maior floresta tropical seca intacta da ilha. A espécie foi redescoberta em 1990 com poucos indivíduos. Ressalva: o marco vem sobretudo de zoológicos parceiros do programa, sem contagem independente.",
+   "src": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+   "date": "2026-12-02"
+  },
+  {
+   "region": "br",
+   "cat": "saude",
+   "title": "Mortes de bebês por vírus sincicial caem 38,6% no Brasil em 2026, após vacina para gestantes",
+   "dek": "Até a semana epidemiológica 47, o Ministério da Saúde registra 113 mortes de bebês com menos de 6 meses por VSR, contra 184 no mesmo período de 2025. Casos graves caíram 44,2% (de 21.068 para 11.766). Mais de 2,1 milhões de gestantes foram vacinadas desde dezembro de 2025. Ressalva: dados parciais do ministério; a queda é atribuída à vacina, sem análise independente.",
+   "src": "Agora com Você (via Agência Brasil)",
+   "url": "https://agoracomvoce.com.br/noticia/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+   "date": "2026-12-18"
+  },
   {
    "region": "br",
    "cat": "pobreza",
@@ -65,15 +83,6 @@
    "src": "Agência Gov",
    "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
    "date": "2026-12-17"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Butão é certificado pela OMS como país livre de malária",
-   "dek": "O país chegou a ter cerca de 40 mil casos em 1994 e não registra transmissão local desde novembro de 2021. Com ele, são 48 países e um território certificados. Ressalva: casos vindos de fora ainda são um risco, então a vigilância precisa continuar.",
-   "src": "OMS",
-   "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
-   "date": "2026-12-16"
   },
   {
    "region": "br",
