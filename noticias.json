@@ -1,106 +1,97 @@
 {
- "edicao": "2026-12-20",
- "atualizado_em": "2026-12-20T07:00:00-03:00",
- "aviso": "Domingo com poucas notícias que conseguimos conferir na fonte: hoje temos 1 nova (iguanas da Jamaica) e reaproveitamos 9 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
- "destaque": {
-  "region": "mundo",
-  "cat": "saude",
-  "title": "Butão é certificado pela OMS como país livre de malária",
-  "dek": "O país chegou a ter cerca de 40 mil casos em 1994 e não registra transmissão local desde novembro de 2021. Com ele, são 48 países e um território certificados. Ressalva: casos vindos de fora ainda são um risco, então a vigilância precisa continuar.",
-  "src": "OMS",
-  "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
-  "date": "2026-12-16"
- },
- "noticias": [
-  {
-   "region": "mundo",
-   "cat": "biodiversidade",
-   "title": "Mais de 1.000 iguanas-de-rocha jamaicanas já foram devolvidas à natureza",
-   "dek": "A Jamaica comemora a marca de mais de 1.000 iguanas Cyclura collei reintroduzidas, a primeira acima desse número; em 14/11 foram soltas 33 em Hellshire Hills, a maior floresta tropical seca intacta da ilha. A espécie foi redescoberta em 1990 com poucos indivíduos. Ressalva: o marco vem sobretudo de zoológicos parceiros do programa, sem contagem independente.",
-   "src": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
-   "date": "2026-12-02"
+  "edicao": "2026-12-21",
+  "atualizado_em": "2026-12-21T06:40:00-03:00",
+  "aviso": "Segunda-feira com poucas notícias novas que conseguimos conferir na fonte: hoje temos 3 novas e reaproveitamos 7 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
+  "destaque": {
+    "region": "br",
+    "cat": "ciencia",
+    "title": "Prêmio Jovem Cientista: mulheres vencem nas três categorias, com IA a serviço do bem comum",
+    "dek": "Na 32ª edição do prêmio (CNPq e MCTI), entregue em Brasília em 16/12, venceram Amanda Ambriola (UFABC), Manuela Antonelli, 20 anos, que criou um app gratuito para pessoas com autismo formarem frases, e Eloá da Silva, 17 anos, que criou uma ferramenta tátil para ensinar programação a estudantes cegos. Ressalva: o teste da ferramenta teve só 49 jovens.",
+    "src": "O Povo (via Agência Brasil)",
+    "url": "https://www.opovo.com.br/noticias/brasil/2026/12/17/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias.html",
+    "date": "2026-12-17"
   },
-  {
-   "region": "br",
-   "cat": "saude",
-   "title": "Mortes de bebês por vírus sincicial caem 38,6% no Brasil em 2026, após vacina para gestantes",
-   "dek": "Até a semana epidemiológica 47, o Ministério da Saúde registra 113 mortes de bebês com menos de 6 meses por VSR, contra 184 no mesmo período de 2025. Casos graves caíram 44,2% (de 21.068 para 11.766). Mais de 2,1 milhões de gestantes foram vacinadas desde dezembro de 2025. Ressalva: dados parciais do ministério; a queda é atribuída à vacina, sem análise independente.",
-   "src": "Agora com Você (via Agência Brasil)",
-   "url": "https://agoracomvoce.com.br/noticia/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-   "date": "2026-12-18"
-  },
-  {
-   "region": "br",
-   "cat": "pobreza",
-   "title": "8,8 milhões de estudantes da rede pública já estudam em tempo integral",
-   "dek": "Segundo o MEC, com base no Censo Escolar 2025, são 8,8 milhões de matrículas em tempo integral na rede pública (10,1 milhões com a privada); a meta de 25% do Plano Nacional de Educação foi superada pela primeira vez. Ressalva: balanço do próprio governo, com dados declarados pelas redes; o crescimento é de 'quase 40%' no percentual de estudantes, não nas matrículas.",
-   "src": "Agência Gov (via MEC)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40",
-   "date": "2026-12-18"
-  },
-  {
-   "region": "br",
-   "cat": "saude",
-   "title": "Força Nacional do SUS completa 15 anos e ganha regras permanentes em lei",
-   "dek": "O governo federal celebrou os 15 anos da Força Nacional do SUS, que age em emergências, desastres e surtos. O projeto de lei 351/2019 transforma o programa, hoje regido por decreto, em lei, com regras sobre gestão, atuação e articulação com estados e municípios. Ressalva: a matéria oficial não traz números nem deixa claro se a sanção já foi concluída.",
-   "src": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/lula-entrega-medalhas-oswaldo-cruz-e-torna-perene-a-forca-nacional-do-sus",
-   "date": "2026-12-17"
-  },
-  {
-   "region": "br",
-   "cat": "pobreza",
-   "title": "Cotistas e bolsistas do ProUni têm bom desempenho no exame Enamed de medicina",
-   "dek": "Do Enamed, com 125.966 estudantes avaliados, 89% dos alunos do ProUni e 84% dos cotistas atingiram proficiência; a média geral subiu de 66,9% (2025) para 73% (2026). Ressalva: dados divulgados pelo governo, sem controle de renda ou escolaridade prévia e sem o tamanho de cada grupo.",
-   "src": "Agência Gov (via MEC e Ministério da Saúde)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
-   "date": "2026-12-17"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Namíbia elimina o tracoma como problema de saúde pública, diz a OMS",
-   "dek": "A OMS reconheceu a eliminação do tracoma, principal causa infecciosa de cegueira, na Namíbia. Globalmente, as pessoas em risco caíram de 1,5 bilhão (2002) para 92 milhões (março de 2026). Ressalva: a vigilância continua, sobretudo nas fronteiras, e quem já tem a forma avançada segue precisando de cirurgia.",
-   "src": "OMS",
-   "url": "https://www.who.int/philippines/news/detail-global/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
-   "date": "2026-12-02"
-  },
-  {
-   "region": "mundo",
-   "cat": "saude",
-   "title": "Guiana é certificada pela OMS por eliminar a transmissão de HIV e sífilis de mãe para filho",
-   "dek": "De 2022 a 2025, 679 gestantes com HIV receberam tratamento (100%) e houve 13 infecções perinatais por HIV e 9 casos de sífilis congênita entre 54.474 nascimentos; a cobertura de pré-natal e testagem foi de 97%. Ressalva: eliminação não é erradicação; o governo reconhece que novas infecções ainda ocorrem. Relato do jornal guianense sobre a cerimônia.",
-   "src": "Kaieteur News (OMS)",
-   "url": "https://kaieteurnewsonline.com/2026/12/02/who-certifies-guyanas-elimination-of-mother-to-child-hiv-syphilis-transmission/",
-   "date": "2026-12-02"
-  },
-  {
-   "region": "br",
-   "cat": "ambiente",
-   "title": "Mais 225 cidades passam a ter o monitoramento de riscos climáticos do Cemaden",
-   "dek": "O Cemaden passou de 1.133 para 1.358 municípios monitorados em 2026 (162 incluídos em março e 63 em novembro), alta de cerca de 20%. Cobre inundações, enxurradas e deslizamentos e alcança cerca de 65% dos 2.095 municípios prioritários. A ampliação depende de recursos do Novo PAC; a meta é cobrir todos os prioritários, sem prazo informado.",
-   "src": "Agência Gov",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
-   "date": "2026-12-17"
-  },
-  {
-   "region": "br",
-   "cat": "biodiversidade",
-   "title": "Pantanal ganha dois refúgios de onça-pintada com 44 mil hectares",
-   "dek": "As novas áreas em Mato Grosso, decretadas em 10/12, fecham uma lacuna de um corredor de 3,5 milhões de hectares que chega à Bolívia. Doadores levantaram US$ 15 milhões. Ressalvas: o plano de manejo pode levar até 5 anos, e moradores temem ataques ao gado e a pessoas.",
-   "src": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor",
-   "date": "2026-12-15"
-  },
-  {
-   "region": "mundo",
-   "cat": "biodiversidade",
-   "title": "Órix-da-arábia, que já sumiu da natureza, melhora de novo na Lista Vermelha",
-   "dek": "Extinto na natureza nos anos 1970, o antílope passou de “vulnerável” para “quase ameaçado”. Hoje há mais de 1.200 adultos livres na Arábia Saudita, Omã, Emirados e Israel. Ressalvas: secas, obras e excesso de pasto ainda ameaçam a espécie.",
-   "src": "IUCN",
-   "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
-   "date": "2026-12-03"
-  }
- ]
+  "noticias": [
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
+      "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids, de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil habitantes entre 2015 e 2025 (-35,1%). Ressalva: as quedas anuais são pequenas (0,4% e 0,7%) e os dados vêm do próprio governo.",
+      "src": "Agência Gov (via Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "OMS faz balanço de fim de ano com ganhos em saúde global apesar das crises",
+      "dek": "Segundo o diretor-geral da OMS, a expectativa de vida global foi de 73,3 anos em 2023, quase no nível pré-pandemia; a campanha de vacinação Big Catch-Up chegou a cerca de 21 milhões de crianças em 36 países; oito países eliminaram o tracoma. Ressalva: os dados são declarações da OMS, sem verificação independente, e houve 1.630 ataques a serviços de saúde no ano.",
+      "src": "The Star (via Xinhua)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises",
+      "date": "2026-12-17"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "Butão é certificado pela OMS como país livre de malária",
+      "dek": "O país chegou a ter cerca de 40 mil casos em 1994 e não registra transmissão local desde novembro de 2021. Com ele, são 48 países e um território certificados. Ressalva: casos vindos de fora ainda são um risco, então a vigilância precisa continuar.",
+      "src": "OMS",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "date": "2026-12-16"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Mortes de bebês por vírus sincicial caem 38,6% no Brasil em 2026, após vacina para gestantes",
+      "dek": "Até a semana epidemiológica 47, o Ministério da Saúde registra 113 mortes de bebês com menos de 6 meses por VSR, contra 184 no mesmo período de 2025. Casos graves caíram 44,2% (de 21.068 para 11.766). Mais de 2,1 milhões de gestantes foram vacinadas desde dezembro de 2025. Ressalva: dados parciais do ministério; a queda é atribuída à vacina, sem análise independente.",
+      "src": "Agora com Você (via Agência Brasil)",
+      "url": "https://agoracomvoce.com.br/noticia/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+      "date": "2026-12-18"
+    },
+    {
+      "region": "br",
+      "cat": "pobreza",
+      "title": "8,8 milhões de estudantes da rede pública já estudam em tempo integral",
+      "dek": "Segundo o MEC, com base no Censo Escolar 2025, são 8,8 milhões de matrículas em tempo integral na rede pública (10,1 milhões com a privada); a meta de 25% do Plano Nacional de Educação foi superada pela primeira vez. Ressalva: balanço do próprio governo, com dados declarados pelas redes; o crescimento é de 'quase 40%' no percentual de estudantes, não nas matrículas.",
+      "src": "Agência Gov (via MEC)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40",
+      "date": "2026-12-18"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Força Nacional do SUS completa 15 anos e ganha regras permanentes em lei",
+      "dek": "O governo federal celebrou os 15 anos da Força Nacional do SUS, que age em emergências, desastres e surtos. O projeto de lei 351/2019 transforma o programa, hoje regido por decreto, em lei, com regras sobre gestão, atuação e articulação com estados e municípios. Ressalva: a matéria oficial não traz números nem deixa claro se a sanção já foi concluída.",
+      "src": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/lula-entrega-medalhas-oswaldo-cruz-e-torna-perene-a-forca-nacional-do-sus",
+      "date": "2026-12-17"
+    },
+    {
+      "region": "br",
+      "cat": "pobreza",
+      "title": "Cotistas e bolsistas do ProUni têm bom desempenho no exame Enamed de medicina",
+      "dek": "Do Enamed, com 125.966 estudantes avaliados, 89% dos alunos do ProUni e 84% dos cotistas atingiram proficiência; a média geral subiu de 66,9% (2025) para 73% (2026). Ressalva: dados divulgados pelo governo, sem controle de renda ou escolaridade prévia e sem o tamanho de cada grupo.",
+      "src": "Agência Gov (via MEC e Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
+      "date": "2026-12-17"
+    },
+    {
+      "region": "br",
+      "cat": "ambiente",
+      "title": "Mais 225 cidades passam a ter o monitoramento de riscos climáticos do Cemaden",
+      "dek": "O Cemaden passou de 1.133 para 1.358 municípios monitorados em 2026 (162 incluídos em março e 63 em novembro), alta de cerca de 20%. Cobre inundações, enxurradas e deslizamentos e alcança cerca de 65% dos 2.095 municípios prioritários. A ampliação depende de recursos do Novo PAC; a meta é cobrir todos os prioritários, sem prazo informado.",
+      "src": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
+      "date": "2026-12-17"
+    },
+    {
+      "region": "br",
+      "cat": "biodiversidade",
+      "title": "Pantanal ganha dois refúgios de onça-pintada com 44 mil hectares",
+      "dek": "As novas áreas em Mato Grosso, decretadas em 10/12, fecham uma lacuna de um corredor de 3,5 milhões de hectares que chega à Bolívia. Doadores levantaram US$ 15 milhões. Ressalvas: o plano de manejo pode levar até 5 anos, e moradores temem ataques ao gado e a pessoas.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor",
+      "date": "2026-12-15"
+    }
+  ]
 }
