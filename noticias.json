@@ -1,33 +1,51 @@
 {
-  "edicao": "2026-12-21",
-  "atualizado_em": "2026-12-21T06:40:00-03:00",
-  "aviso": "Segunda-feira com poucas notícias novas que conseguimos conferir na fonte: hoje temos 3 novas e reaproveitamos 7 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
+  "edicao": "2026-12-22",
+  "atualizado_em": "2026-12-22T06:45:00-03:00",
+  "aviso": "Terça-feira com poucas notícias novas que conseguimos conferir na fonte: hoje temos 4 novas e reaproveitamos 6 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
   "destaque": {
-    "region": "br",
-    "cat": "ciencia",
-    "title": "Prêmio Jovem Cientista: mulheres vencem nas três categorias, com IA a serviço do bem comum",
-    "dek": "Na 32ª edição do prêmio (CNPq e MCTI), entregue em Brasília em 16/12, venceram Amanda Ambriola (UFABC), Manuela Antonelli, 20 anos, que criou um app gratuito para pessoas com autismo formarem frases, e Eloá da Silva, 17 anos, que criou uma ferramenta tátil para ensinar programação a estudantes cegos. Ressalva: o teste da ferramenta teve só 49 jovens.",
-    "src": "O Povo (via Agência Brasil)",
-    "url": "https://www.opovo.com.br/noticias/brasil/2026/12/17/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias.html",
+    "region": "mundo",
+    "cat": "ambiente",
+    "title": "Desmatamento global caiu 15% em 2025 e Amazônia brasileira tem o menor nível da série histórica",
+    "dek": "Balanço anual da Mongabay: a perda global de floresta caiu 15% em 2025 (pouco mais de 7 milhões de hectares), a maior queda anual desde 2018-20. A Amazônia brasileira perdeu 3.335 km² nos 12 meses até julho de 2026 (-42%) e o Cerrado, 5.516 km² (-24%), ambos os menores registros. Ressalvas: parte da melhora vem de poucos países e da recuperação após os incêndios de 2024; a Indonésia teve alta de 66% e um El Niño forte pode trazer riscos em 2027.",
+    "src": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
     "date": "2026-12-17"
   },
   "noticias": [
     {
-      "region": "br",
-      "cat": "saude",
-      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
-      "dek": "Segundo o Ministério da Saúde, os novos casos de HIV foram de 39.198 (2024) para 39.051 (2025) e os de aids, de 37.343 para 37.082. A mortalidade por aids caiu de 5,3 para 3,4 por 100 mil habitantes entre 2015 e 2025 (-35,1%). Ressalva: as quedas anuais são pequenas (0,4% e 0,7%) e os dados vêm do próprio governo.",
-      "src": "Agência Gov (via Ministério da Saúde)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-      "date": "2026-12-01"
+      "region": "mundo",
+      "cat": "ambiente",
+      "title": "Alemanha bate recorde de novas instalações de energia eólica e solar em 2026",
+      "dek": "Segundo dados preliminares da associação BDEW, a Alemanha instalou cerca de 6 GW de eólica em terra e 2,4 GW de eólica no mar (só 2015 teve adição parecida, com 2,3 GW); a solar também bateu recorde, sem valor informado na matéria. Ressalvas: dados preliminares e o país está reformulando sua principal lei de renováveis.",
+      "src": "Recharge",
+      "url": "https://www.rechargenews.com/energy-transition/german-offshore-wind-onshore-wind-and-solar-installations-hit-record-highs-in-2026/2-1-2090088",
+      "date": "2026-12-16"
     },
     {
-      "region": "mundo",
+      "region": "br",
       "cat": "saude",
-      "title": "OMS faz balanço de fim de ano com ganhos em saúde global apesar das crises",
-      "dek": "Segundo o diretor-geral da OMS, a expectativa de vida global foi de 73,3 anos em 2023, quase no nível pré-pandemia; a campanha de vacinação Big Catch-Up chegou a cerca de 21 milhões de crianças em 36 países; oito países eliminaram o tracoma. Ressalva: os dados são declarações da OMS, sem verificação independente, e houve 1.630 ataques a serviços de saúde no ano.",
-      "src": "The Star (via Xinhua)",
-      "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises",
+      "title": "Casos de dengue caem 55% e mortes, 64% em Minas Gerais em 2026",
+      "dek": "Segundo a Secretaria de Saúde de MG, até 9/12 foram 75.217 casos prováveis e 54 mortes, contra 166.981 casos e 148 óbitos em todo 2025. Ressalvas: 2026 ainda não acabou (dados parciais), a ligação com as ações do governo é interpretação oficial, sem análise independente.",
+      "src": "Metrópoles",
+      "url": "https://www.metropoles.com/minas-gerais/casos-de-dengue-caem-55-e-mortes-tem-reducao-de-64-em-mg",
+      "date": "2026-12-21"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Brasil pode fechar 2026 com o menor número de casos de malária em quase 50 anos",
+      "dek": "Foram cerca de 95,6 mil casos até 8/12, com chance de fechar o ano abaixo de 100 mil; em 2025 foram cerca de 118 mil (-15% sobre 2024). Entre indígenas a queda foi de 34% de 2023 a 2026. Ressalvas: dados de 2026 são parciais, a matéria cita 47 e 48 anos de forma inconsistente, e a doença segue concentrada em garimpos e fronteiras.",
+      "src": "IstoÉ (via Agência Brasil)",
+      "url": "https://istoe.com.br/brasil-menor-numero-casos-malaria-48-anos-2026",
+      "date": "2026-12-20"
+    },
+    {
+      "region": "br",
+      "cat": "ciencia",
+      "title": "Prêmio Jovem Cientista: mulheres vencem nas três categorias, com IA a serviço do bem comum",
+      "dek": "Na 32ª edição do prêmio (CNPq e MCTI), entregue em Brasília em 16/12, venceram Amanda Ambriola (UFABC), Manuela Antonelli, 20 anos, que criou um app gratuito para pessoas com autismo formarem frases, e Eloá da Silva, 17 anos, que criou uma ferramenta tátil para ensinar programação a estudantes cegos. Ressalva: o teste da ferramenta teve só 49 jovens.",
+      "src": "O Povo (via Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/17/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias.html",
       "date": "2026-12-17"
     },
     {
@@ -59,21 +77,12 @@
     },
     {
       "region": "br",
-      "cat": "saude",
-      "title": "Força Nacional do SUS completa 15 anos e ganha regras permanentes em lei",
-      "dek": "O governo federal celebrou os 15 anos da Força Nacional do SUS, que age em emergências, desastres e surtos. O projeto de lei 351/2019 transforma o programa, hoje regido por decreto, em lei, com regras sobre gestão, atuação e articulação com estados e municípios. Ressalva: a matéria oficial não traz números nem deixa claro se a sanção já foi concluída.",
-      "src": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/lula-entrega-medalhas-oswaldo-cruz-e-torna-perene-a-forca-nacional-do-sus",
-      "date": "2026-12-17"
-    },
-    {
-      "region": "br",
-      "cat": "pobreza",
-      "title": "Cotistas e bolsistas do ProUni têm bom desempenho no exame Enamed de medicina",
-      "dek": "Do Enamed, com 125.966 estudantes avaliados, 89% dos alunos do ProUni e 84% dos cotistas atingiram proficiência; a média geral subiu de 66,9% (2025) para 73% (2026). Ressalva: dados divulgados pelo governo, sem controle de renda ou escolaridade prévia e sem o tamanho de cada grupo.",
-      "src": "Agência Gov (via MEC e Ministério da Saúde)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
-      "date": "2026-12-17"
+      "cat": "biodiversidade",
+      "title": "Pantanal ganha dois refúgios de onça-pintada com 44 mil hectares",
+      "dek": "As novas áreas em Mato Grosso, decretadas em 10/12, fecham uma lacuna de um corredor de 3,5 milhões de hectares que chega à Bolívia. Doadores levantaram US$ 15 milhões. Ressalvas: o plano de manejo pode levar até 5 anos, e moradores temem ataques ao gado e a pessoas.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor",
+      "date": "2026-12-15"
     },
     {
       "region": "br",
@@ -83,15 +92,6 @@
       "src": "Agência Gov",
       "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
       "date": "2026-12-17"
-    },
-    {
-      "region": "br",
-      "cat": "biodiversidade",
-      "title": "Pantanal ganha dois refúgios de onça-pintada com 44 mil hectares",
-      "dek": "As novas áreas em Mato Grosso, decretadas em 10/12, fecham uma lacuna de um corredor de 3,5 milhões de hectares que chega à Bolívia. Doadores levantaram US$ 15 milhões. Ressalvas: o plano de manejo pode levar até 5 anos, e moradores temem ataques ao gado e a pessoas.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor",
-      "date": "2026-12-15"
     }
   ]
 }
