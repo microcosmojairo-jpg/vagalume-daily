@@ -1,17 +1,35 @@
 {
-  "edicao": "2026-12-22",
-  "atualizado_em": "2026-12-22T06:45:00-03:00",
-  "aviso": "Terça-feira com poucas notícias novas que conseguimos conferir na fonte: hoje temos 4 novas e reaproveitamos 6 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
+  "edicao": "2026-12-23",
+  "atualizado_em": "2026-12-23T06:45:00-03:00",
+  "aviso": "Quarta-feira com poucas notícias novas que conseguimos conferir na fonte: hoje temos 2 novas e reaproveitamos 9 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
   "destaque": {
     "region": "mundo",
-    "cat": "ambiente",
-    "title": "Desmatamento global caiu 15% em 2025 e Amazônia brasileira tem o menor nível da série histórica",
-    "dek": "Balanço da Mongabay: a perda global de floresta caiu 15% em 2025, maior queda desde 2018-20. A Amazônia brasileira perdeu 3.335 km² até julho de 2026 (-42%) e o Cerrado, 5.516 km² (-24%), os menores registros. Ressalvas: poucos países explicam a melhora; a Indonésia teve alta de 66%.",
-    "src": "Mongabay",
-    "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
+    "cat": "saude",
+    "title": "OMS faz balanço de 2026: vida média global volta ao nível pré-pandemia e vacina da malária evita 1 em 8 mortes infantis",
+    "dek": "Em briefing em Genebra (16/12), a OMS citou expectativa de vida global de 73,3 anos (2023), 160 milhões de doses para 21 milhões de crianças em 36 países, 190 mil pessoas com injeção semestral de prevenção ao HIV e oito países livres de tracoma. Ressalvas: dados do próprio diretor-geral; conflitos, cortes de verba e o surto de ebola na RDC seguem como ameaças.",
+    "src": "The Star (via Xinhua)",
+    "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises",
     "date": "2026-12-17"
   },
   "noticias": [
+    {
+      "region": "br",
+      "cat": "paz",
+      "title": "Mortes violentas intencionais caem 9,4% de janeiro a novembro de 2026, menor número da série desde 2015",
+      "dek": "Foram 34.185 casos contra 37.730 no mesmo período de 2025, 42,1% abaixo do pico de 2017; roubo de veículos caiu 22,1%. Ressalvas: dados parciais (11 meses) do Ministério da Justiça (Sinesp), sem análise independente; a categoria inclui mortes por intervenção policial e o texto não prova a causa da queda.",
+      "src": "O Povo (via Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/21/amp/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano.html",
+      "date": "2026-12-21"
+    },
+    {
+      "region": "mundo",
+      "cat": "ambiente",
+      "title": "Desmatamento global caiu 15% em 2025 e Amazônia brasileira tem o menor nível da série histórica",
+      "dek": "Balanço da Mongabay: a perda global de floresta caiu 15% em 2025, maior queda desde 2018-20. A Amazônia brasileira perdeu 3.335 km² até julho de 2026 (-42%) e o Cerrado, 5.516 km² (-24%), os menores registros. Ressalvas: poucos países explicam a melhora; a Indonésia teve alta de 66%.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
+      "date": "2026-12-17"
+    },
     {
       "region": "mundo",
       "cat": "ambiente",
