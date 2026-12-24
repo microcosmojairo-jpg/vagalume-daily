@@ -1,70 +1,52 @@
 {
-  "edicao": "2026-12-23",
-  "atualizado_em": "2026-12-23T06:45:00-03:00",
-  "aviso": "Quarta-feira com poucas notícias novas que conseguimos conferir na fonte: hoje temos 2 novas e reaproveitamos 10 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
+  "edicao": "2026-12-24",
+  "atualizado_em": "2026-12-24T06:45:00-03:00",
+  "aviso": "Véspera de Natal com poucas notícias novas que conseguimos conferir na fonte: hoje temos 4 novas e reaproveitamos 7 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
   "destaque": {
-    "region": "mundo",
+    "region": "br",
     "cat": "saude",
-    "title": "OMS faz balanço de 2026: vida média global volta ao nível pré-pandemia e vacina da malária evita 1 em 8 mortes infantis",
-    "dek": "Em briefing em Genebra (16/12), a OMS citou expectativa de vida global de 73,3 anos (2023), 160 milhões de doses para 21 milhões de crianças em 36 países, 190 mil pessoas com injeção semestral de prevenção ao HIV e oito países livres de tracoma. Ressalvas: dados do próprio diretor-geral; conflitos, cortes de verba e o surto de ebola na RDC seguem como ameaças.",
-    "src": "The Star (via Xinhua)",
-    "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises",
-    "date": "2026-12-17"
+    "title": "Novo acordo de 10 anos amplia transporte aéreo gratuito de órgãos e inclui sangue raro",
+    "dek": "Assinado em 21/12 pelos ministérios da Saúde e de Portos e Aeroportos, o acordo passa a valer por 10 anos (antes, renovação a cada 4) e inclui, pela primeira vez, hemocomponentes raros. Quase 19 mil órgãos foram transportados desde 2014, com recorde de 2.014 em 2025. Ressalvas: nota oficial do governo, sem custo informado nem data de início das regras para hemocomponentes.",
+    "src": "Ministério de Portos e Aeroportos",
+    "url": "https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/12/novo-acordo-amplia-transporte-aereo-gratuito-de-orgaos-para-transplantes-e-inclui-hemocomponentes-raros",
+    "date": "2026-12-21"
   },
   "noticias": [
     {
       "region": "br",
-      "cat": "paz",
-      "title": "Mortes violentas intencionais caem 9,4% de janeiro a novembro de 2026, menor número da série desde 2015",
-      "dek": "Foram 34.185 casos contra 37.730 no mesmo período de 2025, 42,1% abaixo do pico de 2017; roubo de veículos caiu 22,1%. Ressalvas: dados parciais (11 meses) do Ministério da Justiça (Sinesp), sem análise independente; a categoria inclui mortes por intervenção policial e o texto não prova a causa da queda.",
-      "src": "O Povo (via Agência Brasil)",
-      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/21/amp/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano.html",
-      "date": "2026-12-21"
-    },
-    {
-      "region": "mundo",
-      "cat": "ambiente",
-      "title": "Desmatamento global caiu 15% em 2025 e Amazônia brasileira tem o menor nível da série histórica",
-      "dek": "Balanço da Mongabay: a perda global de floresta caiu 15% em 2025, maior queda desde 2018-20. A Amazônia brasileira perdeu 3.335 km² até julho de 2026 (-42%) e o Cerrado, 5.516 km² (-24%), os menores registros. Ressalvas: poucos países explicam a melhora; a Indonésia teve alta de 66%.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
-      "date": "2026-12-17"
-    },
-    {
-      "region": "mundo",
-      "cat": "ambiente",
-      "title": "Alemanha bate recorde de novas instalações de energia eólica e solar em 2026",
-      "dek": "Segundo dados preliminares da associação BDEW, a Alemanha instalou cerca de 6 GW de eólica em terra e 2,4 GW de eólica no mar (só 2015 teve adição parecida, com 2,3 GW); a solar também bateu recorde, sem valor informado na matéria. Ressalvas: dados preliminares e o país está reformulando sua principal lei de renováveis.",
-      "src": "Recharge",
-      "url": "https://www.rechargenews.com/energy-transition/german-offshore-wind-onshore-wind-and-solar-installations-hit-record-highs-in-2026/2-1-2090088",
-      "date": "2026-12-16"
+      "cat": "saude",
+      "title": "Unidade de saúde indígena é inaugurada em Grajaú (MA) para mais de 1,4 mil Guajajara",
+      "dek": "Com investimento de R$ 1,1 milhão, a unidade na Terra Indígena Bacurizinho atende 42 aldeias, tem 21 profissionais e oferece consultas, vacinação, odontologia, farmácia e espaço para práticas tradicionais de cuidado. Ressalvas: números do governo federal; a nota não informa quando começa o atendimento regular.",
+      "src": "Secom (Governo Federal)",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/unidade-de-saude-indigena-e-inaugurada-em-grajau-no-maranhao",
+      "date": "2026-12-22"
     },
     {
       "region": "br",
       "cat": "saude",
-      "title": "Casos de dengue caem 55% e mortes, 64% em Minas Gerais em 2026",
-      "dek": "Segundo a Secretaria de Saúde de MG, até 9/12 foram 75.217 casos prováveis e 54 mortes, contra 166.981 casos e 148 óbitos em todo 2025. Ressalvas: 2026 ainda não acabou (dados parciais), a ligação com as ações do governo é interpretação oficial, sem análise independente.",
-      "src": "Metrópoles",
-      "url": "https://www.metropoles.com/minas-gerais/casos-de-dengue-caem-55-e-mortes-tem-reducao-de-64-em-mg",
-      "date": "2026-12-21"
+      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
+      "dek": "Boletim do Ministério da Saúde: novos casos de HIV foram de 39.198 para 39.051 (2024-2025) e a mortalidade por aids caiu 35,1% em dez anos (5,3 para 3,4 por 100 mil). Ressalvas: as quedas anuais em casos são pequenas (0,4% e 0,7%) e o 'primeiro em 40 anos' é afirmação do governo, sem a série histórica na página.",
+      "src": "Agência Gov (via Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
+      "date": "2026-12-01"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "Namíbia elimina o tracoma como problema de saúde pública, diz a OMS",
+      "dek": "É o 12º país da África e o 35º do mundo a conseguir. A população que precisa de intervenções contra o tracoma caiu de cerca de 1,5 bilhão (2002) para menos de 100 milhões. Ressalvas: o tracoma ainda é problema de saúde pública em partes de 28 países e a Namíbia mantém vigilância, sobretudo nas fronteiras.",
+      "src": "OMS (Escritório da África)",
+      "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+      "date": "2026-12-02"
     },
     {
       "region": "br",
       "cat": "saude",
-      "title": "Brasil pode fechar 2026 com o menor número de casos de malária em quase 50 anos",
-      "dek": "Foram cerca de 95,6 mil casos até 8/12, com chance de fechar o ano abaixo de 100 mil; em 2025 foram cerca de 118 mil (-15% sobre 2024). Entre indígenas a queda foi de 34% de 2023 a 2026. Ressalvas: dados de 2026 são parciais, a matéria cita 47 e 48 anos de forma inconsistente, e a doença segue concentrada em garimpos e fronteiras.",
-      "src": "IstoÉ (via Agência Brasil)",
-      "url": "https://istoe.com.br/brasil-menor-numero-casos-malaria-48-anos-2026",
-      "date": "2026-12-20"
-    },
-    {
-      "region": "br",
-      "cat": "ciencia",
-      "title": "Prêmio Jovem Cientista: mulheres vencem nas três categorias, com IA a serviço do bem comum",
-      "dek": "Na 32ª edição do prêmio (CNPq e MCTI), entregue em Brasília em 16/12, venceram Amanda Ambriola (UFABC), Manuela Antonelli, 20 anos, que criou um app gratuito para pessoas com autismo formarem frases, e Eloá da Silva, 17 anos, que criou uma ferramenta tátil para ensinar programação a estudantes cegos. Ressalva: o teste da ferramenta teve só 49 jovens.",
-      "src": "O Povo (via Agência Brasil)",
-      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/17/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias.html",
-      "date": "2026-12-17"
+      "title": "Mortes de bebês por vírus sincicial caem 38,6% no Brasil em 2026, após vacina para gestantes",
+      "dek": "Até a semana epidemiológica 47, o Ministério da Saúde registra 113 mortes de bebês com menos de 6 meses por VSR, contra 184 no mesmo período de 2025. Casos graves caíram 44,2% (de 21.068 para 11.766). Mais de 2,1 milhões de gestantes foram vacinadas desde dezembro de 2025. Ressalva: dados parciais do ministério; a queda é atribuída à vacina, sem análise independente.",
+      "src": "Agora com Você (via Agência Brasil)",
+      "url": "https://agoracomvoce.com.br/noticia/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+      "date": "2026-12-18"
     },
     {
       "region": "mundo",
@@ -78,37 +60,46 @@
     {
       "region": "br",
       "cat": "saude",
-      "title": "Mortes de bebês por vírus sincicial caem 38,6% no Brasil em 2026, após vacina para gestantes",
-      "dek": "Até a semana epidemiológica 47, o Ministério da Saúde registra 113 mortes de bebês com menos de 6 meses por VSR, contra 184 no mesmo período de 2025. Casos graves caíram 44,2% (de 21.068 para 11.766). Mais de 2,1 milhões de gestantes foram vacinadas desde dezembro de 2025. Ressalva: dados parciais do ministério; a queda é atribuída à vacina, sem análise independente.",
-      "src": "Agora com Você (via Agência Brasil)",
-      "url": "https://agoracomvoce.com.br/noticia/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-      "date": "2026-12-18"
+      "title": "Casos de dengue caem 55% e mortes, 64% em Minas Gerais em 2026",
+      "dek": "Segundo a Secretaria de Saúde de MG, até 9/12 foram 75.217 casos prováveis e 54 mortes, contra 166.981 casos e 148 óbitos em todo 2025. Ressalvas: 2026 ainda não acabou (dados parciais), a ligação com as ações do governo é interpretação oficial, sem análise independente.",
+      "src": "Metrópoles",
+      "url": "https://www.metropoles.com/minas-gerais/casos-de-dengue-caem-55-e-mortes-tem-reducao-de-64-em-mg",
+      "date": "2026-12-21"
     },
     {
       "region": "br",
-      "cat": "pobreza",
-      "title": "8,8 milhões de estudantes da rede pública já estudam em tempo integral",
-      "dek": "Segundo o MEC, com base no Censo Escolar 2025, são 8,8 milhões de matrículas em tempo integral na rede pública (10,1 milhões com a privada); a meta de 25% do Plano Nacional de Educação foi superada pela primeira vez. Ressalva: balanço do próprio governo, com dados declarados pelas redes; o crescimento é de 'quase 40%' no percentual de estudantes, não nas matrículas.",
-      "src": "Agência Gov (via MEC)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40",
-      "date": "2026-12-18"
+      "cat": "paz",
+      "title": "Mortes violentas intencionais caem 9,4% de janeiro a novembro de 2026, menor número da série desde 2015",
+      "dek": "Foram 34.185 casos contra 37.730 no mesmo período de 2025, 42,1% abaixo do pico de 2017; roubo de veículos caiu 22,1%. Ressalvas: dados parciais (11 meses) do Ministério da Justiça (Sinesp), sem análise independente; a categoria inclui mortes por intervenção policial e o texto não prova a causa da queda.",
+      "src": "O Povo (via Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/21/amp/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano.html",
+      "date": "2026-12-21"
     },
     {
       "region": "br",
-      "cat": "biodiversidade",
-      "title": "Pantanal ganha dois refúgios de onça-pintada com 44 mil hectares",
-      "dek": "As novas áreas em Mato Grosso, decretadas em 10/12, fecham uma lacuna de um corredor de 3,5 milhões de hectares que chega à Bolívia. Doadores levantaram US$ 15 milhões. Ressalvas: o plano de manejo pode levar até 5 anos, e moradores temem ataques ao gado e a pessoas.",
-      "src": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor",
-      "date": "2026-12-15"
+      "cat": "saude",
+      "title": "Brasil pode fechar 2026 com o menor número de casos de malária em quase 50 anos",
+      "dek": "Foram cerca de 95,6 mil casos até 8/12, com chance de fechar o ano abaixo de 100 mil; em 2025 foram cerca de 118 mil (-15% sobre 2024). Entre indígenas a queda foi de 34% de 2023 a 2026. Ressalvas: dados de 2026 são parciais, a matéria cita 47 e 48 anos de forma inconsistente, e a doença segue concentrada em garimpos e fronteiras.",
+      "src": "IstoÉ (via Agência Brasil)",
+      "url": "https://istoe.com.br/brasil-menor-numero-casos-malaria-48-anos-2026",
+      "date": "2026-12-20"
     },
     {
-      "region": "br",
+      "region": "mundo",
       "cat": "ambiente",
-      "title": "Mais 225 cidades passam a ter o monitoramento de riscos climáticos do Cemaden",
-      "dek": "O Cemaden passou de 1.133 para 1.358 municípios monitorados em 2026 (162 incluídos em março e 63 em novembro), alta de cerca de 20%. Cobre inundações, enxurradas e deslizamentos e alcança cerca de 65% dos 2.095 municípios prioritários. A ampliação depende de recursos do Novo PAC; a meta é cobrir todos os prioritários, sem prazo informado.",
-      "src": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/cemaden-amplia-em-cerca-de-20-o-numero-de-municipios-monitorados-em-2026",
+      "title": "Desmatamento global caiu 15% em 2025 e Amazônia brasileira tem o menor nível da série histórica",
+      "dek": "Balanço da Mongabay: a perda global de floresta caiu 15% em 2025, maior queda desde 2018-20. A Amazônia brasileira perdeu 3.335 km² até julho de 2026 (-42%) e o Cerrado, 5.516 km² (-24%), os menores registros. Ressalvas: poucos países explicam a melhora; a Indonésia teve alta de 66%.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
+      "date": "2026-12-17"
+    },
+    {
+      "region": "mundo",
+      "cat": "saude",
+      "title": "OMS faz balanço de 2026: vida média global volta ao nível pré-pandemia e vacina da malária evita 1 em 8 mortes infantis",
+      "dek": "Em briefing em Genebra (16/12), a OMS citou expectativa de vida global de 73,3 anos (2023), 160 milhões de doses para 21 milhões de crianças em 36 países, 190 mil pessoas com injeção semestral de prevenção ao HIV e oito países livres de tracoma. Ressalvas: dados do próprio diretor-geral; conflitos, cortes de verba e o surto de ebola na RDC seguem como ameaças.",
+      "src": "The Star (via Xinhua)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises",
       "date": "2026-12-17"
     }
   ]
