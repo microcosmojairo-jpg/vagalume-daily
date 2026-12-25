@@ -1,43 +1,52 @@
 {
-  "edicao": "2026-12-24",
-  "atualizado_em": "2026-12-24T06:45:00-03:00",
-  "aviso": "Véspera de Natal com poucas notícias novas que conseguimos conferir na fonte: hoje temos 4 novas e reaproveitamos 7 recentes das edições anteriores, com as datas originais. Voltamos amanhã.",
+  "edicao": "2026-12-25",
+  "atualizado_em": "2026-12-25T06:30:00-03:00",
+  "aviso": "Dia de Natal com poucas notícias novas que conseguimos conferir na fonte: hoje temos 4 novas e reaproveitamos 7 recentes das edições anteriores, com as datas originais. Feliz Natal!",
   "destaque": {
     "region": "br",
-    "cat": "saude",
-    "title": "Novo acordo de 10 anos amplia transporte aéreo gratuito de órgãos e inclui sangue raro",
-    "dek": "Assinado em 21/12 pelos ministérios da Saúde e de Portos e Aeroportos, o acordo passa a valer por 10 anos (antes, renovação a cada 4) e inclui, pela primeira vez, hemocomponentes raros. Quase 19 mil órgãos foram transportados desde 2014, com recorde de 2.014 em 2025. Ressalvas: nota oficial do governo, sem custo informado nem data de início das regras para hemocomponentes.",
-    "src": "Ministério de Portos e Aeroportos",
-    "url": "https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/12/novo-acordo-amplia-transporte-aereo-gratuito-de-orgaos-para-transplantes-e-inclui-hemocomponentes-raros",
-    "date": "2026-12-21"
+    "cat": "pobreza",
+    "title": "Brasil tem a menor taxa de pobreza da série histórica, diz IBGE",
+    "dek": "Segundo a Síntese de Indicadores Sociais do IBGE (ano de referência 2025), a pobreza caiu de 26,5% para 24,8%, a menor taxa desde 2012: cerca de 3,4 milhões de pessoas saíram dessa condição. Ressalvas: a extrema pobreza ficou estável em 4,6% (9,8 milhões), o índice de Gini subiu de 0,504 para 0,511 e a pobreza segue muito desigual entre regiões.",
+    "src": "Agência Gov (via IBGE)",
+    "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+    "date": "2026-12-04"
   },
   "noticias": [
     {
       "region": "br",
       "cat": "saude",
-      "title": "Unidade de saúde indígena é inaugurada em Grajaú (MA) para mais de 1,4 mil Guajajara",
-      "dek": "Com investimento de R$ 1,1 milhão, a unidade na Terra Indígena Bacurizinho atende 42 aldeias, tem 21 profissionais e oferece consultas, vacinação, odontologia, farmácia e espaço para práticas tradicionais de cuidado. Ressalvas: números do governo federal; a nota não informa quando começa o atendimento regular.",
-      "src": "Secom (Governo Federal)",
-      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/unidade-de-saude-indigena-e-inaugurada-em-grajau-no-maranhao",
-      "date": "2026-12-22"
+      "title": "Governo entrega 641 veículos e amplia atendimento do SUS em 25 estados",
+      "dek": "Foram entregues 641 veículos com recursos do Novo PAC (R$ 206,1 milhões): 251 vans e 143 ambulâncias do Caminhos da Saúde, 227 ambulâncias do Samu 192 e 20 unidades odontológicas móveis. Ressalva: os dados vêm do próprio governo federal e a cobertura varia por programa.",
+      "src": "Agência Gov (via Casa Civil)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/novo-pac-governo-federal-entrega-641-veiculos-e-amplia-atendimento-do-sus-em-25-estados",
+      "date": "2026-12-21"
     },
     {
       "region": "br",
       "cat": "saude",
-      "title": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
-      "dek": "Boletim do Ministério da Saúde: novos casos de HIV foram de 39.198 para 39.051 (2024-2025) e a mortalidade por aids caiu 35,1% em dez anos (5,3 para 3,4 por 100 mil). Ressalvas: as quedas anuais em casos são pequenas (0,4% e 0,7%) e o 'primeiro em 40 anos' é afirmação do governo, sem a série histórica na página.",
-      "src": "Agência Gov (via Ministério da Saúde)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-      "date": "2026-12-01"
+      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+      "dek": "O ministro da Saúde anunciou a previsão de incorporar o imunoterápico pembrolizumabe ao SUS, com expectativa de chegar em 2027 a cerca de 10 mil pacientes. Ressalva: ainda não está decidido; as novas indicações (mama, colo do útero, pulmão e esôfago) dependem de reunião da Conitec em janeiro, e os descontos negociados são sigilosos.",
+      "src": "Sul21 (via Agência Brasil)",
+      "url": "https://sul21.com.br/noticias/saude/2026/12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus/",
+      "date": "2026-12-23"
     },
     {
       "region": "mundo",
-      "cat": "saude",
-      "title": "Namíbia elimina o tracoma como problema de saúde pública, diz a OMS",
-      "dek": "É o 12º país da África e o 35º do mundo a conseguir. A população que precisa de intervenções contra o tracoma caiu de cerca de 1,5 bilhão (2002) para menos de 100 milhões. Ressalvas: o tracoma ainda é problema de saúde pública em partes de 28 países e a Namíbia mantém vigilância, sobretudo nas fronteiras.",
-      "src": "OMS (Escritório da África)",
-      "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+      "cat": "biodiversidade",
+      "title": "Jamaica celebra marco na volta da iguana nativa: mais de 1.000 reintroduzidas",
+      "dek": "Mais de 1.000 iguanas-de-rocha jamaicanas, espécie antes tida como extinta, já foram reintroduzidas na natureza; 33 foram soltas em 14/11 em Hellshire Hills. Ressalva: a espécie segue criticamente ameaçada, por mangustos, gatos e cães ferais e perda de habitat.",
+      "src": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
       "date": "2026-12-02"
+    },
+    {
+      "region": "br",
+      "cat": "saude",
+      "title": "Novo acordo de 10 anos amplia transporte aéreo gratuito de órgãos e inclui sangue raro",
+      "dek": "Assinado em 21/12 pelos ministérios da Saúde e de Portos e Aeroportos, o acordo passa a valer por 10 anos (antes, renovação a cada 4) e inclui, pela primeira vez, hemocomponentes raros. Quase 19 mil órgãos foram transportados desde 2014, com recorde de 2.014 em 2025. Ressalvas: nota oficial do governo, sem custo informado nem data de início das regras para hemocomponentes.",
+      "src": "Ministério de Portos e Aeroportos",
+      "url": "https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/12/novo-acordo-amplia-transporte-aereo-gratuito-de-orgaos-para-transplantes-e-inclui-hemocomponentes-raros",
+      "date": "2026-12-21"
     },
     {
       "region": "br",
@@ -56,15 +65,6 @@
       "src": "OMS",
       "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
       "date": "2026-12-16"
-    },
-    {
-      "region": "br",
-      "cat": "saude",
-      "title": "Casos de dengue caem 55% e mortes, 64% em Minas Gerais em 2026",
-      "dek": "Segundo a Secretaria de Saúde de MG, até 9/12 foram 75.217 casos prováveis e 54 mortes, contra 166.981 casos e 148 óbitos em todo 2025. Ressalvas: 2026 ainda não acabou (dados parciais), a ligação com as ações do governo é interpretação oficial, sem análise independente.",
-      "src": "Metrópoles",
-      "url": "https://www.metropoles.com/minas-gerais/casos-de-dengue-caem-55-e-mortes-tem-reducao-de-64-em-mg",
-      "date": "2026-12-21"
     },
     {
       "region": "br",
