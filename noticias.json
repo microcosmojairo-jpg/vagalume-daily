@@ -1,52 +1,52 @@
 {
-  "edicao": "2026-12-25",
-  "atualizado_em": "2026-12-25T06:30:00-03:00",
-  "aviso": "Dia de Natal com poucas notícias novas que conseguimos conferir na fonte: hoje temos 4 novas e reaproveitamos 7 recentes das edições anteriores, com as datas originais. Feliz Natal!",
+  "edicao": "2026-12-26",
+  "atualizado_em": "2026-12-26T06:40:00-03:00",
+  "aviso": "Sábado com poucas notícias novas que conseguimos conferir na fonte: hoje temos 4 novas e reaproveitamos 6 recentes das edições anteriores, com as datas originais.",
   "destaque": {
     "region": "br",
-    "cat": "pobreza",
-    "title": "Brasil tem a menor taxa de pobreza da série histórica, diz IBGE",
-    "dek": "Segundo a Síntese de Indicadores Sociais do IBGE (ano de referência 2025), a pobreza caiu de 26,5% para 24,8%, a menor taxa desde 2012: cerca de 3,4 milhões de pessoas saíram dessa condição. Ressalvas: a extrema pobreza ficou estável em 4,6% (9,8 milhões), o índice de Gini subiu de 0,504 para 0,511 e a pobreza segue muito desigual entre regiões.",
-    "src": "Agência Gov (via IBGE)",
-    "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-    "date": "2026-12-04"
+    "cat": "saude",
+    "title": "Casos de mpox no Brasil em 2026 caem 68% em relação a 2022",
+    "dek": "O Ministério da Saúde registra 3.379 casos confirmados e 5 mortes em 2026 (dados preliminares), contra 10.633 casos e 14 mortes em 2022. Em cinco estados os registros caíram de 441 para 226 entre fim de novembro e meados de dezembro; 72.150 doses de vacina foram aplicadas. Ressalvas: casos subiram na PB, MA, BA, PE e RS, e a oferta mundial de vacina é limitada.",
+    "src": "Ministério da Saúde",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval",
+    "date": "2026-12-22"
   },
   "noticias": [
     {
       "region": "br",
       "cat": "saude",
-      "title": "Governo entrega 641 veículos e amplia atendimento do SUS em 25 estados",
-      "dek": "Foram entregues 641 veículos com recursos do Novo PAC (R$ 206,1 milhões): 251 vans e 143 ambulâncias do Caminhos da Saúde, 227 ambulâncias do Samu 192 e 20 unidades odontológicas móveis. Ressalva: os dados vêm do próprio governo federal e a cobertura varia por programa.",
-      "src": "Agência Gov (via Casa Civil)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/novo-pac-governo-federal-entrega-641-veiculos-e-amplia-atendimento-do-sus-em-25-estados",
-      "date": "2026-12-21"
+      "title": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
+      "dek": "O Congresso aprovou R$ 299,6 bilhões para o Ministério da Saúde em 2027, R$ 29 bilhões a mais que em 2026. O Farmácia Popular terá R$ 8 bilhões (R$ 1,5 bi a mais) e atendeu 27,3 milhões de pessoas em 2025. Ressalvas: ainda depende de sanção presidencial; texto é divulgação do governo, sem metodologia das comparações.",
+      "src": "Agência Gov (via Ministério da Saúde)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes",
+      "date": "2026-12-23"
     },
     {
       "region": "br",
       "cat": "saude",
-      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
-      "dek": "O ministro da Saúde anunciou a previsão de incorporar o imunoterápico pembrolizumabe ao SUS, com expectativa de chegar em 2027 a cerca de 10 mil pacientes. Ressalva: ainda não está decidido; as novas indicações (mama, colo do útero, pulmão e esôfago) dependem de reunião da Conitec em janeiro, e os descontos negociados são sigilosos.",
-      "src": "Sul21 (via Agência Brasil)",
-      "url": "https://sul21.com.br/noticias/saude/2026/12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus/",
-      "date": "2026-12-23"
+      "title": "Força Nacional do SUS vira política de Estado com lei sancionada",
+      "dek": "Lula sancionou a lei que torna permanente a Força Nacional do SUS, criada em 2011 e até agora regida por decreto. A lei prevê recursos orçamentários específicos e proteção aos vínculos e à remuneração dos profissionais mobilizados em emergências. Ressalva: matéria institucional da agência estatal, sem dados independentes sobre a eficácia.",
+      "src": "Agência Gov (via Planalto)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/cuidar-das-pessoas-sem-discriminacao-ninguem-faz-isso-melhor-que-o-sus-diz-lula",
+      "date": "2026-12-17"
     },
     {
       "region": "mundo",
       "cat": "biodiversidade",
-      "title": "Jamaica celebra marco na volta da iguana nativa: mais de 1.000 reintroduzidas",
-      "dek": "Mais de 1.000 iguanas-de-rocha jamaicanas, espécie antes tida como extinta, já foram reintroduzidas na natureza; 33 foram soltas em 14/11 em Hellshire Hills. Ressalva: a espécie segue criticamente ameaçada, por mangustos, gatos e cães ferais e perda de habitat.",
+      "title": "Tigres reocupam território perdido na Tailândia após restauração de presas",
+      "dek": "Câmeras registraram 5 tigres-indochineses (3 adultos e 2 filhotes) em corredor de 35 mil hectares onde a restauração de presas começou em 2011. No complexo florestal da região, os tigres foram de cerca de 40 (2007) para mais de 140 (2024). Ressalvas: amostra pequena (8 meses de 2025), ligação com as presas é correlação, e a espécie segue criticamente ameaçada.",
       "src": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
-      "date": "2026-12-02"
+      "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+      "date": "2026-11-30"
     },
     {
       "region": "br",
-      "cat": "saude",
-      "title": "Novo acordo de 10 anos amplia transporte aéreo gratuito de órgãos e inclui sangue raro",
-      "dek": "Assinado em 21/12 pelos ministérios da Saúde e de Portos e Aeroportos, o acordo passa a valer por 10 anos (antes, renovação a cada 4) e inclui, pela primeira vez, hemocomponentes raros. Quase 19 mil órgãos foram transportados desde 2014, com recorde de 2.014 em 2025. Ressalvas: nota oficial do governo, sem custo informado nem data de início das regras para hemocomponentes.",
-      "src": "Ministério de Portos e Aeroportos",
-      "url": "https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/12/novo-acordo-amplia-transporte-aereo-gratuito-de-orgaos-para-transplantes-e-inclui-hemocomponentes-raros",
-      "date": "2026-12-21"
+      "cat": "pobreza",
+      "title": "Brasil tem a menor taxa de pobreza da série histórica, diz IBGE",
+      "dek": "Segundo a Síntese de Indicadores Sociais do IBGE (ano de referência 2025), a pobreza caiu de 26,5% para 24,8%, a menor taxa desde 2012: cerca de 3,4 milhões de pessoas saíram dessa condição. Ressalvas: a extrema pobreza ficou estável em 4,6% (9,8 milhões), o índice de Gini subiu de 0,504 para 0,511 e a pobreza segue muito desigual entre regiões.",
+      "src": "Agência Gov (via IBGE)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+      "date": "2026-12-04"
     },
     {
       "region": "br",
@@ -91,15 +91,6 @@
       "dek": "Balanço da Mongabay: a perda global de floresta caiu 15% em 2025, maior queda desde 2018-20. A Amazônia brasileira perdeu 3.335 km² até julho de 2026 (-42%) e o Cerrado, 5.516 km² (-24%), os menores registros. Ressalvas: poucos países explicam a melhora; a Indonésia teve alta de 66%.",
       "src": "Mongabay",
       "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
-      "date": "2026-12-17"
-    },
-    {
-      "region": "mundo",
-      "cat": "saude",
-      "title": "OMS faz balanço de 2026: vida média global volta ao nível pré-pandemia e vacina da malária evita 1 em 8 mortes infantis",
-      "dek": "Em briefing em Genebra (16/12), a OMS citou expectativa de vida global de 73,3 anos (2023), 160 milhões de doses para 21 milhões de crianças em 36 países, 190 mil pessoas com injeção semestral de prevenção ao HIV e oito países livres de tracoma. Ressalvas: dados do próprio diretor-geral; conflitos, cortes de verba e o surto de ebola na RDC seguem como ameaças.",
-      "src": "The Star (via Xinhua)",
-      "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises",
       "date": "2026-12-17"
     }
   ]
